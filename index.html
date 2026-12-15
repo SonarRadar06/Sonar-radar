@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SONAR Radar</title>
+<meta name="claude:search" content="Prototipo móvil en tema oscuro para descubrir lanzamientos musicales ficticios. Permite filtrar álbumes, EP y singles y marcarlos como escuchados o pendientes.">
+<meta name="theme-color" content="#0d1420">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{color-scheme:dark;--bg:#0d1420;--surf:#172132;--line:#27344a;--txt:#eef3fa;--mut:#93a2ba;--echo:#5ee0d0;--wait:#f2b85b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font:16px/1.4 Roboto,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+main{max-width:640px;margin:0 auto;padding:20px 16px 96px}
+h1{font-size:2rem;letter-spacing:-.03em;margin-bottom:16px}
+h2{font-size:1.05rem;margin:24px 0 10px}
+p{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+.cover{aspect-ratio:1;border-radius:6px;width:100%}
+.hero .cover{aspect-ratio:4/3}
+.t{font-weight:700;margin-top:8px;overflow-wrap:anywhere}
+.m{color:var(--mut);font-size:.82rem}
+.act{display:flex;gap:6px;margin-top:8px}
+button,select{font:inherit;color:var(--txt);background:var(--surf);border:1px solid var(--line);border-radius:8px;min-height:44px;cursor:pointer}
+:focus-visible{outline:2px solid var(--echo);outline-offset:2px}
+.act button{flex:1;font-size:.78rem}
+.act button[aria-pressed=true]{color:var(--bg);font-weight:700}
+.act .e[aria-pressed=true]{background:var(--echo);border-color:var(--echo)}
+.act .p[aria-pressed=true]{background:var(--wait);border-color:var(--wait)}
+.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+select{width:100%;padding:0 6px;font-size:.85rem}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tabs button{flex:1}
+.tabs [aria-pressed=true]{border-color:var(--echo);color:var(--echo)}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--surf);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{flex:1;background:none;border:0;border-radius:0;min-height:60px;color:var(--mut);font-size:.82rem}
+nav button[aria-current=page]{color:var(--echo);font-weight:700;box-shadow:inset 0 2px var(--echo)}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav id="nav"></nav>
+<script>
+// Datos ficticios: título, artista, formato, género, fecha
+const D=[
+["Marea Baja","Lúa Norte","Álbum","Indie","2026-12-11"],
+["Neón en la lluvia","Circuito Azul","Single","Electrónica","2026-12-11"],
+["Cartas sin sello","Vera Montalbán","EP","Pop","2026-12-11"],
+["Hierro y sal","Los Faros Rotos","Álbum","Rock","2026-12-04"],
+["Barrio en órbita","KDM Sur","Single","Hip hop","2026-12-04"],
+["Azul de medianoche","Trío Alameda","Álbum","Jazz","2026-11-27"],
+["Pulso","Nadia Ferrer","EP","Electrónica","2026-11-20"],
+["Verano tardío","Las Polillas","Single","Indie","2026-11-20"],
+["Ciudad de papel","Iván Robledo","Álbum","Pop","2026-11-06"],
+["Ruido blanco","Antena Muda","EP","Rock","2026-10-23"],
+["Versos de azotea","Mara Quiroga","Álbum","Hip hop","2026-10-09"],
+["Niebla","Cuarteto Boreal","Single","Jazz","2026-09-25"],
+["Satélites","Lúa Norte","EP","Indie","2026-08-14"],
+["Kilómetro cero","Circuito Azul","Álbum","Electrónica","2026-06-19"]
+].map((r,i)=>({id:i,t:r[0],a:r[1],f:r[2],g:r[3],d:r[4]})).sort((a,b)=>b.d.localeCompare(a.d));
+const KEY="sonar-estados";
+let S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+let view="Inicio",tab="pendiente",F={g:"",f:"",p:""};
+const app=document.getElementById("app"),nav=document.getElementById("nav");
+const C=["#e8604c","#5ee0d0","#f2b85b","#7b6cf0","#2f8f6b","#d94f8a","#3b82d6"];
+function cover(x){
+ const a=C[x.id%7],b=C[(x.id+3)%7],k=x.id%4;
+ const s=[`<circle cx="70" cy="35" r="42" fill="${b}"/>`,
+  `<path d="M0 100L55 20L100 100Z" fill="${b}"/>`,
+  [18,36,54].map(r=>`<circle cx="50" cy="50" r="${r}" fill="none" stroke="${b}" stroke-width="7"/>`).join(""),
+  [15,40,65].map((y,i)=>`<rect x="${i*14}" y="${y}" width="100" height="13" fill="${b}"/>`).join("")][k];
+ return `<svg class="cover" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Portada de ${x.t}"><rect width="100" height="100" fill="${a}"/>${s}</svg>`;
+}
+const day=d=>new Date(d+"T12:00").toLocaleDateString("es-ES",{day:"numeric",month:"long",year:"numeric"});
+const card=x=>`<article>${cover(x)}<div class="t">${x.t}</div><div class="m">${x.a}<br>${x.f}, ${x.g}</div><div class="act">
+<button class="e" data-id="${x.id}" data-s="escuchado" aria-pressed="${S[x.id]==="escuchado"}">Escuchado</button>
+<button class="p" data-id="${x.id}" data-s="pendiente" aria-pressed="${S[x.id]==="pendiente"}">Pendiente</button></div></article>`;
+const grid=l=>`<div class="grid">${l.map(card).join("")}</div>`;
+function filtered(){
+ const min=F.p?Date.now()-F.p*864e5:0;
+ return D.filter(x=>(!F.g||x.g===F.g)&&(!F.f||x.f===F.f)&&new Date(x.d+"T12:00")>=min);
+}
+function sel(k,label,opts){
+ return `<select data-f="${k}" aria-label="${label}"><option value="">${label}</option>${opts.map(([v,n])=>`<option value="${v}"${F[k]===v?" selected":""}>${n}</option>`).join("")}</select>`;
+}
+const filters=()=>`<div class="filters">${sel("g","Género",[...new Set(D.map(x=>x.g))].sort().map(v=>[v,v]))}${sel("f","Formato",["Álbum","EP","Single"].map(v=>[v,v]))}${sel("p","Periodo",[["7","7 días"],["30","30 días"],["90","90 días"]])}</div>`;
+function byDate(l){
+ return [...new Set(l.map(x=>x.d))].map(d=>`<h2>${day(d)}</h2>${grid(l.filter(x=>x.d===d))}`).join("");
+}
+function render(){
+ let h="";
+ if(view==="Inicio"){
+  h=`<h1>SONAR Radar</h1><p>Lo último, del ${day(D[0].d)}</p><div class="hero" style="margin-top:12px">${card(D[0])}</div><h2>Más lanzamientos recientes</h2>${grid(D.slice(1,7))}`;
+ }else if(view==="Novedades"){
+  const l=filtered();
+  h=`<h1>Novedades</h1>${filters()}${l.length?byDate(l):"<h2>Sin resultados</h2><p>Cambia o quita algún filtro.</p>"}`;
+ }else if(view==="Biblioteca"){
+  const l=filtered().filter(x=>S[x.id]===tab);
+  h=`<h1>Biblioteca</h1><div class="tabs">${["pendiente","escuchado"].map(t=>`<button data-tab="${t}" aria-pressed="${tab===t}">${t==="pendiente"?"Pendientes":"Escuchados"} (${D.filter(x=>S[x.id]===t).length})</button>`).join("")}</div>${filters()}<div style="margin-top:20px">${l.length?grid(l):`<p>No hay discos ${tab}s con estos filtros. Márcalos desde Novedades.</p>`}</div>`;
+ }else h=`<h1>Perfil</h1><p>Prototipo con datos ficticios. Tus estados se guardan solo en este dispositivo.</p>`;
+ app.innerHTML=h;
+ nav.innerHTML=["Inicio","Novedades","Biblioteca","Perfil"].map(v=>`<button data-v="${v}"${v===view?' aria-current="page"':""}>${v}</button>`).join("");
+}
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ const q=b.dataset;
+ if(q.v){view=q.v;render();scrollTo(0,0);return}
+ if(q.tab)tab=q.tab;
+ if(q.s){
+  if(S[q.id]===q.s)delete S[q.id];else S[q.id]=q.s;
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+ }
+ render();
+});
+document.addEventListener("change",e=>{const k=e.target.dataset.f;if(k){F[k]=e.target.value;render()}});
+render();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>
