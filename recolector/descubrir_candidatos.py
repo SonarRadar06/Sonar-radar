@@ -31,6 +31,7 @@ DESCARTAR = re.compile(
     r"concert review|best albums|albums of the year|"
     r"bubbling under|compilation|box set|anniversary collection|"
     r"live-in-studio|first single|vinyl box|"
+    r"debut single|albums we missed|promotional videos|"
     r"2027|coming soon|coming february|coming january|"
     r"out january 2027|out february 2027)\b",
     re.I
