@@ -174,7 +174,7 @@ def descubrir():
 
                 texto = f"{titulo} {resumen}"
 
-                if DESCARTAR.search(titulo):
+                if DESCARTAR.search(f"{titulo} {enlace}"):
                     continue
 
                 if not PISTAS.search(texto):
