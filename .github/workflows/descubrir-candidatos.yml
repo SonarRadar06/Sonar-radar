@@ -1,0 +1,30 @@
+name: Descubrir candidatos
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  descubrir:
+    name: Descubrir posibles lanzamientos
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r recolector/requirements.txt
+
+      - name: Descubrir candidatos
+        run: python recolector/descubrir_candidatos.py
