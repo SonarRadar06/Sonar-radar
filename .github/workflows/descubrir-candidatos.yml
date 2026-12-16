@@ -2,29 +2,53 @@ name: Descubrir candidatos
 
 on:
   workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Prueba con datos ficticios"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
+concurrency:
+  group: recolector
+  cancel-in-progress: false
+
 jobs:
-  descubrir:
-    name: Descubrir posibles lanzamientos
+  recolectar:
+    name: Recolectar y cifrar
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
 
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Preparar Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Instalar dependencias
+      - name: Instalar herramientas
         run: |
-          python -m pip install --upgrade pip
-          pip install -r recolector/requirements.txt
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq age
+          pip install -q requests==2.32.4 feedparser==6.0.11
 
-      - name: Descubrir candidatos
-        run: python recolector/descubrir_candidatos.py
+      - name: Recolectar y cifrar
+        env:
+          AGE_PUBLIC_KEY: ${{ secrets.AGE_PUBLIC_KEY }}
+          MODO_PRUEBA: ${{ inputs.prueba }}
+          SALIDA: ${{ runner.temp }}/candidatos.age
+        run: python recolector/recolectar.py
+
+      - name: Subir archivo cifrado
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidatos-cifrados
+          path: ${{ runner.temp }}/candidatos.age
+          retention-days: 3
+          if-no-files-found: error
