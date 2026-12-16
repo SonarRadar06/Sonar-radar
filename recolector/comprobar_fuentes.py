@@ -8,7 +8,7 @@ import time
 import xml.etree.ElementTree as ET
 
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit, urlunsplit
+from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qsl, urlencode
 from urllib.robotparser import RobotFileParser
 
 import feedparser
@@ -72,7 +72,10 @@ def permitido(url):
 
 
 def normalizar_url(url):
+ """Normaliza enlaces conservando parámetros que identifican feeds."""
+
     partes = urlsplit(url)
+
     host = (partes.hostname or "").lower()
 
     if host.startswith("www."):
@@ -84,14 +87,22 @@ def normalizar_url(url):
 
     ruta = partes.path.rstrip("/") or "/"
 
+    # Conservamos los parámetros: Press Noise los utiliza
+    # para diferenciar sus categorías musicales.
+    parametros = sorted(parse_qsl(
+        partes.query,
+        keep_blank_values=True
+    ))
+
+    consulta = urlencode(parametros, doseq=True)
+
     return urlunsplit((
         partes.scheme.lower(),
         host,
         ruta,
-        "",
+        consulta,
         ""
     ))
-
 
 def informe(nombre, url, **datos):
     base = {
