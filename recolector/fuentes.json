@@ -1,0 +1,38 @@
+[
+  {
+    "nombre": "HeavyMusicGuide",
+    "feed": "https://heavyguide.no/feed/releases.xml"
+  },
+  {
+    "nombre": "Press Noise Metal",
+    "feed": "https://www.pressnoise.com/?feed=pn-feed&group=metal"
+  },
+  {
+    "nombre": "Press Noise Rock",
+    "feed": "https://www.pressnoise.com/?feed=pn-feed&group=rock"
+  },
+  {
+    "nombre": "Press Noise Experimental",
+    "feed": "https://www.pressnoise.com/?feed=pn-feed&group=experimental"
+  },
+  {
+    "nombre": "Press Noise Soul/Jazz/Blues",
+    "feed": "https://www.pressnoise.com/?feed=pn-feed&group=soul"
+  },
+  {
+    "nombre": "IDIOTEQ",
+    "portada": "https://idioteq.com/"
+  },
+  {
+    "nombre": "Distorted Sound",
+    "portada": "https://distortedsoundmag.com/"
+  },
+  {
+    "nombre": "No Ripcord",
+    "portada": "https://www.noripcord.com/"
+  },
+  {
+    "nombre": "Post-Punk.com",
+    "portada": "https://post-punk.com/"
+  }
+]
