@@ -6,7 +6,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 from urllib.robotparser import RobotFileParser
 
 import feedparser
@@ -23,6 +23,13 @@ VENTANA_DIAS = 30
 PISTAS = re.compile(
     r"\b(album|albums|ep|lp|debut|new record|new album|"
     r"full-length|studio album|tracklist)\b",
+    re.I
+)
+
+DESCARTAR = re.compile(
+    r"\b(interview|interviews|live review|live album|"
+    r"concert review|best albums|albums of the year|"
+    r"bubbling under|compilation|box set|anniversary collection)\b",
     re.I
 )
 
@@ -165,11 +172,40 @@ def descubrir():
 
                 texto = f"{titulo} {resumen}"
 
+                texto = f"{titulo} {resumen}"
+
+                if DESCARTAR.search(titulo):
+                    continue
+
                 if not PISTAS.search(texto):
                     continue
 
-                clave = enlace.split("#")[0]
+                partes = urlsplit(enlace)
 
+                parametros = [
+                    (k, v) for k, v in parse_qsl(
+                        partes.query,
+                        keep_blank_values=True
+                    )
+                    if not k.lower().startswith("utm_")
+                    and k.lower() not in ("fbclid", "gclid")
+                ]
+
+                clave = urlunsplit((
+                    partes.scheme.lower(),
+                    partes.netloc.lower(),
+                    partes.path.rstrip("/") or "/",
+                    urlencode(sorted(parametros), doseq=True),
+                    ""
+                ))
+
+                if clave not in candidatos:
+                    candidatos[clave] = {
+                        "titulo": titulo,
+                        "enlace": enlace,
+                        "fecha": fecha.strftime("%Y-%m-%d"),
+                        "fuentes": [nombre]
+                    }
                 if clave not in candidatos:
                     candidatos[clave] = {
                         "titulo": titulo,
