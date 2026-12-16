@@ -72,7 +72,7 @@ def permitido(url):
 
 
 def normalizar_url(url):
- """Normaliza enlaces conservando parámetros que identifican feeds."""
+    """Normaliza enlaces conservando parámetros que identifican feeds."""
 
     partes = urlsplit(url)
 
