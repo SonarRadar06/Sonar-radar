@@ -1,0 +1,47 @@
+name: Actualizar novedades
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+    - cron: "17 18 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-novedades
+  cancel-in-progress: false
+
+jobs:
+  recolectar:
+    name: Recolectar novedades
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install -q requests==2.32.4 feedparser==6.0.11
+
+      - name: Ejecutar recolector
+        run: python scripts/collect.py
+
+      - name: Publicar releases.json si ha cambiado
+        run: |
+          if git diff --quiet -- releases.json; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git config user.name "sonar-radar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add releases.json
+          git commit -m "Actualizar novedades"
+          git push
