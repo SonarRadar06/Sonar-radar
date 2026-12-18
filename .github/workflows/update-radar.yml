@@ -36,7 +36,7 @@ jobs:
 
       - name: Publicar releases.json si ha cambiado
         run: |
-          if git diff --quiet -- releases.json; then
+          if [ -z "$(git status --porcelain -- releases.json)" ]; then
             echo "Sin cambios."
             exit 0
           fi
