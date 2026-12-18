@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101114">
+<meta name="description" content="SONAR Radar: descubrimiento de novedades de metal, hardcore, punk y escenas afines.">
+<title>SONAR Radar</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#101114;--panel:#181a20;--panel2:#20232b;--line:#30333c;
+  --text:#f2f2f3;--muted:#a0a2aa;--accent:#e34d3d;--accent2:#d5ef58;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+html{background:var(--bg);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+button,input,select{font:inherit}
+a{color:inherit}
+header{border-bottom:1px solid var(--line);background:rgba(16,17,20,.96);position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}
+.head{max-width:1280px;margin:auto;padding:17px 22px 13px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.mark{width:37px;height:37px;display:grid;place-items:center;border:1px solid #555963;border-radius:10px;color:var(--accent);font-weight:900;font-size:19px;transform:skew(-7deg)}
+.brandname{font-size:20px;letter-spacing:.13em;font-weight:850;line-height:1.05}
+.brandname span{color:var(--accent)}
+.tagline{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-top:4px}
+.status{font-size:11px;color:var(--accent2);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+main{max-width:1280px;margin:auto;padding:26px 22px 60px}
+.intro{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:20px}
+h1{font-size:clamp(25px,4vw,36px);line-height:1.05;letter-spacing:-.04em;margin:0 0 8px;font-weight:850}
+.sub{margin:0;color:var(--muted);max-width:680px;font-size:13px}
+.counter{text-align:right;white-space:nowrap}
+.counter strong{display:block;font-size:27px;line-height:1;font-variant-numeric:tabular-nums}
+.counter span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.12em}
+.notice{border:1px solid #45402d;background:#211f19;color:#d4c9a8;border-radius:9px;padding:10px 13px;font-size:12px;margin:0 0 19px}
+.controls{display:grid;grid-template-columns:minmax(220px,1fr) minmax(180px,240px) auto;gap:9px;margin-bottom:15px}
+.field{width:100%;height:45px;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:9px;padding:0 13px;outline:none}
+.field:focus{border-color:var(--accent)}
+.searchwrap{position:relative}
+.searchwrap input{padding-left:39px}
+.searchicon{position:absolute;left:13px;top:11px;color:var(--muted);font-size:18px;pointer-events:none}
+.clear{height:45px;padding:0 15px;border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:9px;cursor:pointer}
+.clear:hover{color:var(--text);border-color:#666}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px;margin:0 1px 17px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 15px}
+.card{min-width:0}
+.art{display:block;position:relative;aspect-ratio:1/1;overflow:hidden;border-radius:9px;background:linear-gradient(140deg,#292c34,#17191e);border:1px solid #30333b}
+.art img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .35s ease}
+.card:hover .art img{transform:scale(1.035)}
+.noart{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:15px;background:radial-gradient(circle at 50% 35%,#343842,#17191e 70%)}
+.noart b{font-size:27px;letter-spacing:-.08em;color:#e4e5e8;opacity:.8}
+.noart span{font-size:9px;color:#9296a0;letter-spacing:.2em;text-transform:uppercase;margin-top:7px}
+.source{display:inline-block;margin-top:10px;color:var(--accent2);font-size:9px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.title{font-size:14px;font-weight:750;line-height:1.3;margin:4px 0 3px;overflow-wrap:anywhere}
+.date{font-size:11px;color:var(--muted)}
+.summary{font-size:11px;line-height:1.45;color:#a8aab1;margin:7px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.open{display:inline-flex;margin-top:9px;color:#e5e6e9;text-decoration:none;font-size:11px;font-weight:700;border-bottom:1px solid #646771;padding-bottom:2px}
+.open:hover{color:var(--accent2);border-color:var(--accent2)}
+.empty,.error{padding:42px 18px;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);grid-column:1/-1}
+.empty strong,.error strong{display:block;color:var(--text);font-size:16px;margin-bottom:6px}
+footer{max-width:1280px;margin:auto;padding:0 22px 30px;color:#777b84;font-size:10px;letter-spacing:.04em}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:760px){
+ .head{padding:14px 15px 11px}.brandname{font-size:18px}.tagline{font-size:9px}.status{font-size:9px}
+ main{padding:22px 15px 45px}.intro{align-items:flex-start}.counter strong{font-size:23px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:19px 11px}
+ .controls{grid-template-columns:1fr 1fr}.searchwrap{grid-column:1/-1}
+ .title{font-size:12px}.summary{font-size:10px}.source{font-size:8px}
+}
+@media(max-width:430px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:21px 12px}
+ .intro{gap:8px}.counter{padding-top:2px}.counter strong{font-size:21px}
+ .meta{align-items:flex-start;flex-direction:column;gap:3px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="head">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">S/</div>
+      <div><div class="brandname">SONAR <span>RADAR</span></div><div class="tagline">Heavy sounds · New signals</div></div>
+    </div>
+    <div class="status">● Radar activo</div>
+  </div>
+</header>
+<main>
+  <section class="intro">
+    <div>
+      <h1>Novedades detectadas</h1>
+      <p class="sub">Un radar de lanzamientos y noticias de metal, hardcore, punk, emo, post-hardcore y escenas afines.</p>
+    </div>
+    <div class="counter"><strong id="total">—</strong><span>entradas</span></div>
+  </section>
+  <div class="notice">Recopilación automática de distintas fuentes. No todas las entradas son necesariamente álbumes o EP confirmados: comprueba la fuente original antes de dar un lanzamiento por válido.</div>
+  <section class="controls" aria-label="Buscar y filtrar">
+    <div class="searchwrap"><span class="searchicon" aria-hidden="true">⌕</span><input id="search" class="field" type="search" placeholder="Buscar artista, disco o noticia…" autocomplete="off"></div>
+    <select id="source" class="field" aria-label="Filtrar por fuente"><option value="">Todas las fuentes</option></select>
+    <button id="reset" class="clear" type="button">Limpiar</button>
+  </section>
+  <div class="meta"><span id="shown">Cargando novedades…</span><span id="updated"></span></div>
+  <section id="grid" class="grid" aria-live="polite"></section>
+</main>
+<footer>SONAR RADAR · Las imágenes y los textos pertenecen a sus respectivas fuentes. SONAR enlaza a la publicación original.</footer>
+<script>
+(() => {
+  "use strict";
+  const grid = document.getElementById("grid");
+  const total = document.getElementById("total");
+  const shown = document.getElementById("shown");
+  const updated = document.getElementById("updated");
+  const search = document.getElementById("search");
+  const source = document.getElementById("source");
+  const reset = document.getElementById("reset");
+  let items = [];
+
+  const esc = value => String(value ?? "").replace(/[&<>"']/g, ch => ({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+  })[ch]);
+
+  function formatDate(value) {
+    if (!value) return "Fecha no indicada";
+    const d = new Date(value);
+    if (Number.isNaN(d.getTime())) return "Fecha no indicada";
+    return new Intl.DateTimeFormat("es-ES", {
+      day:"numeric", month:"short", year:"numeric"
+    }).format(d);
+  }
+
+  function cover(item) {
+    const title = esc(item.title || "Sin título");
+    if (item.image) {
+      const url = esc(item.image);
+      return `<div class="art"><img src="${url}" alt="Portada o imagen de ${title}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove();this.nextElementSibling.hidden=false"><div class="noart" hidden><b>SONAR</b><span>Sin imagen disponible</span></div></div>`;
+    }
+    const initial = esc((item.title || "S").trim().slice(0,1).toUpperCase());
+    return `<div class="art"><div class="noart"><b>${initial}</b><span>Sin imagen disponible</span></div></div>`;
+  }
+
+  function card(item) {
+    const title = esc(item.title || "Sin título");
+    const src = esc(item.source || "Fuente desconocida");
+    const summary = esc(item.summary || "");
+    const date = formatDate(item.date);
+    const url = /^https?:\/\//i.test(item.url || "") ? esc(item.url) : "";
+    return `<article class="card">
+      ${cover(item)}
+      <div class="source" title="${src}">${src}</div>
+      <div class="title">${title}</div>
+      <div class="date">${esc(date)}</div>
+      ${summary ? `<p class="summary">${summary}</p>` : ""}
+      ${url ? `<a class="open" href="${url}" target="_blank" rel="noopener noreferrer">Abrir publicación ↗</a>` : ""}
+    </article>`;
+  }
+
+  function render() {
+    const q = search.value.trim().toLocaleLowerCase("es");
+    const selectedSource = source.value;
+    const filtered = items.filter(item => {
+      const text = [item.title,item.summary,item.source].join(" ").toLocaleLowerCase("es");
+      return (!q || text.includes(q)) && (!selectedSource || item.source === selectedSource);
+    }).sort((a,b) => new Date(b.date || 0) - new Date(a.date || 0));
+
+    total.textContent = items.length.toLocaleString("es-ES");
+    shown.textContent = `Mostrando ${filtered.length.toLocaleString("es-ES")} de ${items.length.toLocaleString("es-ES")} entradas`;
+    if (!filtered.length) {
+      grid.innerHTML = `<div class="empty"><strong>No hay resultados</strong>Prueba con otro término o limpia los filtros.</div>`;
+      return;
+    }
+    grid.innerHTML = filtered.map(card).join("");
+  }
+
+  async function load() {
+    try {
+      const response = await fetch("./releases.json", {cache:"no-store"});
+      if (!response.ok) throw new Error(`No se pudo cargar releases.json (${response.status})`);
+      const data = await response.json();
+      items = Array.isArray(data.items) ? data.items : [];
+      const sources = [...new Set(items.map(x => x.source).filter(Boolean))].sort((a,b) => a.localeCompare(b,"es"));
+      source.innerHTML = '<option value="">Todas las fuentes</option>' +
+        sources.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join("");
+      if (data.updated_at) updated.textContent = `Actualizado: ${formatDate(data.updated_at)}`;
+      if (!items.length) {
+        grid.innerHTML = `<div class="empty"><strong>Aún no hay novedades</strong>El recolector todavía no ha publicado entradas.</div>`;
+        total.textContent = "0";
+        shown.textContent = "Sin entradas";
+        return;
+      }
+      render();
+    } catch (error) {
+      total.textContent = "—";
+      shown.textContent = "No se han podido cargar los datos";
+      grid.innerHTML = `<div class="error"><strong>Error al cargar el radar</strong>${esc(error.message)}<br>Comprueba que releases.json esté publicado en el repositorio.</div>`;
+    }
+  }
+
+  search.addEventListener("input", render);
+  source.addEventListener("change", render);
+  reset.addEventListener("click", () => { search.value = ""; source.value = ""; render(); });
+  load();
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
+})();
+</script>
+</body>
+</html>
