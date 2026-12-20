@@ -1,208 +1,212 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#101114">
-<meta name="description" content="SONAR Radar: descubrimiento de novedades de metal, hardcore, punk y escenas afines.">
 <title>SONAR Radar</title>
+<meta name="theme-color" content="#0d1420">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-192.png">
 <style>
-:root{
-  color-scheme:dark;
-  --bg:#101114;--panel:#181a20;--panel2:#20232b;--line:#30333c;
-  --text:#f2f2f3;--muted:#a0a2aa;--accent:#e34d3d;--accent2:#d5ef58;
-  --radius:12px;
-}
+:root{--bg:#0d1420;--sf:#151f31;--ln:#243249;--tx:#e6eaf2;--mu:#8a96ab;--ac:#8fd3e8;--p:#e5484d;--e:#3fb97a}
 *{box-sizing:border-box}
-html{background:var(--bg);scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-button,input,select{font:inherit}
-a{color:inherit}
-header{border-bottom:1px solid var(--line);background:rgba(16,17,20,.96);position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}
-.head{max-width:1280px;margin:auto;padding:17px 22px 13px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:12px;min-width:0}
-.mark{width:37px;height:37px;display:grid;place-items:center;border:1px solid #555963;border-radius:10px;color:var(--accent);font-weight:900;font-size:19px;transform:skew(-7deg)}
-.brandname{font-size:20px;letter-spacing:.13em;font-weight:850;line-height:1.05}
-.brandname span{color:var(--accent)}
-.tagline{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-top:4px}
-.status{font-size:11px;color:var(--accent2);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
-main{max-width:1280px;margin:auto;padding:26px 22px 60px}
-.intro{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:20px}
-h1{font-size:clamp(25px,4vw,36px);line-height:1.05;letter-spacing:-.04em;margin:0 0 8px;font-weight:850}
-.sub{margin:0;color:var(--muted);max-width:680px;font-size:13px}
-.counter{text-align:right;white-space:nowrap}
-.counter strong{display:block;font-size:27px;line-height:1;font-variant-numeric:tabular-nums}
-.counter span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.12em}
-.notice{border:1px solid #45402d;background:#211f19;color:#d4c9a8;border-radius:9px;padding:10px 13px;font-size:12px;margin:0 0 19px}
-.controls{display:grid;grid-template-columns:minmax(220px,1fr) minmax(180px,240px) auto;gap:9px;margin-bottom:15px}
-.field{width:100%;height:45px;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:9px;padding:0 13px;outline:none}
-.field:focus{border-color:var(--accent)}
-.searchwrap{position:relative}
-.searchwrap input{padding-left:39px}
-.searchicon{position:absolute;left:13px;top:11px;color:var(--muted);font-size:18px;pointer-events:none}
-.clear{height:45px;padding:0 15px;border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:9px;cursor:pointer}
-.clear:hover{color:var(--text);border-color:#666}
-.meta{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px;margin:0 1px 17px}
-.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 15px}
-.card{min-width:0}
-.art{display:block;position:relative;aspect-ratio:1/1;overflow:hidden;border-radius:9px;background:linear-gradient(140deg,#292c34,#17191e);border:1px solid #30333b}
-.art img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .35s ease}
-.card:hover .art img{transform:scale(1.035)}
-.noart{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:15px;background:radial-gradient(circle at 50% 35%,#343842,#17191e 70%)}
-  .noart[hidden]{display:none}
-.noart b{font-size:27px;letter-spacing:-.08em;color:#e4e5e8;opacity:.8}
-.noart span{font-size:9px;color:#9296a0;letter-spacing:.2em;text-transform:uppercase;margin-top:7px}
-.source{display:inline-block;margin-top:10px;color:var(--accent2);font-size:9px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.title{font-size:14px;font-weight:750;line-height:1.3;margin:4px 0 3px;overflow-wrap:anywhere}
-.date{font-size:11px;color:var(--muted)}
-.summary{font-size:11px;line-height:1.45;color:#a8aab1;margin:7px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.open{display:inline-flex;margin-top:9px;color:#e5e6e9;text-decoration:none;font-size:11px;font-weight:700;border-bottom:1px solid #646771;padding-bottom:2px}
-.open:hover{color:var(--accent2);border-color:var(--accent2)}
-.empty,.error{padding:42px 18px;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);grid-column:1/-1}
-.empty strong,.error strong{display:block;color:var(--text);font-size:16px;margin-bottom:6px}
-footer{max-width:1280px;margin:auto;padding:0 22px 30px;color:#777b84;font-size:10px;letter-spacing:.04em}
-@media(max-width:1050px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:760px){
- .head{padding:14px 15px 11px}.brandname{font-size:18px}.tagline{font-size:9px}.status{font-size:9px}
- main{padding:22px 15px 45px}.intro{align-items:flex-start}.counter strong{font-size:23px}
- .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:19px 11px}
- .controls{grid-template-columns:1fr 1fr}.searchwrap{grid-column:1/-1}
- .title{font-size:12px}.summary{font-size:10px}.source{font-size:8px}
-}
-@media(max-width:430px){
- .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:21px 12px}
- .intro{gap:8px}.counter{padding-top:2px}.counter strong{font-size:21px}
- .meta{align-items:flex-start;flex-direction:column;gap:3px}
-}
+html,body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+body{padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--ln);padding:10px 14px}
+.top{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+h1{font-size:19px;margin:0;font-weight:700;letter-spacing:.02em}
+nav{display:flex;gap:4px}
+nav button,.chip,.btn{background:none;border:1px solid transparent;color:var(--mu);padding:6px 12px;border-radius:6px;font:inherit;cursor:pointer}
+nav button[aria-selected=true],.chip[aria-pressed=true]{color:var(--tx);background:var(--sf);border-color:var(--ln)}
+.btn{border-color:var(--ln);color:var(--tx)}
+.btn:hover,nav button:hover,.chip:hover{border-color:var(--ac)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+input,select{background:var(--sf);border:1px solid var(--ln);color:var(--tx);border-radius:6px;padding:7px 10px;font:inherit;min-width:0}
+input[type=search]{flex:1 1 200px}
+main{padding:14px;max-width:1500px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.card{position:relative}
+.cov{display:block;width:100%;aspect-ratio:1;border:0;padding:0;border-radius:4px;overflow:hidden;background:var(--sf);cursor:pointer;position:relative}
+.cov img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:42px;color:var(--ln)}
+.dot{position:absolute;left:0;top:0;width:0;height:0;border-style:solid;border-width:26px 26px 0 0;border-color:transparent;pointer-events:none}
+.s-P .dot{border-top-color:var(--p)}.s-E .dot{border-top-color:var(--e)}
+.mk{position:absolute;right:6px;bottom:6px;display:flex;gap:4px;opacity:0;transition:opacity .12s}
+.card:hover .mk,.card:focus-within .mk{opacity:1}
+@media(hover:none){.mk{opacity:1}}
+.mk button{width:28px;height:28px;border-radius:50%;border:1px solid #fff5;background:#0d1420cc;color:#fff;font:700 12px system-ui;cursor:pointer}
+.mk button[aria-pressed=true].p{background:var(--p);border-color:var(--p)}
+.mk button[aria-pressed=true].e{background:var(--e);border-color:var(--e)}
+.t{margin-top:6px;font-weight:600;line-height:1.25;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.a{color:var(--mu);font-size:13px}
+.vacio{color:var(--mu);padding:40px 0;text-align:center}
+dialog{background:var(--sf);color:var(--tx);border:1px solid var(--ln);border-radius:10px;padding:0;width:min(720px,94vw);max-height:90vh}
+dialog::backdrop{background:#000a}
+.fi{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:20px;padding:20px}
+@media(max-width:600px){.fi{grid-template-columns:1fr}}
+.fi img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;background:var(--bg)}
+.fi h2{margin:0 0 2px;font-size:22px;line-height:1.2}
+.fi dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:14px 0}
+.fi dt{color:var(--mu)}.fi dd{margin:0}
+.fi a{color:var(--ac)}
+.fi ul{margin:6px 0;padding-left:18px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.cerrar{float:right;margin:10px 10px 0 0}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.bar .sp{flex:1}
 </style>
 </head>
 <body>
 <header>
-  <div class="head">
-    <div class="brand">
-      <div class="mark" aria-hidden="true">S/</div>
-      <div><div class="brandname">SONAR <span>RADAR</span></div><div class="tagline">Heavy sounds · New signals</div></div>
-    </div>
-    <div class="status">● Radar activo</div>
+  <div class="top">
+    <h1>SONAR Radar</h1>
+    <nav role="tablist">
+      <button role="tab" id="tR" aria-selected="true">Radar</button>
+      <button role="tab" id="tC" aria-selected="false">Mi colección</button>
+    </nav>
+  </div>
+  <div class="filters">
+    <input type="search" id="q" placeholder="Buscar banda o disco" aria-label="Buscar">
+    <select id="g" aria-label="Género"><option value="">Todos los géneros</option></select>
+    <select id="y" aria-label="Año"><option value="">Todos los años</option></select>
+    <select id="ty" aria-label="Tipo"><option value="">Álbum y EP</option><option value="album">Álbum</option><option value="ep">EP</option></select>
   </div>
 </header>
 <main>
-  <section class="intro">
-    <div>
-      <h1>Novedades detectadas</h1>
-      <p class="sub">Un radar de lanzamientos y noticias de metal, hardcore, punk, emo, post-hardcore y escenas afines.</p>
-    </div>
-    <div class="counter"><strong id="total">—</strong><span>entradas</span></div>
-  </section>
-  <div class="notice">Recopilación automática de distintas fuentes. No todas las entradas son necesariamente álbumes o EP confirmados: comprueba la fuente original antes de dar un lanzamiento por válido.</div>
-  <section class="controls" aria-label="Buscar y filtrar">
-    <div class="searchwrap"><span class="searchicon" aria-hidden="true">⌕</span><input id="search" class="field" type="search" placeholder="Buscar artista, disco o noticia…" autocomplete="off"></div>
-    <select id="source" class="field" aria-label="Filtrar por fuente"><option value="">Todas las fuentes</option></select>
-    <button id="reset" class="clear" type="button">Limpiar</button>
-  </section>
-  <div class="meta"><span id="shown">Cargando novedades…</span><span id="updated"></span></div>
-  <section id="grid" class="grid" aria-live="polite"></section>
+  <div id="barC" class="bar" hidden>
+    <button class="chip" id="fP" aria-pressed="true">Pendientes</button>
+    <button class="chip" id="fE" aria-pressed="false">Escuchados</button>
+    <span class="sp"></span>
+    <button class="btn" id="exp">Exportar mis datos</button>
+    <button class="btn" id="imp">Importar</button>
+    <input type="file" id="file" accept="application/json" hidden>
+  </div>
+  <div id="grid" class="grid"></div>
+  <div id="vacio" class="vacio" hidden></div>
 </main>
-<footer>SONAR RADAR · Las imágenes y los textos pertenecen a sus respectivas fuentes. SONAR enlaza a la publicación original.</footer>
+<dialog id="dlg"></dialog>
+
 <script>
-(() => {
-  "use strict";
-  const grid = document.getElementById("grid");
-  const total = document.getElementById("total");
-  const shown = document.getElementById("shown");
-  const updated = document.getElementById("updated");
-  const search = document.getElementById("search");
-  const source = document.getElementById("source");
-  const reset = document.getElementById("reset");
-  let items = [];
+(function(){
+"use strict";
+var KEY="sonar_personal_v1", cat=[], per={}, vista="R", fcol="P";
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function safeUrl(u){return /^https?:\/\//i.test(u)?u:"#"}
+function load(){try{per=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){per={}}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(per))}catch(e){}}
+function fecha(d){var p=d.split("-");return new Date(p[0],p[1]-1,p[2]).toLocaleDateString("es-ES",{day:"numeric",month:"long",year:"numeric"})}
+function tipo(t){return t==="ep"?"EP":"Álbum"}
 
-  const esc = value => String(value ?? "").replace(/[&<>"']/g, ch => ({
-    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
-  })[ch]);
+function setEstado(d,s){
+  var cur=per[d.id]&&per[d.id].s;
+  if(cur===s){delete per[d.id]}
+  else{per[d.id]={s:s,a:d.artist,t:d.title,c:d.cover,d:d.date,y:d.type}}
+  save();pintar();
+  if($("dlg").open)ficha(d.id);
+}
 
-  function formatDate(value) {
-    if (!value) return "Fecha no indicada";
-    const d = new Date(value);
-    if (Number.isNaN(d.getTime())) return "Fecha no indicada";
-    return new Intl.DateTimeFormat("es-ES", {
-      day:"numeric", month:"short", year:"numeric"
-    }).format(d);
+function lista(){
+  var q=$("q").value.trim().toLowerCase(),g=$("g").value,y=$("y").value,ty=$("ty").value;
+  var base=cat.slice();
+  if(vista==="C"){
+    var ids={};cat.forEach(function(d){ids[d.id]=1});
+    Object.keys(per).forEach(function(id){
+      if(!ids[id]){var p=per[id];base.push({id:id,artist:p.a,title:p.t,cover:p.c,date:p.d||"",type:p.y||"album",genres:[],links:[],sources:[]})}
+    });
+    base=base.filter(function(d){return per[d.id]&&per[d.id].s===fcol});
   }
+  return base.filter(function(d){
+    return(!q||(d.artist+" "+d.title).toLowerCase().indexOf(q)>-1)
+      &&(!g||d.genres.indexOf(g)>-1)&&(!y||d.date.slice(0,4)===y)&&(!ty||d.type===ty)
+  }).sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0});
+}
 
-  function cover(item) {
-    const title = esc(item.title || "Sin título");
-    if (item.image) {
-      const url = esc(item.image);
-      return `<div class="art"><img src="${url}" alt="Portada o imagen de ${title}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove();this.nextElementSibling.hidden=false"><div class="noart" hidden><b>SONAR</b><span>Sin imagen disponible</span></div></div>`;
-    }
-    const initial = esc((item.title || "S").trim().slice(0,1).toUpperCase());
-    return `<div class="art"><div class="noart"><b>${initial}</b><span>Sin imagen disponible</span></div></div>`;
-  }
+function pintar(){
+  var L=lista(),h="";
+  L.forEach(function(d){
+    var s=per[d.id]&&per[d.id].s||"";
+    h+='<article class="card s-'+s+'" data-id="'+esc(d.id)+'">'
+     +'<button class="cov" data-open="'+esc(d.id)+'" aria-label="Abrir '+esc(d.artist)+' – '+esc(d.title)+'">'
+     +'<span class="ph" aria-hidden="true">'+esc((d.artist||"?").charAt(0))+'</span>'
+     +'<img loading="lazy" alt="" src="'+esc(safeUrl(d.cover||""))+'" onerror="this.remove()"><span class="dot"></span></button>'
+     +'<div class="mk"><button class="p" data-s="P" aria-pressed="'+(s==="P")+'" aria-label="Pendiente" title="Pendiente">P</button>'
+     +'<button class="e" data-s="E" aria-pressed="'+(s==="E")+'" aria-label="Escuchado" title="Escuchado">E</button></div>'
+     +'<div class="t">'+esc(d.title)+'</div><div class="a">'+esc(d.artist)+'</div></article>';
+  });
+  $("grid").innerHTML=h;
+  var v=$("vacio");
+  v.hidden=L.length>0;
+  if(!L.length)v.textContent=cat.length?(vista==="C"?"No hay discos en esta lista. Márcalos con P o E desde el Radar.":"Ningún disco coincide con los filtros."):"El catálogo aún está vacío. Lanza el flujo «Actualizar catálogo» en GitHub Actions.";
+}
 
-  function card(item) {
-    const title = esc(item.title || "Sin título");
-    const src = esc(item.source || "Fuente desconocida");
-    const summary = esc(item.summary || "");
-    const date = formatDate(item.date);
-    const url = /^https?:\/\//i.test(item.url || "") ? esc(item.url) : "";
-    return `<article class="card">
-      ${cover(item)}
-      <div class="source" title="${src}">${src}</div>
-      <div class="title">${title}</div>
-      <div class="date">${esc(date)}</div>
-      ${summary ? `<p class="summary">${summary}</p>` : ""}
-      ${url ? `<a class="open" href="${url}" target="_blank" rel="noopener noreferrer">Abrir publicación ↗</a>` : ""}
-    </article>`;
-  }
+function ficha(id){
+  var d=cat.filter(function(x){return x.id===id})[0];
+  if(!d&&per[id]){var p=per[id];d={id:id,artist:p.a,title:p.t,cover:p.c,date:p.d||"",type:p.y||"album",genres:[],links:[],sources:[]}}
+  if(!d)return;
+  var s=per[id]&&per[id].s||"";
+  var enl=d.links.map(function(l){return'<li><a href="'+esc(safeUrl(l.url))+'" target="_blank" rel="noopener noreferrer">'+esc(l.name)+'</a></li>'}).join("");
+  $("dlg").innerHTML='<button class="btn cerrar" id="cl">Cerrar</button><div class="fi"><img alt="Portada de '+esc(d.title)+'" src="'+esc(safeUrl(d.cover||""))+'" onerror="this.style.visibility=\'hidden\'">'
+   +'<div><h2>'+esc(d.title)+'</h2><div class="a">'+esc(d.artist)+'</div><dl>'
+   +'<dt>Publicado</dt><dd>'+(d.date?esc(fecha(d.date)):"—")+'</dd><dt>Formato</dt><dd>'+tipo(d.type)+'</dd>'
+   +(d.genres.length?'<dt>Géneros</dt><dd>'+esc(d.genres.join(", "))+'</dd>':"")
+   +(d.sources.length?'<dt>Confirmado en</dt><dd>'+esc(d.sources.join(", "))+'</dd>':"")
+   +'</dl>'+(enl?'<div class="a">Fuentes</div><ul>'+enl+'</ul>':"")
+   +'<div class="row"><button class="chip" data-fs="P" aria-pressed="'+(s==="P")+'">Pendiente</button><button class="chip" data-fs="E" aria-pressed="'+(s==="E")+'">Escuchado</button></div></div></div>';
+  if(!$("dlg").open)$("dlg").showModal();
+  $("cl").onclick=function(){$("dlg").close()};
+  Array.prototype.forEach.call($("dlg").querySelectorAll("[data-fs]"),function(b){b.onclick=function(){setEstado(d,b.dataset.fs)}});
+}
 
-  function render() {
-    const q = search.value.trim().toLocaleLowerCase("es");
-    const selectedSource = source.value;
-    const filtered = items.filter(item => {
-      const text = [item.title,item.summary,item.source].join(" ").toLocaleLowerCase("es");
-      return (!q || text.includes(q)) && (!selectedSource || item.source === selectedSource);
-    }).sort((a,b) => new Date(b.date || 0) - new Date(a.date || 0));
+function getD(id){return cat.filter(function(x){return x.id===id})[0]||(per[id]&&{id:id,artist:per[id].a,title:per[id].t,cover:per[id].c,date:per[id].d||"",type:per[id].y||"album"})}
 
-    total.textContent = items.length.toLocaleString("es-ES");
-    shown.textContent = `Mostrando ${filtered.length.toLocaleString("es-ES")} de ${items.length.toLocaleString("es-ES")} entradas`;
-    if (!filtered.length) {
-      grid.innerHTML = `<div class="empty"><strong>No hay resultados</strong>Prueba con otro término o limpia los filtros.</div>`;
-      return;
-    }
-    grid.innerHTML = filtered.map(card).join("");
-  }
+$("grid").addEventListener("click",function(e){
+  var b=e.target.closest("[data-s]"),o=e.target.closest("[data-open]");
+  if(b){var id=b.closest(".card").dataset.id,d=getD(id);if(d)setEstado(d,b.dataset.s);return}
+  if(o)ficha(o.dataset.open);
+});
+$("dlg").addEventListener("click",function(e){if(e.target===$("dlg"))$("dlg").close()});
 
-  async function load() {
-    try {
-      const response = await fetch("./releases.json", {cache:"no-store"});
-      if (!response.ok) throw new Error(`No se pudo cargar releases.json (${response.status})`);
-      const data = await response.json();
-      items = Array.isArray(data.items) ? data.items : [];
-      const sources = [...new Set(items.map(x => x.source).filter(Boolean))].sort((a,b) => a.localeCompare(b,"es"));
-      source.innerHTML = '<option value="">Todas las fuentes</option>' +
-        sources.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join("");
-      if (data.updated_at) updated.textContent = `Actualizado: ${formatDate(data.updated_at)}`;
-      if (!items.length) {
-        grid.innerHTML = `<div class="empty"><strong>Aún no hay novedades</strong>El recolector todavía no ha publicado entradas.</div>`;
-        total.textContent = "0";
-        shown.textContent = "Sin entradas";
-        return;
-      }
-      render();
-    } catch (error) {
-      total.textContent = "—";
-      shown.textContent = "No se han podido cargar los datos";
-      grid.innerHTML = `<div class="error"><strong>Error al cargar el radar</strong>${esc(error.message)}<br>Comprueba que releases.json esté publicado en el repositorio.</div>`;
-    }
-  }
+function vistaSet(v){
+  vista=v;
+  $("tR").setAttribute("aria-selected",v==="R");$("tC").setAttribute("aria-selected",v==="C");
+  $("barC").hidden=v!=="C";pintar();
+}
+$("tR").onclick=function(){vistaSet("R")};
+$("tC").onclick=function(){vistaSet("C")};
+function col(c){fcol=c;$("fP").setAttribute("aria-pressed",c==="P");$("fE").setAttribute("aria-pressed",c==="E");pintar()}
+$("fP").onclick=function(){col("P")};$("fE").onclick=function(){col("E")};
+["q","g","y","ty"].forEach(function(i){$(i).addEventListener("input",pintar)});
 
-  search.addEventListener("input", render);
-  source.addEventListener("change", render);
-  reset.addEventListener("click", () => { search.value = ""; source.value = ""; render(); });
-  load();
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
+$("exp").onclick=function(){
+  var blob=new Blob([JSON.stringify({version:1,exportado:new Date().toISOString(),datos:per},null,1)],{type:"application/json"});
+  var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="sonar-mis-datos.json";a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},1000);
+};
+$("imp").onclick=function(){$("file").click()};
+$("file").onchange=function(){
+  var f=this.files[0];if(!f)return;var r=new FileReader();
+  r.onload=function(){
+    try{
+      var j=JSON.parse(r.result),dat=j.datos||j,n=0;
+      Object.keys(dat).forEach(function(id){var x=dat[id];if(x&&(x.s==="P"||x.s==="E")){per[id]=x;n++}});
+      save();pintar();alert("Importados "+n+" discos.");
+    }catch(e){alert("El archivo no es válido.")}
+  };
+  r.readAsText(f);this.value="";
+};
+
+function opciones(){
+  var gs={},ys={};
+  cat.forEach(function(d){d.genres.forEach(function(g){gs[g]=(gs[g]||0)+1});if(d.date)ys[d.date.slice(0,4)]=1});
+  Object.keys(gs).sort().forEach(function(g){$("g").insertAdjacentHTML("beforeend",'<option value="'+esc(g)+'">'+esc(g)+'</option>')});
+  Object.keys(ys).sort().reverse().forEach(function(y){$("y").insertAdjacentHTML("beforeend",'<option>'+y+'</option>')});
+}
+
+load();
+fetch("data/catalogo.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()})
+ .then(function(j){cat=j.items||[]}).catch(function(){cat=[]})
+ .then(function(){opciones();pintar()});
+if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
 })();
 </script>
 </body>
