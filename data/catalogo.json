@@ -1,0 +1,253 @@
+{
+ "updated_at": "2026-12-20T15:30:42+00:00",
+ "count": 10,
+ "items": [
+  {
+   "id": "42ddc397-6be5-4f89-b688-9f8d4f5cf187",
+   "artist": "Void Sector Zero",
+   "title": "Dead Space Enigma",
+   "type": "album",
+   "date": "2026-12-11",
+   "genres": [
+    "progressive metal",
+    "thrash metal",
+    "death metal",
+    "technical death metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/42ddc397-6be5-4f89-b688-9f8d4f5cf187/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Heavy Music Guide"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/42ddc397-6be5-4f89-b688-9f8d4f5cf187"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/band/void-sector-zero"
+    }
+   ]
+  },
+  {
+   "id": "b47c9625-9d0f-463c-b20d-62127c6d8b35",
+   "artist": "Critical Fear",
+   "title": "Dark Fate",
+   "type": "album",
+   "date": "2026-12-11",
+   "genres": [
+    "thrash metal",
+    "death metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/b47c9625-9d0f-463c-b20d-62127c6d8b35/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Heavy Music Guide"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/b47c9625-9d0f-463c-b20d-62127c6d8b35"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/band/critical-fear"
+    }
+   ]
+  },
+  {
+   "id": "86504932-ef51-439d-81ce-4d790a971fff",
+   "artist": "Heal",
+   "title": "One",
+   "type": "album",
+   "date": "2026-12-05",
+   "genres": [
+    "metalcore",
+    "post-hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/86504932-ef51-439d-81ce-4d790a971fff/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Metalitalia"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/86504932-ef51-439d-81ce-4d790a971fff"
+    },
+    {
+     "name": "Metalitalia",
+     "url": "https://metalitalia.com/live_report/oathbreaker-portrayal-of-guilt-healing-wound/"
+    }
+   ]
+  },
+  {
+   "id": "b4e40b14-a80c-4217-a79e-e35fae819f43",
+   "artist": "Oakenthrone",
+   "title": "Ad Silvam",
+   "type": "album",
+   "date": "2026-11-27",
+   "genres": [
+    "black metal",
+    "atmospheric black metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/b4e40b14-a80c-4217-a79e-e35fae819f43/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Heavy Music Guide"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/b4e40b14-a80c-4217-a79e-e35fae819f43"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/band/oakenthrone"
+    }
+   ]
+  },
+  {
+   "id": "2cad7c71-b56f-4023-b80e-13b9937f2a0a",
+   "artist": "Monovoid",
+   "title": "Dissolving the Brain",
+   "type": "album",
+   "date": "2026-11-27",
+   "genres": [
+    "progressive metal",
+    "post-hardcore",
+    "sludge metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/2cad7c71-b56f-4023-b80e-13b9937f2a0a/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Heavy Music Guide"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/2cad7c71-b56f-4023-b80e-13b9937f2a0a"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/releases/?rel=1758"
+    }
+   ]
+  },
+  {
+   "id": "631f777c-d2a6-45b6-8435-b98d91c29aaa",
+   "artist": "Aodon",
+   "title": "Khamsin",
+   "type": "album",
+   "date": "2026-11-27",
+   "genres": [
+    "atmospheric black metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/631f777c-d2a6-45b6-8435-b98d91c29aaa/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Heavy Music Guide"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/631f777c-d2a6-45b6-8435-b98d91c29aaa"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/releases/?rel=1736"
+    }
+   ]
+  },
+  {
+   "id": "f6b387d8-89a2-4eff-bfce-bcece2e447dc",
+   "artist": "Däahl",
+   "title": "Descend",
+   "type": "album",
+   "date": "2026-11-24",
+   "genres": [
+    "black metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/f6b387d8-89a2-4eff-bfce-bcece2e447dc/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Heavy Music Guide"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/f6b387d8-89a2-4eff-bfce-bcece2e447dc"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/releases/?rel=1740"
+    }
+   ]
+  },
+  {
+   "id": "9a0deac2-de8d-42cf-a220-ca24d7d4aa19",
+   "artist": "Atlas Sound",
+   "title": "Thanatos",
+   "type": "album",
+   "date": "2026-11-20",
+   "genres": [
+    "alternative rock",
+    "shoegaze",
+    "indie rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/9a0deac2-de8d-42cf-a220-ca24d7d4aa19/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/9a0deac2-de8d-42cf-a220-ca24d7d4aa19"
+    }
+   ]
+  },
+  {
+   "id": "043618f0-7baa-46f7-91c4-62c1077207f3",
+   "artist": "Headbussa",
+   "title": "Survival Measures",
+   "type": "album",
+   "date": "2026-11-13",
+   "genres": [
+    "beatdown hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/043618f0-7baa-46f7-91c4-62c1077207f3/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/043618f0-7baa-46f7-91c4-62c1077207f3"
+    }
+   ]
+  },
+  {
+   "id": "09f9581c-52b0-4d2b-bb1b-d5902830b8c1",
+   "artist": "U2",
+   "title": "Carnaval de Luz",
+   "type": "album",
+   "date": "2026-11-12",
+   "genres": [
+    "rock",
+    "alternative rock",
+    "pop rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/09f9581c-52b0-4d2b-bb1b-d5902830b8c1/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/09f9581c-52b0-4d2b-bb1b-d5902830b8c1"
+    }
+   ]
+  }
+ ]
+}
