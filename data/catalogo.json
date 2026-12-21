@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T06:35:54+00:00",
- "count": 104,
+ "updated_at": "2026-12-21T13:35:01+00:00",
+ "count": 234,
  "items": [
   {
    "id": "39a3e3e4-91b1-4a4f-a1b9-a52ba450e216",
@@ -9,7 +9,7 @@
    "type": "album",
    "date": "2026-12-21",
    "genres": [
-    "progressive rock"
+    "Rock Progresivo / Experimental"
    ],
    "cover": "https://coverartarchive.org/release-group/39a3e3e4-91b1-4a4f-a1b9-a52ba450e216/front-500",
    "sources": [
@@ -23,13 +23,35 @@
    ]
   },
   {
+   "id": "6231be9f-61f4-497a-8408-8a0d0e0d6014",
+   "artist": "Cross Thy Heart",
+   "title": "INCONSOLABLE LIVIDITY",
+   "type": "album",
+   "date": "2026-12-21",
+   "genres": [
+    "Death Metal",
+    "Metalcore / Deathcore",
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/6231be9f-61f4-497a-8408-8a0d0e0d6014/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/6231be9f-61f4-497a-8408-8a0d0e0d6014"
+    }
+   ]
+  },
+  {
    "id": "702f9748-2b52-4bb7-afb8-2889612b724f",
    "artist": "Struck",
    "title": "Born From the Things You Ignore",
    "type": "ep",
    "date": "2026-12-20",
    "genres": [
-    "hardcore punk"
+    "Hardcore"
    ],
    "cover": "https://coverartarchive.org/release-group/702f9748-2b52-4bb7-afb8-2889612b724f/front-500",
    "sources": [
@@ -49,10 +71,10 @@
    "type": "ep",
    "date": "2026-12-18",
    "genres": [
-    "heavy metal",
-    "progressive metal",
-    "thrash metal",
-    "metal"
+    "Thrash Metal",
+    "Heavy Metal",
+    "Doom / Sludge / Post-Metal",
+    "Metal Progresivo"
    ],
    "cover": "https://coverartarchive.org/release-group/ca071592-0210-4e14-ba29-1b10a40352ec/front-500",
    "sources": [
@@ -72,9 +94,7 @@
    "type": "album",
    "date": "2026-12-18",
    "genres": [
-    "rock",
-    "alternative rock",
-    "psychedelic rock"
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/b1ff9e39-388a-4604-9544-6e907ffb7104/front-500",
    "sources": [
@@ -94,8 +114,7 @@
    "type": "album",
    "date": "2026-12-16",
    "genres": [
-    "experimental",
-    ": post-punk"
+    "Post-Punk"
    ],
    "cover": "https://coverartarchive.org/release-group/1b140983-bbf9-4fed-9492-6f8b2130e224/front-500",
    "sources": [
@@ -115,10 +134,9 @@
    "type": "album",
    "date": "2026-12-11",
    "genres": [
-    "progressive metal",
-    "thrash metal",
-    "death metal",
-    "technical death metal"
+    "Death Metal",
+    "Thrash Metal",
+    "Metal Progresivo"
    ],
    "cover": "https://coverartarchive.org/release-group/42ddc397-6be5-4f89-b688-9f8d4f5cf187/front-500",
    "sources": [
@@ -143,8 +161,8 @@
    "type": "album",
    "date": "2026-12-11",
    "genres": [
-    "math rock",
-    "emo"
+    "Post-Hardcore / Emo",
+    "Rock Progresivo / Experimental"
    ],
    "cover": "https://coverartarchive.org/release-group/6e9bcd41-2146-4d58-8718-361c6945238e/front-500",
    "sources": [
@@ -164,8 +182,8 @@
    "type": "album",
    "date": "2026-12-11",
    "genres": [
-    "thrash metal",
-    "death metal"
+    "Death Metal",
+    "Thrash Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/b47c9625-9d0f-463c-b20d-62127c6d8b35/front-500",
    "sources": [
@@ -190,7 +208,7 @@
    "type": "ep",
    "date": "2026-12-11",
    "genres": [
-    "hardcore punk"
+    "Hardcore"
    ],
    "cover": "https://coverartarchive.org/release-group/63a6549c-e403-4cea-bea3-a1c8bad514b3/front-500",
    "sources": [
@@ -210,7 +228,7 @@
    "type": "album",
    "date": "2026-12-11",
    "genres": [
-    "hardcore punk"
+    "Hardcore"
    ],
    "cover": "https://coverartarchive.org/release-group/8dd2fd32-4842-4fa5-a64e-fe43371a6a5d/front-500",
    "sources": [
@@ -230,8 +248,8 @@
    "type": "ep",
    "date": "2026-12-11",
    "genres": [
-    "hardcore punk",
-    "street punk"
+    "Hardcore",
+    "Punk"
    ],
    "cover": "https://coverartarchive.org/release-group/fb9dd1a7-e080-4aad-85e4-1666265a8774/front-500",
    "sources": [
@@ -251,7 +269,7 @@
    "type": "ep",
    "date": "2026-12-11",
    "genres": [
-    "beatdown hardcore"
+    "Hardcore"
    ],
    "cover": "https://coverartarchive.org/release-group/9b72c32d-cfc1-4cd9-bff4-b0ccafbca02d/front-500",
    "sources": [
@@ -271,8 +289,7 @@
    "type": "album",
    "date": "2026-12-10",
    "genres": [
-    "shoegaze",
-    "noise pop"
+    "Shoegaze / Noise Rock"
    ],
    "cover": "https://coverartarchive.org/release-group/a42b3a60-7ce2-49ef-ace3-8aedb39d6c32/front-500",
    "sources": [
@@ -292,9 +309,8 @@
    "type": "ep",
    "date": "2026-12-10",
    "genres": [
-    "metal",
-    "beatdown hardcore",
-    "slam death metal"
+    "Death Metal",
+    "Hardcore"
    ],
    "cover": "https://coverartarchive.org/release-group/6f53ac0f-a126-4b34-b6a2-aab423c93249/front-500",
    "sources": [
@@ -314,7 +330,7 @@
    "type": "ep",
    "date": "2026-12-09",
    "genres": [
-    "hardcore punk"
+    "Hardcore"
    ],
    "cover": "https://coverartarchive.org/release-group/b9251ff3-befd-4149-b1ed-998685f05287/front-500",
    "sources": [
@@ -334,10 +350,7 @@
    "type": "ep",
    "date": "2026-12-09",
    "genres": [
-    "grindcore",
-    "mathcore",
-    "emoviolence",
-    "sasscore"
+    "Grindcore"
    ],
    "cover": "https://coverartarchive.org/release-group/b02fd815-30e9-42d7-b76b-fe79b4954997/front-500",
    "sources": [
@@ -357,8 +370,7 @@
    "type": "album",
    "date": "2026-12-09",
    "genres": [
-    "rock",
-    "alternative rock"
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/72b29023-f0bc-4e2a-b9bb-550cc2ca4ee9/front-500",
    "sources": [
@@ -378,8 +390,8 @@
    "type": "album",
    "date": "2026-12-08",
    "genres": [
-    "post punk",
-    "psycho punk"
+    "Punk",
+    "Post-Punk"
    ],
    "cover": "https://coverartarchive.org/release-group/7c315021-b6b8-4ceb-a4ff-40ac15c18520/front-500",
    "sources": [
@@ -399,8 +411,8 @@
    "type": "album",
    "date": "2026-12-05",
    "genres": [
-    "metalcore",
-    "post-hardcore"
+    "Metalcore / Deathcore",
+    "Post-Hardcore / Emo"
    ],
    "cover": "https://coverartarchive.org/release-group/86504932-ef51-439d-81ce-4d790a971fff/front-500",
    "sources": [
@@ -425,8 +437,7 @@
    "type": "ep",
    "date": "2026-12-04",
    "genres": [
-    "metal",
-    "metalcore"
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/88361853-6f4c-47a3-bbcf-d070f17f04a5/front-500",
    "sources": [
@@ -446,10 +457,7 @@
    "type": "album",
    "date": "2026-12-04",
    "genres": [
-    "rock",
-    "experimental",
-    "psychedelic rock",
-    "space rock"
+    "Shoegaze / Noise Rock"
    ],
    "cover": "https://coverartarchive.org/release-group/31fa4ba2-bee2-4eef-bf96-3656da14ca6c/front-500",
    "sources": [
@@ -469,7 +477,7 @@
    "type": "album",
    "date": "2026-12-04",
    "genres": [
-    "death metal"
+    "Death Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/30f44195-0e15-4711-852d-1c139adde16c/front-500",
    "sources": [
@@ -494,9 +502,7 @@
    "type": "album",
    "date": "2026-12-04",
    "genres": [
-    "rock",
-    "alternative rock",
-    "indie rock"
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/dd1d131e-0117-425b-823d-93618c27b11e/front-500",
    "sources": [
@@ -516,7 +522,7 @@
    "type": "ep",
    "date": "2026-12-04",
    "genres": [
-    "thrash metal"
+    "Thrash Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/f923d9c0-dc20-4e45-abd6-6c8c43a8f9d1/front-500",
    "sources": [
@@ -536,8 +542,7 @@
    "type": "album",
    "date": "2026-12-04",
    "genres": [
-    "rock",
-    "alternative rock"
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/ccce195d-6f6b-4a3c-a3f5-38f8d7ec657d/front-500",
    "sources": [
@@ -557,9 +562,7 @@
    "type": "album",
    "date": "2026-12-04",
    "genres": [
-    "rock",
-    "progressive rock",
-    "art rock"
+    "Rock Progresivo / Experimental"
    ],
    "cover": "https://coverartarchive.org/release-group/3752fba9-5c2f-4174-8f09-37458ee92ea4/front-500",
    "sources": [
@@ -579,8 +582,8 @@
    "type": "album",
    "date": "2026-12-04",
    "genres": [
-    "progressive metal",
-    "death metal"
+    "Death Metal",
+    "Metal Progresivo"
    ],
    "cover": "https://coverartarchive.org/release-group/efc01bda-ce0c-4491-ac0d-ad14a7568c68/front-500",
    "sources": [
@@ -605,7 +608,7 @@
    "type": "ep",
    "date": "2026-12-04",
    "genres": [
-    "hardcore punk"
+    "Hardcore"
    ],
    "cover": "https://coverartarchive.org/release-group/043dcbbe-b5ed-4e0f-8142-8da208c518e9/front-500",
    "sources": [
@@ -625,9 +628,8 @@
    "type": "album",
    "date": "2026-12-01",
    "genres": [
-    "technical death metal",
-    "deathcore",
-    "technical deathcore"
+    "Death Metal",
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/bd5afbd5-49df-4baa-b7c6-fe6f9098d7c4/front-500",
    "sources": [
@@ -647,8 +649,7 @@
    "type": "ep",
    "date": "2026-11-30",
    "genres": [
-    "screamo",
-    "emoviolence"
+    "Post-Hardcore / Emo"
    ],
    "cover": "https://coverartarchive.org/release-group/064aea74-8e92-4938-b7d3-16636fcb1975/front-500",
    "sources": [
@@ -668,7 +669,7 @@
    "type": "ep",
    "date": "2026-11-30",
    "genres": [
-    "thrash metal"
+    "Thrash Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/30f8bc53-93ed-407d-bdc4-17f9f96cef97/front-500",
    "sources": [
@@ -688,9 +689,8 @@
    "type": "album",
    "date": "2026-11-27",
    "genres": [
-    "post-rock",
-    "shoegaze",
-    "emo"
+    "Post-Hardcore / Emo",
+    "Shoegaze / Noise Rock"
    ],
    "cover": "https://coverartarchive.org/release-group/2856db4d-530a-47c6-aaf4-90ff260205e8/front-500",
    "sources": [
@@ -710,7 +710,7 @@
    "type": "ep",
    "date": "2026-11-27",
    "genres": [
-    "metalcore"
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/af835db9-b735-49b4-9f79-651a879f66a7/front-500",
    "sources": [
@@ -730,7 +730,7 @@
    "type": "album",
    "date": "2026-11-27",
    "genres": [
-    "slam death metal"
+    "Death Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/365437a0-fc33-4ae3-8188-adc8ccc972bf/front-500",
    "sources": [
@@ -755,8 +755,7 @@
    "type": "album",
    "date": "2026-11-27",
    "genres": [
-    "black metal",
-    "atmospheric black metal"
+    "Black Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/b4e40b14-a80c-4217-a79e-e35fae819f43/front-500",
    "sources": [
@@ -781,10 +780,7 @@
    "type": "album",
    "date": "2026-11-27",
    "genres": [
-    "alternative metal",
-    "industrial metal",
-    "cyber metal",
-    "progressive metal"
+    "Metal Progresivo"
    ],
    "cover": "https://coverartarchive.org/release-group/30a1f7ef-86cc-4411-8567-6362169cc36e/front-500",
    "sources": [
@@ -804,7 +800,7 @@
    "type": "album",
    "date": "2026-11-27",
    "genres": [
-    "progressive rock"
+    "Rock Progresivo / Experimental"
    ],
    "cover": "https://coverartarchive.org/release-group/9af6550f-2935-41bd-975c-aaf1409e88b1/front-500",
    "sources": [
@@ -824,9 +820,9 @@
    "type": "album",
    "date": "2026-11-27",
    "genres": [
-    "progressive metal",
-    "post-hardcore",
-    "sludge metal"
+    "Doom / Sludge / Post-Metal",
+    "Metal Progresivo",
+    "Post-Hardcore / Emo"
    ],
    "cover": "https://coverartarchive.org/release-group/2cad7c71-b56f-4023-b80e-13b9937f2a0a/front-500",
    "sources": [
@@ -851,7 +847,7 @@
    "type": "album",
    "date": "2026-11-27",
    "genres": [
-    "death metal"
+    "Death Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/3990c4b6-816f-4565-8637-3875e0e42cbb/front-500",
    "sources": [
@@ -876,7 +872,7 @@
    "type": "album",
    "date": "2026-11-27",
    "genres": [
-    "atmospheric black metal"
+    "Black Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/631f777c-d2a6-45b6-8435-b98d91c29aaa/front-500",
    "sources": [
@@ -901,7 +897,7 @@
    "type": "album",
    "date": "2026-11-24",
    "genres": [
-    "black metal"
+    "Black Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/f6b387d8-89a2-4eff-bfce-bcece2e447dc/front-500",
    "sources": [
@@ -926,10 +922,7 @@
    "type": "ep",
    "date": "2026-11-23",
    "genres": [
-    "alternative rock",
-    "experimental",
-    "indie rock",
-    "pop rock"
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/b96bee7b-3437-47d0-b771-aa7573cff2fb/front-500",
    "sources": [
@@ -949,10 +942,8 @@
    "type": "album",
    "date": "2026-11-22",
    "genres": [
-    "post-rock",
-    "experimental",
-    "doom metal",
-    "experimental rock"
+    "Doom / Sludge / Post-Metal",
+    "Rock Progresivo / Experimental"
    ],
    "cover": "https://coverartarchive.org/release-group/92d36fe1-7919-4c3c-a43a-df3fa0df5d20/front-500",
    "sources": [
@@ -972,8 +963,7 @@
    "type": "album",
    "date": "2026-11-21",
    "genres": [
-    "alternative rock",
-    "art rock"
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/d8d2ba5d-199d-4671-925a-b44090f70db8/front-500",
    "sources": [
@@ -993,8 +983,7 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "doom metal",
-    "sludge metal"
+    "Doom / Sludge / Post-Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/84ebcd68-1947-4cda-b9d3-8c2253bf8e0e/front-500",
    "sources": [
@@ -1014,8 +1003,7 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "alternative metal",
-    "melodic metalcore"
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/b1183c53-78c8-44dd-8344-6de01ad473c2/front-500",
    "sources": [
@@ -1040,8 +1028,7 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "progressive metal",
-    "avant-garde metal"
+    "Metal Progresivo"
    ],
    "cover": "https://coverartarchive.org/release-group/4aab2a6d-7e64-466f-9750-72d355468f1b/front-500",
    "sources": [
@@ -1061,7 +1048,7 @@
    "type": "ep",
    "date": "2026-11-20",
    "genres": [
-    "black metal"
+    "Black Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/0ac6f107-bf1a-4b4b-b3dc-354439a826ed/front-500",
    "sources": [
@@ -1081,7 +1068,7 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "deathcore"
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/22a60daa-5386-4ade-bc25-77c8587bf33c/front-500",
    "sources": [
@@ -1101,7 +1088,7 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "dissonant death metal"
+    "Death Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/b364a9e3-8a35-438f-b7c1-bd303da8c7ce/front-500",
    "sources": [
@@ -1121,10 +1108,9 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "rock",
-    "progressive metal",
-    "metal",
-    "metalcore"
+    "Metal Progresivo",
+    "Metalcore / Deathcore",
+    "Post-Hardcore / Emo"
    ],
    "cover": "https://coverartarchive.org/release-group/8c77ab39-db4a-4195-a92d-1b8b23b6cfbb/front-500",
    "sources": [
@@ -1144,7 +1130,7 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "melodic death metal"
+    "Death Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/ef9741f9-3fa5-4d52-b070-738a9b61f69c/front-500",
    "sources": [
@@ -1169,7 +1155,7 @@
    "type": "ep",
    "date": "2026-11-20",
    "genres": [
-    "metalcore"
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/2b0b80e9-99fa-428b-9236-f3d931910c7f/front-500",
    "sources": [
@@ -1189,7 +1175,7 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "alternative rock"
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/3460a922-5e3d-4ebd-bca6-c132f46b053a/front-500",
    "sources": [
@@ -1209,8 +1195,7 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "metalcore",
-    "mathcore"
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/0650dd04-d04d-48f4-929a-5b27540a3536/front-500",
    "sources": [
@@ -1230,9 +1215,8 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "black metal",
-    "post-metal",
-    "atmospheric black metal"
+    "Black Metal",
+    "Doom / Sludge / Post-Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/c4f80523-34d5-4dc6-b7e3-20de0853dcde/front-500",
    "sources": [
@@ -1252,9 +1236,8 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "alternative rock",
-    "shoegaze",
-    "indie rock"
+    "Shoegaze / Noise Rock",
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/3b917ce8-6cf0-4dfe-944e-53538fcba996/front-500",
    "sources": [
@@ -1274,7 +1257,7 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "hardcore punk"
+    "Hardcore"
    ],
    "cover": "https://coverartarchive.org/release-group/33249f21-63e6-4c05-8bed-a380cd881251/front-500",
    "sources": [
@@ -1294,10 +1277,8 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "rock",
-    "alternative rock",
-    "punk",
-    "grunge"
+    "Punk",
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/f9753ce3-80ea-414e-9704-1d02e5ab510c/front-500",
    "sources": [
@@ -1317,9 +1298,8 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "alternative rock",
-    "shoegaze",
-    "indie rock"
+    "Shoegaze / Noise Rock",
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/9a0deac2-de8d-42cf-a220-ca24d7d4aa19/front-500",
    "sources": [
@@ -1339,10 +1319,9 @@
    "type": "album",
    "date": "2026-11-20",
    "genres": [
-    "rock",
-    "progressive metal",
-    "metal",
-    "metalcore"
+    "Heavy Metal",
+    "Metal Progresivo",
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/f8d33643-ce4d-4319-ae69-bdecf1a03c3e/front-500",
    "sources": [
@@ -1362,9 +1341,8 @@
    "type": "album",
    "date": "2026-11-19",
    "genres": [
-    "metalcore",
-    "post-hardcore",
-    "emocore"
+    "Metalcore / Deathcore",
+    "Post-Hardcore / Emo"
    ],
    "cover": "https://coverartarchive.org/release-group/869bc863-e418-4d63-ae7c-6dfcf966a4f8/front-500",
    "sources": [
@@ -1384,7 +1362,7 @@
    "type": "album",
    "date": "2026-11-18",
    "genres": [
-    "black metal"
+    "Black Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/b73fe7c9-02be-4296-a557-fe2e4de37bf5/front-500",
    "sources": [
@@ -1404,7 +1382,7 @@
    "type": "ep",
    "date": "2026-11-14",
    "genres": [
-    "atmospheric black metal"
+    "Black Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/3e4a3f62-1990-45a5-afd7-a01afdc5262e/front-500",
    "sources": [
@@ -1424,7 +1402,7 @@
    "type": "ep",
    "date": "2026-11-13",
    "genres": [
-    "hardcore punk"
+    "Hardcore"
    ],
    "cover": "https://coverartarchive.org/release-group/9133ec5f-6c2e-4bf2-af3a-26291565088f/front-500",
    "sources": [
@@ -1438,37 +1416,14 @@
    ]
   },
   {
-   "id": "00a3a384-c3fe-4890-84a3-fa9c8a542ed9",
-   "artist": "The Body",
-   "title": "Whole Wide World",
-   "type": "album",
-   "date": "2026-11-13",
-   "genres": [
-    "digital hardcore",
-    "metal",
-    "experimental",
-    "experimental electronic"
-   ],
-   "cover": "https://coverartarchive.org/release-group/00a3a384-c3fe-4890-84a3-fa9c8a542ed9/front-500",
-   "sources": [
-    "MusicBrainz"
-   ],
-   "links": [
-    {
-     "name": "MusicBrainz",
-     "url": "https://musicbrainz.org/release-group/00a3a384-c3fe-4890-84a3-fa9c8a542ed9"
-    }
-   ]
-  },
-  {
    "id": "fb677f97-6759-4045-a56d-0d03329d90c2",
    "artist": "Science Man",
    "title": "The Exchange of Ideas and Information: Part 1",
    "type": "album",
    "date": "2026-11-13",
    "genres": [
-    "punk",
-    "hardcore punk"
+    "Hardcore",
+    "Punk"
    ],
    "cover": "https://coverartarchive.org/release-group/fb677f97-6759-4045-a56d-0d03329d90c2/front-500",
    "sources": [
@@ -1488,7 +1443,7 @@
    "type": "ep",
    "date": "2026-11-13",
    "genres": [
-    "metalcore"
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/c141600c-fece-47b9-b7a3-b5b452026ce5/front-500",
    "sources": [
@@ -1508,8 +1463,7 @@
    "type": "album",
    "date": "2026-11-13",
    "genres": [
-    "progressive metal",
-    "metal"
+    "Metal Progresivo"
    ],
    "cover": "https://coverartarchive.org/release-group/2b929309-39b0-4854-9f96-e8fb461452d5/front-500",
    "sources": [
@@ -1534,7 +1488,7 @@
    "type": "album",
    "date": "2026-11-13",
    "genres": [
-    "death metal"
+    "Death Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/3987e451-96e7-41ca-90c7-d3b1c0bf5b4f/front-500",
    "sources": [
@@ -1554,10 +1508,9 @@
    "type": "album",
    "date": "2026-11-13",
    "genres": [
-    "rock",
-    "metal",
-    "metalcore",
-    "post-hardcore"
+    "Metal Progresivo",
+    "Metalcore / Deathcore",
+    "Post-Hardcore / Emo"
    ],
    "cover": "https://coverartarchive.org/release-group/ba960708-8bc3-4158-a4a9-50c4e745a0d9/front-500",
    "sources": [
@@ -1577,9 +1530,7 @@
    "type": "album",
    "date": "2026-11-13",
    "genres": [
-    "rock",
-    "alternative rock",
-    "folk rock"
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/40a7be37-43a5-4099-90d7-8a5959e97a0c/front-500",
    "sources": [
@@ -1599,7 +1550,7 @@
    "type": "ep",
    "date": "2026-11-13",
    "genres": [
-    "hardcore punk"
+    "Hardcore"
    ],
    "cover": "https://coverartarchive.org/release-group/8ae5ff82-41df-45c0-abd1-b0b1b6a984d1/front-500",
    "sources": [
@@ -1619,7 +1570,7 @@
    "type": "album",
    "date": "2026-11-13",
    "genres": [
-    "beatdown hardcore"
+    "Hardcore"
    ],
    "cover": "https://coverartarchive.org/release-group/043618f0-7baa-46f7-91c4-62c1077207f3/front-500",
    "sources": [
@@ -1639,9 +1590,8 @@
    "type": "album",
    "date": "2026-11-13",
    "genres": [
-    "post-punk",
-    "dance-punk",
-    "synth punk"
+    "Punk",
+    "Post-Punk"
    ],
    "cover": "https://coverartarchive.org/release-group/54685497-2eb3-4e9e-92d8-1e177555a501/front-500",
    "sources": [
@@ -1661,8 +1611,7 @@
    "type": "ep",
    "date": "2026-11-13",
    "genres": [
-    "rapcore",
-    "beatdown hardcore"
+    "Hardcore"
    ],
    "cover": "https://coverartarchive.org/release-group/2acbf14a-404d-42a4-a185-b5df6b11ab6e/front-500",
    "sources": [
@@ -1682,9 +1631,7 @@
    "type": "album",
    "date": "2026-11-12",
    "genres": [
-    "rock",
-    "alternative rock",
-    "pop rock"
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/09f9581c-52b0-4d2b-bb1b-d5902830b8c1/front-500",
    "sources": [
@@ -1704,8 +1651,8 @@
    "type": "ep",
    "date": "2026-11-12",
    "genres": [
-    "punk",
-    "hardcore punk"
+    "Hardcore",
+    "Punk"
    ],
    "cover": "https://coverartarchive.org/release-group/5e79c9af-1b9c-4f29-924c-f3b426b549a7/front-500",
    "sources": [
@@ -1725,10 +1672,8 @@
    "type": "ep",
    "date": "2026-11-11",
    "genres": [
-    "metalcore",
-    "melodic death metal",
-    "melodic metalcore",
-    "gothencore"
+    "Death Metal",
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/729efd08-56b9-476c-aead-df0199dba07a/front-500",
    "sources": [
@@ -1748,7 +1693,7 @@
    "type": "album",
    "date": "2026-11-11",
    "genres": [
-    "hardcore punk"
+    "Hardcore"
    ],
    "cover": "https://coverartarchive.org/release-group/d7309fd4-2774-4020-a492-9e470c7a4456/front-500",
    "sources": [
@@ -1768,8 +1713,7 @@
    "type": "ep",
    "date": "2026-11-10",
    "genres": [
-    "metalcore",
-    "melodic metalcore"
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/50d31a41-daf7-42d3-9103-fe5b77d48d39/front-500",
    "sources": [
@@ -1789,7 +1733,7 @@
    "type": "ep",
    "date": "2026-11-06",
    "genres": [
-    "metalcore"
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/419ccdef-5cb1-4624-8dbb-56dd644148a5/front-500",
    "sources": [
@@ -1809,9 +1753,7 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "alternative rock",
-    "indie rock",
-    "pop rock"
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/794145f3-6e82-431f-88c2-65c34808acee/front-500",
    "sources": [
@@ -1831,10 +1773,7 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "garage punk",
-    "garage rock",
-    "cowpunk",
-    "punk blues"
+    "Punk"
    ],
    "cover": "https://coverartarchive.org/release-group/159b505d-56e9-4796-8043-0e2de3d05b3f/front-500",
    "sources": [
@@ -1854,9 +1793,7 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "rock",
-    "post-punk",
-    "gothic rock"
+    "Post-Punk"
    ],
    "cover": "https://coverartarchive.org/release-group/80a5bab4-17ab-48b0-bb1a-bc60b57afcbe/front-500",
    "sources": [
@@ -1876,8 +1813,7 @@
    "type": "ep",
    "date": "2026-11-06",
    "genres": [
-    "screamo",
-    "mathcore"
+    "Post-Hardcore / Emo"
    ],
    "cover": "https://coverartarchive.org/release-group/d12e6c2a-efbd-4298-8a02-b468f583449d/front-500",
    "sources": [
@@ -1897,7 +1833,7 @@
    "type": "ep",
    "date": "2026-11-06",
    "genres": [
-    "screamo"
+    "Post-Hardcore / Emo"
    ],
    "cover": "https://coverartarchive.org/release-group/d21c8990-c00b-4f3a-9680-a2ac955efc92/front-500",
    "sources": [
@@ -1917,7 +1853,7 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "progressive rock"
+    "Rock Progresivo / Experimental"
    ],
    "cover": "https://coverartarchive.org/release-group/9e868dc8-f6ee-4ef5-8797-32e7086e2cde/front-500",
    "sources": [
@@ -1937,8 +1873,8 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "emo",
-    "pop punk"
+    "Post-Hardcore / Emo",
+    "Punk"
    ],
    "cover": "https://coverartarchive.org/release-group/bee72d15-d0e8-4629-bf43-73726b6da0b9/front-500",
    "sources": [
@@ -1958,7 +1894,7 @@
    "type": "ep",
    "date": "2026-11-06",
    "genres": [
-    "metalcore"
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/a76ce2ad-bf33-47aa-8528-c38257c12f40/front-500",
    "sources": [
@@ -1978,7 +1914,7 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "noise rock"
+    "Shoegaze / Noise Rock"
    ],
    "cover": "https://coverartarchive.org/release-group/904e79eb-cc35-49fc-9e02-7cc6168d4b58/front-500",
    "sources": [
@@ -1998,7 +1934,7 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "grindcore"
+    "Grindcore"
    ],
    "cover": "https://coverartarchive.org/release-group/f3ee2565-afb7-4888-b17e-2dd8609112d2/front-500",
    "sources": [
@@ -2018,10 +1954,7 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "punk",
-    "punk rock",
-    "indie rock",
-    "rock and roll"
+    "Punk"
    ],
    "cover": "https://coverartarchive.org/release-group/8b3706c0-20ec-4c98-a5f1-51958a6e048e/front-500",
    "sources": [
@@ -2041,7 +1974,7 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "metalcore"
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/4d402023-fc40-4cba-8817-e6ce7924afbc/front-500",
    "sources": [
@@ -2055,34 +1988,13 @@
    ]
   },
   {
-   "id": "4566c11b-0207-4fbf-8f33-47dcee740ad0",
-   "artist": "Lord of the D",
-   "title": "HRDCRE TFM",
-   "type": "album",
-   "date": "2026-11-06",
-   "genres": [
-    "hardcore techno",
-    "breakbeat hardcore"
-   ],
-   "cover": "https://coverartarchive.org/release-group/4566c11b-0207-4fbf-8f33-47dcee740ad0/front-500",
-   "sources": [
-    "MusicBrainz"
-   ],
-   "links": [
-    {
-     "name": "MusicBrainz",
-     "url": "https://musicbrainz.org/release-group/4566c11b-0207-4fbf-8f33-47dcee740ad0"
-    }
-   ]
-  },
-  {
    "id": "c8e79c06-8150-47ef-9af5-229b75658cdb",
    "artist": "Hellriegel",
    "title": "Where All Roads End",
    "type": "ep",
    "date": "2026-11-06",
    "genres": [
-    "death metal"
+    "Death Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/c8e79c06-8150-47ef-9af5-229b75658cdb/front-500",
    "sources": [
@@ -2102,10 +2014,8 @@
    "type": "ep",
    "date": "2026-11-06",
    "genres": [
-    "alternative rock",
-    "indie rock",
-    "post-punk revival",
-    "pop rock"
+    "Post-Punk",
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/e380a181-4305-4f26-81c3-3f641bfcf52a/front-500",
    "sources": [
@@ -2125,7 +2035,7 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "alternative rock"
+    "Grunge / Rock Alternativo"
    ],
    "cover": "https://coverartarchive.org/release-group/cbb3e545-e57a-47c9-bf20-73e14b334f78/front-500",
    "sources": [
@@ -2145,9 +2055,7 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "metal",
-    "post-metal",
-    "doomgaze"
+    "Doom / Sludge / Post-Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/aeae1a98-5a80-412b-b3f5-c0c1d6f12d18/front-500",
    "sources": [
@@ -2167,10 +2075,9 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "metal",
-    "black metal",
-    "doom",
-    "post black metal"
+    "Black Metal",
+    "Doom / Sludge / Post-Metal",
+    "Post-Hardcore / Emo"
    ],
    "cover": "https://coverartarchive.org/release-group/194c804e-bdb3-4abd-bd66-0686718e916e/front-500",
    "sources": [
@@ -2190,9 +2097,7 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "doom metal",
-    "psychedelic rock",
-    "alternative metal"
+    "Doom / Sludge / Post-Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/4303d0ed-132d-4c59-9563-c516ff85537f/front-500",
    "sources": [
@@ -2212,10 +2117,9 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "punk",
-    "metal",
-    "noise rock",
-    "slowcore"
+    "Doom / Sludge / Post-Metal",
+    "Punk",
+    "Shoegaze / Noise Rock"
    ],
    "cover": "https://coverartarchive.org/release-group/4a7af79e-bc05-4ae6-a1db-5db3e3ded3b0/front-500",
    "sources": [
@@ -2235,8 +2139,8 @@
    "type": "album",
    "date": "2026-11-06",
    "genres": [
-    "death metal",
-    "death doom metal"
+    "Death Metal",
+    "Doom / Sludge / Post-Metal"
    ],
    "cover": "https://coverartarchive.org/release-group/594649bf-9978-4930-b7e3-b27fb0354b9f/front-500",
    "sources": [
@@ -2256,7 +2160,7 @@
    "type": "ep",
    "date": "2026-11-06",
    "genres": [
-    "metalcore"
+    "Metalcore / Deathcore"
    ],
    "cover": "https://coverartarchive.org/release-group/0b733f22-5d71-42db-b1dd-4b21027687ad/front-500",
    "sources": [
@@ -2266,6 +2170,2671 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/0b733f22-5d71-42db-b1dd-4b21027687ad"
+    }
+   ]
+  },
+  {
+   "id": "f40a2d07-f84e-465b-ad75-9e30682126eb",
+   "artist": "Volcano",
+   "title": "EAR 2 EAR",
+   "type": "ep",
+   "date": "2026-11-04",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/f40a2d07-f84e-465b-ad75-9e30682126eb/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/f40a2d07-f84e-465b-ad75-9e30682126eb"
+    }
+   ]
+  },
+  {
+   "id": "2d982b8d-7af3-34f6-9c53-5c445fded330",
+   "artist": "Light's Surprising Constancy",
+   "title": "Light's Surprising Constancy",
+   "type": "ep",
+   "date": "2026-11-03",
+   "genres": [
+    "Rock Progresivo / Experimental"
+   ],
+   "cover": "https://coverartarchive.org/release-group/2d982b8d-7af3-34f6-9c53-5c445fded330/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/2d982b8d-7af3-34f6-9c53-5c445fded330"
+    }
+   ]
+  },
+  {
+   "id": "fe94ef3a-3c9a-45ab-ab0d-ad4223033399",
+   "artist": "Jealous God",
+   "title": "Every Garden Is Worthless",
+   "type": "album",
+   "date": "2026-11-03",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/fe94ef3a-3c9a-45ab-ab0d-ad4223033399/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/fe94ef3a-3c9a-45ab-ab0d-ad4223033399"
+    }
+   ]
+  },
+  {
+   "id": "a80806bb-4df3-41fa-9ac4-4f70be39e8a7",
+   "artist": "Platoon",
+   "title": "In The Shit",
+   "type": "ep",
+   "date": "2026-11-02",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/a80806bb-4df3-41fa-9ac4-4f70be39e8a7/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/a80806bb-4df3-41fa-9ac4-4f70be39e8a7"
+    }
+   ]
+  },
+  {
+   "id": "61a355b0-6471-4dfa-9df8-7c2efe7f5ec1",
+   "artist": "xfortunex",
+   "title": "recompense",
+   "type": "ep",
+   "date": "2026-11-01",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/61a355b0-6471-4dfa-9df8-7c2efe7f5ec1/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/61a355b0-6471-4dfa-9df8-7c2efe7f5ec1"
+    }
+   ]
+  },
+  {
+   "id": "1ea2937a-d1cb-441d-8314-1e9c5a36da21",
+   "artist": "maybe in the next life",
+   "title": "maybe in the next life",
+   "type": "ep",
+   "date": "2026-11-01",
+   "genres": [
+    "Shoegaze / Noise Rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/1ea2937a-d1cb-441d-8314-1e9c5a36da21/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/1ea2937a-d1cb-441d-8314-1e9c5a36da21"
+    }
+   ]
+  },
+  {
+   "id": "4510405c-b419-460a-abfb-8b8a59ec1e10",
+   "artist": "Amelia James",
+   "title": "A VERY GRUNGE CHRISTMAS",
+   "type": "album",
+   "date": "2026-11-01",
+   "genres": [
+    "Post-Punk",
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/4510405c-b419-460a-abfb-8b8a59ec1e10/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/4510405c-b419-460a-abfb-8b8a59ec1e10"
+    }
+   ]
+  },
+  {
+   "id": "76464ae2-14eb-40f5-b151-4b07d326ee47",
+   "artist": "Teenage Cremation",
+   "title": "test subject",
+   "type": "ep",
+   "date": "2026-10-31",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/76464ae2-14eb-40f5-b151-4b07d326ee47/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/76464ae2-14eb-40f5-b151-4b07d326ee47"
+    }
+   ]
+  },
+  {
+   "id": "bf28de40-db36-4e7f-8959-45261a5889b9",
+   "artist": "Septic Mutilation",
+   "title": "Visions of Despair",
+   "type": "ep",
+   "date": "2026-10-31",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/bf28de40-db36-4e7f-8959-45261a5889b9/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/bf28de40-db36-4e7f-8959-45261a5889b9"
+    }
+   ]
+  },
+  {
+   "id": "d3d16c62-6d0b-432d-8ec4-f45ae109165f",
+   "artist": "Ours",
+   "title": "BlackLight Arena",
+   "type": "album",
+   "date": "2026-10-31",
+   "genres": [
+    "Grunge / Rock Alternativo",
+    "Rock Progresivo / Experimental"
+   ],
+   "cover": "https://coverartarchive.org/release-group/d3d16c62-6d0b-432d-8ec4-f45ae109165f/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/d3d16c62-6d0b-432d-8ec4-f45ae109165f"
+    }
+   ]
+  },
+  {
+   "id": "94707220-4b19-437a-8be2-220a0bf7caa9",
+   "artist": "Casket Breath",
+   "title": "Comprehension Denied",
+   "type": "ep",
+   "date": "2026-10-31",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/94707220-4b19-437a-8be2-220a0bf7caa9/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/94707220-4b19-437a-8be2-220a0bf7caa9"
+    }
+   ]
+  },
+  {
+   "id": "de3fceaf-8ee3-4f24-88c9-31909024f95f",
+   "artist": "Prevention",
+   "title": "And Nothing's Mine",
+   "type": "album",
+   "date": "2026-10-30",
+   "genres": [
+    "Hardcore",
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/de3fceaf-8ee3-4f24-88c9-31909024f95f/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/de3fceaf-8ee3-4f24-88c9-31909024f95f"
+    }
+   ]
+  },
+  {
+   "id": "6e67a50c-3386-4380-9cc4-990345ef9faf",
+   "artist": "Pallas",
+   "title": "A Song for Tomorrow",
+   "type": "album",
+   "date": "2026-10-30",
+   "genres": [
+    "Metal Progresivo",
+    "Rock Progresivo / Experimental"
+   ],
+   "cover": "https://coverartarchive.org/release-group/6e67a50c-3386-4380-9cc4-990345ef9faf/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/6e67a50c-3386-4380-9cc4-990345ef9faf"
+    }
+   ]
+  },
+  {
+   "id": "02544f52-6572-441b-945e-6f0de100ff4c",
+   "artist": "Obscured",
+   "title": "Necessary Evil",
+   "type": "ep",
+   "date": "2026-10-30",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/02544f52-6572-441b-945e-6f0de100ff4c/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/02544f52-6572-441b-945e-6f0de100ff4c"
+    }
+   ]
+  },
+  {
+   "id": "e57f570f-1ee8-4411-a6da-00d7fbc3f8d6",
+   "artist": "Genital Shame",
+   "title": "Wellness Plan",
+   "type": "album",
+   "date": "2026-10-30",
+   "genres": [
+    "Black Metal",
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/e57f570f-1ee8-4411-a6da-00d7fbc3f8d6/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/e57f570f-1ee8-4411-a6da-00d7fbc3f8d6"
+    }
+   ]
+  },
+  {
+   "id": "4407943e-fb5e-4613-88e0-7b2eb7edfb25",
+   "artist": "Eliza Carthy & The Restitution",
+   "title": "Frenemies",
+   "type": "album",
+   "date": "2026-10-30",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/4407943e-fb5e-4613-88e0-7b2eb7edfb25/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/4407943e-fb5e-4613-88e0-7b2eb7edfb25"
+    }
+   ]
+  },
+  {
+   "id": "0053519b-1604-42b6-b744-37ea4923a553",
+   "artist": "DIIV",
+   "title": "ZIRP!",
+   "type": "album",
+   "date": "2026-10-30",
+   "genres": [
+    "Shoegaze / Noise Rock",
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/0053519b-1604-42b6-b744-37ea4923a553/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/0053519b-1604-42b6-b744-37ea4923a553"
+    }
+   ]
+  },
+  {
+   "id": "3143fa98-aa3a-4fa5-bcc2-5b02bb4f91d1",
+   "artist": "Cryptorium",
+   "title": "Through the Bowels of Ceaseless Dissonance",
+   "type": "album",
+   "date": "2026-10-30",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/3143fa98-aa3a-4fa5-bcc2-5b02bb4f91d1/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/3143fa98-aa3a-4fa5-bcc2-5b02bb4f91d1"
+    }
+   ]
+  },
+  {
+   "id": "982ba426-5c20-499f-9e69-8b6ca40de414",
+   "artist": "Cirith Ungol",
+   "title": "All the Shadows",
+   "type": "album",
+   "date": "2026-10-30",
+   "genres": [
+    "Heavy Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/982ba426-5c20-499f-9e69-8b6ca40de414/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/982ba426-5c20-499f-9e69-8b6ca40de414"
+    }
+   ]
+  },
+  {
+   "id": "2c0093d2-25fb-4da1-b4ee-19c082f6a12c",
+   "artist": "Aluminum",
+   "title": "Iconoclast HaHa",
+   "type": "album",
+   "date": "2026-10-30",
+   "genres": [
+    "Shoegaze / Noise Rock",
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/2c0093d2-25fb-4da1-b4ee-19c082f6a12c/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/2c0093d2-25fb-4da1-b4ee-19c082f6a12c"
+    }
+   ]
+  },
+  {
+   "id": "8471d490-2267-422e-841d-eafdda6f9346",
+   "artist": "Aleksei Prokhorov",
+   "title": "For Akira I",
+   "type": "album",
+   "date": "2026-10-30",
+   "genres": [
+    "Post-Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/8471d490-2267-422e-841d-eafdda6f9346/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/8471d490-2267-422e-841d-eafdda6f9346"
+    }
+   ]
+  },
+  {
+   "id": "ddbaaaaa-aa86-4d52-8361-72684f11901c",
+   "artist": "2nd Grade",
+   "title": "Girls and Boys",
+   "type": "album",
+   "date": "2026-10-30",
+   "genres": [
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/ddbaaaaa-aa86-4d52-8361-72684f11901c/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/ddbaaaaa-aa86-4d52-8361-72684f11901c"
+    }
+   ]
+  },
+  {
+   "id": "58c96d89-b56d-4c52-83e5-ec7abff261f2",
+   "artist": "quannnic",
+   "title": "M0th3r6or3d",
+   "type": "ep",
+   "date": "2026-10-29",
+   "genres": [
+    "Shoegaze / Noise Rock",
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/58c96d89-b56d-4c52-83e5-ec7abff261f2/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/58c96d89-b56d-4c52-83e5-ec7abff261f2"
+    }
+   ]
+  },
+  {
+   "id": "9803bc11-bc43-43bb-943c-241bd8f886aa",
+   "artist": "Demonstration of Power",
+   "title": "In the Name of…",
+   "type": "album",
+   "date": "2026-10-29",
+   "genres": [
+    "Metalcore / Deathcore",
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/9803bc11-bc43-43bb-943c-241bd8f886aa/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/9803bc11-bc43-43bb-943c-241bd8f886aa"
+    }
+   ]
+  },
+  {
+   "id": "1e4236ca-8ba4-4caf-948e-427d5cf47b96",
+   "artist": "Ideation",
+   "title": "Hatred for Your Kind",
+   "type": "album",
+   "date": "2026-10-28",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/1e4236ca-8ba4-4caf-948e-427d5cf47b96/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/1e4236ca-8ba4-4caf-948e-427d5cf47b96"
+    }
+   ]
+  },
+  {
+   "id": "ce554917-5213-4deb-b0c9-2a1786107cbf",
+   "artist": "girl in red",
+   "title": "Blue",
+   "type": "ep",
+   "date": "2026-10-23",
+   "genres": [
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/ce554917-5213-4deb-b0c9-2a1786107cbf/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/ce554917-5213-4deb-b0c9-2a1786107cbf"
+    }
+   ]
+  },
+  {
+   "id": "27c52c20-96c7-492e-a4c3-d6a0cccda796",
+   "artist": "Windwaker",
+   "title": "smile, you're on camera.",
+   "type": "album",
+   "date": "2026-10-23",
+   "genres": [
+    "Metalcore / Deathcore",
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/27c52c20-96c7-492e-a4c3-d6a0cccda796/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/27c52c20-96c7-492e-a4c3-d6a0cccda796"
+    }
+   ]
+  },
+  {
+   "id": "3cdbff70-7448-4d79-b5a7-8d0ab56ce619",
+   "artist": "Warm Swords",
+   "title": "In A World",
+   "type": "album",
+   "date": "2026-10-23",
+   "genres": [
+    "Punk",
+    "Post-Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/3cdbff70-7448-4d79-b5a7-8d0ab56ce619/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/3cdbff70-7448-4d79-b5a7-8d0ab56ce619"
+    }
+   ]
+  },
+  {
+   "id": "737da37b-a321-4d16-856e-1a34616e2371",
+   "artist": "Train Breaks Down",
+   "title": "Weight of the Reality Beneath",
+   "type": "album",
+   "date": "2026-10-23",
+   "genres": [
+    "Post-Hardcore / Emo",
+    "Rock Progresivo / Experimental"
+   ],
+   "cover": "https://coverartarchive.org/release-group/737da37b-a321-4d16-856e-1a34616e2371/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/737da37b-a321-4d16-856e-1a34616e2371"
+    }
+   ]
+  },
+  {
+   "id": "e6d04742-1d4b-4a85-bc4e-01ec9db6cc9b",
+   "artist": "Tony Iommi",
+   "title": "From the Dark",
+   "type": "album",
+   "date": "2026-10-23",
+   "genres": [
+    "Heavy Metal",
+    "Doom / Sludge / Post-Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/e6d04742-1d4b-4a85-bc4e-01ec9db6cc9b/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/e6d04742-1d4b-4a85-bc4e-01ec9db6cc9b"
+    }
+   ]
+  },
+  {
+   "id": "ce15dac0-658a-4488-89fa-4f9f23fc9038",
+   "artist": "The Blood Mountain Black Metal Choir",
+   "title": "Songs From a Dying Empire",
+   "type": "album",
+   "date": "2026-10-23",
+   "genres": [
+    "Black Metal",
+    "Death Metal",
+    "Doom / Sludge / Post-Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/ce15dac0-658a-4488-89fa-4f9f23fc9038/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/ce15dac0-658a-4488-89fa-4f9f23fc9038"
+    }
+   ]
+  },
+  {
+   "id": "7a8be739-259b-4d6e-ad68-58bbae45cd20",
+   "artist": "Spearhead",
+   "title": "Into the Killing Field",
+   "type": "ep",
+   "date": "2026-10-23",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/7a8be739-259b-4d6e-ad68-58bbae45cd20/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/7a8be739-259b-4d6e-ad68-58bbae45cd20"
+    }
+   ]
+  },
+  {
+   "id": "5fcd8fb1-a4ca-404a-9890-575f4450975c",
+   "artist": "Single Print Index",
+   "title": "CONFESSIONS",
+   "type": "ep",
+   "date": "2026-10-23",
+   "genres": [
+    "Metalcore / Deathcore",
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/5fcd8fb1-a4ca-404a-9890-575f4450975c/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/5fcd8fb1-a4ca-404a-9890-575f4450975c"
+    }
+   ]
+  },
+  {
+   "id": "b2f88ace-3668-4011-ae4a-45b049be82b5",
+   "artist": "Sasha Alex Sloan",
+   "title": "And The Crowd Goes Mild",
+   "type": "album",
+   "date": "2026-10-23",
+   "genres": [
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/b2f88ace-3668-4011-ae4a-45b049be82b5/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/b2f88ace-3668-4011-ae4a-45b049be82b5"
+    }
+   ]
+  },
+  {
+   "id": "3a52c2ee-6634-44f7-bf56-1462753e08f3",
+   "artist": "Polyphia",
+   "title": "BE NOT AFRAID",
+   "type": "album",
+   "date": "2026-10-23",
+   "genres": [
+    "Metal Progresivo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/3a52c2ee-6634-44f7-bf56-1462753e08f3/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/3a52c2ee-6634-44f7-bf56-1462753e08f3"
+    }
+   ]
+  },
+  {
+   "id": "cc26c33a-3a0f-457d-96ae-e43dcb6ed2ba",
+   "artist": "Lennon Stella",
+   "title": "Sleeping Lion",
+   "type": "album",
+   "date": "2026-10-23",
+   "genres": [
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/cc26c33a-3a0f-457d-96ae-e43dcb6ed2ba/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/cc26c33a-3a0f-457d-96ae-e43dcb6ed2ba"
+    }
+   ]
+  },
+  {
+   "id": "2edb7821-e348-40fa-b188-45d47238e613",
+   "artist": "Frenzee",
+   "title": "RUNNIN' AMOK",
+   "type": "album",
+   "date": "2026-10-23",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/2edb7821-e348-40fa-b188-45d47238e613/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/2edb7821-e348-40fa-b188-45d47238e613"
+    }
+   ]
+  },
+  {
+   "id": "fd32bcc6-b0f8-4a9b-a12d-3812705fc511",
+   "artist": "Barricade",
+   "title": "Brain Damaged Mind",
+   "type": "ep",
+   "date": "2026-10-23",
+   "genres": [
+    "Hardcore",
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/fd32bcc6-b0f8-4a9b-a12d-3812705fc511/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/fd32bcc6-b0f8-4a9b-a12d-3812705fc511"
+    }
+   ]
+  },
+  {
+   "id": "2f119dcf-b86d-4143-826d-7e5267560822",
+   "artist": "Aversive Control",
+   "title": "From The Ground Up",
+   "type": "ep",
+   "date": "2026-10-23",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/2f119dcf-b86d-4143-826d-7e5267560822/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/2f119dcf-b86d-4143-826d-7e5267560822"
+    }
+   ]
+  },
+  {
+   "id": "9627e2aa-c7d0-47ec-b249-f8b967dd7909",
+   "artist": "Quiet Quiet Quiet",
+   "title": "It's Been Five Years Shrink",
+   "type": "album",
+   "date": "2026-10-22",
+   "genres": [
+    "Post-Hardcore / Emo",
+    "Rock Progresivo / Experimental"
+   ],
+   "cover": "https://coverartarchive.org/release-group/9627e2aa-c7d0-47ec-b249-f8b967dd7909/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/9627e2aa-c7d0-47ec-b249-f8b967dd7909"
+    }
+   ]
+  },
+  {
+   "id": "120154c2-4843-4487-beb7-b4e67f759182",
+   "artist": "Part the Sky",
+   "title": "Towards the Sun",
+   "type": "ep",
+   "date": "2026-10-21",
+   "genres": [
+    "Post-Hardcore / Emo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/120154c2-4843-4487-beb7-b4e67f759182/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/120154c2-4843-4487-beb7-b4e67f759182"
+    }
+   ]
+  },
+  {
+   "id": "1e6bfc10-216a-44bb-a655-1e8de0fbd49a",
+   "artist": "Amelia James",
+   "title": "WORLD WAR AMELIA",
+   "type": "album",
+   "date": "2026-10-21",
+   "genres": [
+    "Post-Punk",
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/1e6bfc10-216a-44bb-a655-1e8de0fbd49a/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/1e6bfc10-216a-44bb-a655-1e8de0fbd49a"
+    }
+   ]
+  },
+  {
+   "id": "3a2e30d4-bc64-4ec8-bb37-2b52ef399991",
+   "artist": "Perseas Rizos",
+   "title": "Harakiri",
+   "type": "album",
+   "date": "2026-10-20",
+   "genres": [
+    "Post-Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/3a2e30d4-bc64-4ec8-bb37-2b52ef399991/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/3a2e30d4-bc64-4ec8-bb37-2b52ef399991"
+    }
+   ]
+  },
+  {
+   "id": "3893ed0b-aa84-4d2a-a402-c85f5fb62983",
+   "artist": "If It Rains",
+   "title": "All We've Got",
+   "type": "ep",
+   "date": "2026-10-20",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/3893ed0b-aa84-4d2a-a402-c85f5fb62983/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/3893ed0b-aa84-4d2a-a402-c85f5fb62983"
+    }
+   ]
+  },
+  {
+   "id": "ba79d383-7846-4fb2-a972-4806c33c58c4",
+   "artist": "Crypt Blood",
+   "title": "Plague Ducktor",
+   "type": "ep",
+   "date": "2026-10-19",
+   "genres": [
+    "Black Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/ba79d383-7846-4fb2-a972-4806c33c58c4/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/ba79d383-7846-4fb2-a972-4806c33c58c4"
+    }
+   ]
+  },
+  {
+   "id": "136b6857-0cc1-49d7-930f-f650d875cf12",
+   "artist": "Statement of Pride",
+   "title": "Thoughts Before Darkness",
+   "type": "album",
+   "date": "2026-10-17",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/136b6857-0cc1-49d7-930f-f650d875cf12/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/136b6857-0cc1-49d7-930f-f650d875cf12"
+    }
+   ]
+  },
+  {
+   "id": "ab3d50c1-2ccd-4754-afe9-d875654a0fbe",
+   "artist": "Lucas Thouvenin",
+   "title": "The Shape of Your Silence",
+   "type": "album",
+   "date": "2026-10-17",
+   "genres": [
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/ab3d50c1-2ccd-4754-afe9-d875654a0fbe/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/ab3d50c1-2ccd-4754-afe9-d875654a0fbe"
+    }
+   ]
+  },
+  {
+   "id": "2086f7c4-83cd-4480-8190-599e7bb65ec2",
+   "artist": "Alive",
+   "title": "The Truth I Know",
+   "type": "ep",
+   "date": "2026-10-17",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/2086f7c4-83cd-4480-8190-599e7bb65ec2/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/2086f7c4-83cd-4480-8190-599e7bb65ec2"
+    }
+   ]
+  },
+  {
+   "id": "d2d44a42-04f7-465d-b6d2-07b43e4cdf79",
+   "artist": "Tin Pot Society",
+   "title": "Billy Bonkers Flower Show",
+   "type": "ep",
+   "date": "2026-10-16",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/d2d44a42-04f7-465d-b6d2-07b43e4cdf79/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/d2d44a42-04f7-465d-b6d2-07b43e4cdf79"
+    }
+   ]
+  },
+  {
+   "id": "c6c6a6b6-2ce1-4bf9-95a4-92095d7ee5e4",
+   "artist": "The Shotgun Prodigy",
+   "title": "The Shotgun Prodigy",
+   "type": "ep",
+   "date": "2026-10-16",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/c6c6a6b6-2ce1-4bf9-95a4-92095d7ee5e4/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/c6c6a6b6-2ce1-4bf9-95a4-92095d7ee5e4"
+    }
+   ]
+  },
+  {
+   "id": "a16da401-fad6-4bc9-b936-7ba2eefbe724",
+   "artist": "The Number Twelve Looks Like You",
+   "title": "Howls From the Holographic Heart",
+   "type": "album",
+   "date": "2026-10-16",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/a16da401-fad6-4bc9-b936-7ba2eefbe724/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/a16da401-fad6-4bc9-b936-7ba2eefbe724"
+    }
+   ]
+  },
+  {
+   "id": "b07a7146-1064-4aea-8311-42d05a81917a",
+   "artist": "Prisoner of War",
+   "title": "PRO-POLITICAL VIOLENCE",
+   "type": "album",
+   "date": "2026-10-16",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/b07a7146-1064-4aea-8311-42d05a81917a/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/b07a7146-1064-4aea-8311-42d05a81917a"
+    }
+   ]
+  },
+  {
+   "id": "0170b139-6f7f-42d8-b755-bd56bfed9271",
+   "artist": "Penny Piggy",
+   "title": "Princess Penelope",
+   "type": "album",
+   "date": "2026-10-16",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/0170b139-6f7f-42d8-b755-bd56bfed9271/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/0170b139-6f7f-42d8-b755-bd56bfed9271"
+    }
+   ]
+  },
+  {
+   "id": "9f9b9941-aea6-4e8c-8537-cba3fd9423b1",
+   "artist": "Metro",
+   "title": "365 widoków na przyszłość",
+   "type": "album",
+   "date": "2026-10-16",
+   "genres": [
+    "Post-Punk",
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/9f9b9941-aea6-4e8c-8537-cba3fd9423b1/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/9f9b9941-aea6-4e8c-8537-cba3fd9423b1"
+    }
+   ]
+  },
+  {
+   "id": "ab0e30d6-3c3e-40e5-8752-a8253f88f659",
+   "artist": "Iron Banner",
+   "title": "The Rest Of Us Die",
+   "type": "ep",
+   "date": "2026-10-16",
+   "genres": [
+    "Thrash Metal",
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/ab0e30d6-3c3e-40e5-8752-a8253f88f659/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/ab0e30d6-3c3e-40e5-8752-a8253f88f659"
+    }
+   ]
+  },
+  {
+   "id": "446e691c-d0be-4225-9654-0f24e4e174d9",
+   "artist": "Insomnium",
+   "title": "Netherworlds",
+   "type": "album",
+   "date": "2026-10-16",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/446e691c-d0be-4225-9654-0f24e4e174d9/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/446e691c-d0be-4225-9654-0f24e4e174d9"
+    }
+   ]
+  },
+  {
+   "id": "139347d6-3905-4075-8c73-ee03782b165a",
+   "artist": "Fragmentation",
+   "title": "Schema Collapse",
+   "type": "ep",
+   "date": "2026-10-16",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/139347d6-3905-4075-8c73-ee03782b165a/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/139347d6-3905-4075-8c73-ee03782b165a"
+    }
+   ]
+  },
+  {
+   "id": "8897af6d-f344-4ad4-af70-83cb425d8397",
+   "artist": "Fontaines D.C.",
+   "title": "Dopamine Chamber",
+   "type": "album",
+   "date": "2026-10-16",
+   "genres": [
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/8897af6d-f344-4ad4-af70-83cb425d8397/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/8897af6d-f344-4ad4-af70-83cb425d8397"
+    }
+   ]
+  },
+  {
+   "id": "16128ecf-88d2-4aa1-a124-75ac6a488844",
+   "artist": "David Chesworth",
+   "title": "Maydena Creek",
+   "type": "album",
+   "date": "2026-10-16",
+   "genres": [
+    "Post-Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/16128ecf-88d2-4aa1-a124-75ac6a488844/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/16128ecf-88d2-4aa1-a124-75ac6a488844"
+    }
+   ]
+  },
+  {
+   "id": "15abf4c1-68b0-4d15-ac81-ef4376198656",
+   "artist": "CLAMM",
+   "title": "And In Glue",
+   "type": "album",
+   "date": "2026-10-16",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/15abf4c1-68b0-4d15-ac81-ef4376198656/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/15abf4c1-68b0-4d15-ac81-ef4376198656"
+    }
+   ]
+  },
+  {
+   "id": "a5700b1e-7802-4f65-bb74-ee63a09bb683",
+   "artist": "Terrible Muriel",
+   "title": "In My Head",
+   "type": "album",
+   "date": "2026-10-15",
+   "genres": [
+    "Punk",
+    "Post-Punk",
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/a5700b1e-7802-4f65-bb74-ee63a09bb683/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/a5700b1e-7802-4f65-bb74-ee63a09bb683"
+    }
+   ]
+  },
+  {
+   "id": "c87662bd-fb3b-4095-b339-65f962c2c362",
+   "artist": "Companion Of Fools",
+   "title": "Among Thorns",
+   "type": "album",
+   "date": "2026-10-15",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/c87662bd-fb3b-4095-b339-65f962c2c362/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/c87662bd-fb3b-4095-b339-65f962c2c362"
+    }
+   ]
+  },
+  {
+   "id": "244e65a5-7081-4795-a426-494a42be7698",
+   "artist": "post-punk'er",
+   "title": "Unnamed",
+   "type": "album",
+   "date": "2026-10-14",
+   "genres": [
+    "Post-Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/244e65a5-7081-4795-a426-494a42be7698/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/244e65a5-7081-4795-a426-494a42be7698"
+    }
+   ]
+  },
+  {
+   "id": "f64a037a-daf9-4bbd-be83-fdb808ff2062",
+   "artist": "Single File",
+   "title": "7 Tracks",
+   "type": "album",
+   "date": "2026-10-14",
+   "genres": [
+    "Hardcore",
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/f64a037a-daf9-4bbd-be83-fdb808ff2062/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/f64a037a-daf9-4bbd-be83-fdb808ff2062"
+    }
+   ]
+  },
+  {
+   "id": "dc59ff60-97b0-4f60-b362-88ba2f99e5f5",
+   "artist": "A Breed Apart",
+   "title": "Fight For Life",
+   "type": "ep",
+   "date": "2026-10-14",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/dc59ff60-97b0-4f60-b362-88ba2f99e5f5/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/dc59ff60-97b0-4f60-b362-88ba2f99e5f5"
+    }
+   ]
+  },
+  {
+   "id": "38e78119-6ee9-450b-b938-056c88af4c63",
+   "artist": "xDERISIONx",
+   "title": "American Straight Edge",
+   "type": "ep",
+   "date": "2026-10-13",
+   "genres": [
+    "Metalcore / Deathcore",
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/38e78119-6ee9-450b-b938-056c88af4c63/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/38e78119-6ee9-450b-b938-056c88af4c63"
+    }
+   ]
+  },
+  {
+   "id": "1381e950-73a8-4e58-b12f-2fbc1a255627",
+   "artist": "heavenscoldhands",
+   "title": "Bound by Time",
+   "type": "ep",
+   "date": "2026-10-13",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/1381e950-73a8-4e58-b12f-2fbc1a255627/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/1381e950-73a8-4e58-b12f-2fbc1a255627"
+    }
+   ]
+  },
+  {
+   "id": "1bc9bf82-39b0-42cb-ba8f-e22947cd4dfb",
+   "artist": "Tantric Bile",
+   "title": "Pyrphoros",
+   "type": "album",
+   "date": "2026-10-12",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/1bc9bf82-39b0-42cb-ba8f-e22947cd4dfb/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/1bc9bf82-39b0-42cb-ba8f-e22947cd4dfb"
+    }
+   ]
+  },
+  {
+   "id": "43bcb25c-c1ed-4d25-8afc-126059a5ef2d",
+   "artist": "Garden of Sadness",
+   "title": "Staring into the Void",
+   "type": "ep",
+   "date": "2026-10-12",
+   "genres": [
+    "Black Metal",
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/43bcb25c-c1ed-4d25-8afc-126059a5ef2d/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/43bcb25c-c1ed-4d25-8afc-126059a5ef2d"
+    }
+   ]
+  },
+  {
+   "id": "06822741-3753-46c7-b675-5adf6d7944fb",
+   "artist": "Adrenochrome",
+   "title": "Sick And Twisted Mentally Fucked Reality",
+   "type": "album",
+   "date": "2026-10-10",
+   "genres": [
+    "Hardcore",
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/06822741-3753-46c7-b675-5adf6d7944fb/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/06822741-3753-46c7-b675-5adf6d7944fb"
+    }
+   ]
+  },
+  {
+   "id": "9e94a97d-10bc-445a-ad7c-90bec40d6901",
+   "artist": "xSENTRYx",
+   "title": "...for the animals",
+   "type": "ep",
+   "date": "2026-10-09",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/9e94a97d-10bc-445a-ad7c-90bec40d6901/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/9e94a97d-10bc-445a-ad7c-90bec40d6901"
+    }
+   ]
+  },
+  {
+   "id": "5d3c9472-538a-4ee3-893f-d78a2ac9ecb2",
+   "artist": "hwy51",
+   "title": "RETURN OF LIGHT OF NO RETURN",
+   "type": "album",
+   "date": "2026-10-09",
+   "genres": [
+    "Shoegaze / Noise Rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/5d3c9472-538a-4ee3-893f-d78a2ac9ecb2/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/5d3c9472-538a-4ee3-893f-d78a2ac9ecb2"
+    }
+   ]
+  },
+  {
+   "id": "d89fb50a-307d-4889-8d60-d8c8d77baacf",
+   "artist": "Wolfbrigade",
+   "title": "Howl From Underground",
+   "type": "album",
+   "date": "2026-10-09",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/d89fb50a-307d-4889-8d60-d8c8d77baacf/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/d89fb50a-307d-4889-8d60-d8c8d77baacf"
+    }
+   ]
+  },
+  {
+   "id": "311c89c4-d2dc-44e0-85e9-3d74ab5eeb34",
+   "artist": "Werewolves",
+   "title": "You’re Weak and You Know You’re Weak",
+   "type": "album",
+   "date": "2026-10-09",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/311c89c4-d2dc-44e0-85e9-3d74ab5eeb34/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/311c89c4-d2dc-44e0-85e9-3d74ab5eeb34"
+    }
+   ]
+  },
+  {
+   "id": "9b4b0b92-669e-42ed-ac01-5deb41b7f7c1",
+   "artist": "Wage War",
+   "title": "Landfall",
+   "type": "album",
+   "date": "2026-10-09",
+   "genres": [
+    "Metalcore / Deathcore",
+    "Post-Hardcore / Emo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/9b4b0b92-669e-42ed-ac01-5deb41b7f7c1/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/9b4b0b92-669e-42ed-ac01-5deb41b7f7c1"
+    }
+   ]
+  },
+  {
+   "id": "4cf22d3b-b8c3-492d-926c-29914f5ade64",
+   "artist": "The Vicar",
+   "title": "Prosecution",
+   "type": "ep",
+   "date": "2026-10-09",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/4cf22d3b-b8c3-492d-926c-29914f5ade64/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/4cf22d3b-b8c3-492d-926c-29914f5ade64"
+    }
+   ]
+  },
+  {
+   "id": "72ac53ac-4e8d-49dc-88df-4ff4ac630ed5",
+   "artist": "Signum Regis",
+   "title": "Beyond Spacetime",
+   "type": "album",
+   "date": "2026-10-09",
+   "genres": [
+    "Heavy Metal",
+    "Metal Progresivo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/72ac53ac-4e8d-49dc-88df-4ff4ac630ed5/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/72ac53ac-4e8d-49dc-88df-4ff4ac630ed5"
+    }
+   ]
+  },
+  {
+   "id": "299bc93d-b98b-4e73-aa0c-ef76ea74d530",
+   "artist": "RAM",
+   "title": "Against",
+   "type": "album",
+   "date": "2026-10-09",
+   "genres": [
+    "Heavy Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/299bc93d-b98b-4e73-aa0c-ef76ea74d530/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/299bc93d-b98b-4e73-aa0c-ef76ea74d530"
+    }
+   ]
+  },
+  {
+   "id": "60d5e630-da60-42a6-930b-62b7457a1779",
+   "artist": "Last",
+   "title": "Potent Desperation",
+   "type": "ep",
+   "date": "2026-10-09",
+   "genres": [
+    "Doom / Sludge / Post-Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/60d5e630-da60-42a6-930b-62b7457a1779/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/60d5e630-da60-42a6-930b-62b7457a1779"
+    }
+   ]
+  },
+  {
+   "id": "ea8623c5-fe3f-4779-834e-eeb3caf00d31",
+   "artist": "In Blue",
+   "title": "The Wind Remembers",
+   "type": "ep",
+   "date": "2026-10-09",
+   "genres": [
+    "Shoegaze / Noise Rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/ea8623c5-fe3f-4779-834e-eeb3caf00d31/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/ea8623c5-fe3f-4779-834e-eeb3caf00d31"
+    }
+   ]
+  },
+  {
+   "id": "d9306b2c-8a3d-4552-8583-6be2c1ea9d4f",
+   "artist": "Hazel Bloom",
+   "title": "AOL Love Songs",
+   "type": "ep",
+   "date": "2026-10-09",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/d9306b2c-8a3d-4552-8583-6be2c1ea9d4f/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/d9306b2c-8a3d-4552-8583-6be2c1ea9d4f"
+    }
+   ]
+  },
+  {
+   "id": "7df9cdc7-46ff-4117-a9e6-c75a259a8366",
+   "artist": "HateSphere",
+   "title": "Guillotine",
+   "type": "album",
+   "date": "2026-10-09",
+   "genres": [
+    "Death Metal",
+    "Thrash Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/7df9cdc7-46ff-4117-a9e6-c75a259a8366/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/7df9cdc7-46ff-4117-a9e6-c75a259a8366"
+    }
+   ]
+  },
+  {
+   "id": "1bf24ea3-cd0c-488a-b1c1-ad53a60ada2c",
+   "artist": "GRUB",
+   "title": "GRUB",
+   "type": "album",
+   "date": "2026-10-09",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/1bf24ea3-cd0c-488a-b1c1-ad53a60ada2c/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/1bf24ea3-cd0c-488a-b1c1-ad53a60ada2c"
+    }
+   ]
+  },
+  {
+   "id": "84b1710b-2483-4707-a8b1-abe8ef9cd63e",
+   "artist": "Foam",
+   "title": "Hard to Disappear",
+   "type": "ep",
+   "date": "2026-10-09",
+   "genres": [
+    "Shoegaze / Noise Rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/84b1710b-2483-4707-a8b1-abe8ef9cd63e/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/84b1710b-2483-4707-a8b1-abe8ef9cd63e"
+    }
+   ]
+  },
+  {
+   "id": "ee15c561-0539-41a1-8272-0e31b9b7cdc9",
+   "artist": "Bilderbuch",
+   "title": "∞+1",
+   "type": "album",
+   "date": "2026-10-09",
+   "genres": [
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/ee15c561-0539-41a1-8272-0e31b9b7cdc9/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/ee15c561-0539-41a1-8272-0e31b9b7cdc9"
+    }
+   ]
+  },
+  {
+   "id": "6bdeca29-33be-493e-932a-3b0f148c8bf7",
+   "artist": "BODEGA",
+   "title": "All Inside Aquarium",
+   "type": "album",
+   "date": "2026-10-09",
+   "genres": [
+    "Post-Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/6bdeca29-33be-493e-932a-3b0f148c8bf7/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/6bdeca29-33be-493e-932a-3b0f148c8bf7"
+    }
+   ]
+  },
+  {
+   "id": "ebad7df4-e0da-4d4e-827b-6408a7040e09",
+   "artist": "Doom Scroll",
+   "title": "Exhausted Dialogue",
+   "type": "album",
+   "date": "2026-10-06",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/ebad7df4-e0da-4d4e-827b-6408a7040e09/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/ebad7df4-e0da-4d4e-827b-6408a7040e09"
+    }
+   ]
+  },
+  {
+   "id": "461c34f4-e99b-49c9-86f4-d8a2ee860795",
+   "artist": "Implode",
+   "title": "Implode",
+   "type": "ep",
+   "date": "2026-10-04",
+   "genres": [
+    "Hardcore",
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/461c34f4-e99b-49c9-86f4-d8a2ee860795/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/461c34f4-e99b-49c9-86f4-d8a2ee860795"
+    }
+   ]
+  },
+  {
+   "id": "c2e8b786-628d-4ee2-b7f8-78d3aa47e958",
+   "artist": "жатка",
+   "title": "get lost | find yourself",
+   "type": "album",
+   "date": "2026-10-03",
+   "genres": [
+    "Shoegaze / Noise Rock",
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/c2e8b786-628d-4ee2-b7f8-78d3aa47e958/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/c2e8b786-628d-4ee2-b7f8-78d3aa47e958"
+    }
+   ]
+  },
+  {
+   "id": "79d302d7-5a41-4af7-a69e-1321342845bd",
+   "artist": "Wasted Life",
+   "title": "Split",
+   "type": "ep",
+   "date": "2026-10-03",
+   "genres": [
+    "Hardcore",
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/79d302d7-5a41-4af7-a69e-1321342845bd/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/79d302d7-5a41-4af7-a69e-1321342845bd"
+    }
+   ]
+  },
+  {
+   "id": "8e31ec8e-d1f2-4e12-8393-fe6f4c81064b",
+   "artist": "Ungraceful",
+   "title": "Silence Between Stars",
+   "type": "album",
+   "date": "2026-10-02",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/8e31ec8e-d1f2-4e12-8393-fe6f4c81064b/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/8e31ec8e-d1f2-4e12-8393-fe6f4c81064b"
+    }
+   ]
+  },
+  {
+   "id": "4b822474-2d88-4821-a3aa-8f0f2dc78cfb",
+   "artist": "Three Lices and A Molly",
+   "title": "Life is a decaying butterfly",
+   "type": "album",
+   "date": "2026-10-02",
+   "genres": [
+    "Shoegaze / Noise Rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/4b822474-2d88-4821-a3aa-8f0f2dc78cfb/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/4b822474-2d88-4821-a3aa-8f0f2dc78cfb"
+    }
+   ]
+  },
+  {
+   "id": "17f961ea-f775-4d62-a5ce-e39a79a51b21",
+   "artist": "The Schisms",
+   "title": "Tejas",
+   "type": "ep",
+   "date": "2026-10-02",
+   "genres": [
+    "Punk",
+    "Post-Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/17f961ea-f775-4d62-a5ce-e39a79a51b21/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/17f961ea-f775-4d62-a5ce-e39a79a51b21"
+    }
+   ]
+  },
+  {
+   "id": "d5219461-c8f2-4575-a404-8e1015b94f54",
+   "artist": "TEMIC",
+   "title": "Ceiba",
+   "type": "album",
+   "date": "2026-10-02",
+   "genres": [
+    "Metal Progresivo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/d5219461-c8f2-4575-a404-8e1015b94f54/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/d5219461-c8f2-4575-a404-8e1015b94f54"
+    }
+   ]
+  },
+  {
+   "id": "f430e90f-9d1b-4683-8163-bb65de725201",
+   "artist": "Subserviency",
+   "title": "Observing the Ancestral Twilight",
+   "type": "ep",
+   "date": "2026-10-02",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/f430e90f-9d1b-4683-8163-bb65de725201/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/f430e90f-9d1b-4683-8163-bb65de725201"
+    }
+   ]
+  },
+  {
+   "id": "f8886a6b-c8d4-4d26-9805-dabb212009e2",
+   "artist": "Roxy Radclyffe",
+   "title": "Reconstructing Summer",
+   "type": "album",
+   "date": "2026-10-02",
+   "genres": [
+    "Shoegaze / Noise Rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/f8886a6b-c8d4-4d26-9805-dabb212009e2/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/f8886a6b-c8d4-4d26-9805-dabb212009e2"
+    }
+   ]
+  },
+  {
+   "id": "dc392934-e64f-4f53-9579-796916ba0189",
+   "artist": "Quick to Judge",
+   "title": "ReGenesis",
+   "type": "ep",
+   "date": "2026-10-02",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/dc392934-e64f-4f53-9579-796916ba0189/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/dc392934-e64f-4f53-9579-796916ba0189"
+    }
+   ]
+  },
+  {
+   "id": "ed4af9c3-cffe-44e9-ab15-b402bacdbc4b",
+   "artist": "Of Virtue",
+   "title": "Death of the Altar",
+   "type": "album",
+   "date": "2026-10-02",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/ed4af9c3-cffe-44e9-ab15-b402bacdbc4b/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/ed4af9c3-cffe-44e9-ab15-b402bacdbc4b"
+    }
+   ]
+  },
+  {
+   "id": "b97898ff-5fd1-44cf-808a-edabb6366c8e",
+   "artist": "Imminence",
+   "title": "Axis Mundi",
+   "type": "album",
+   "date": "2026-10-02",
+   "genres": [
+    "Metalcore / Deathcore",
+    "Shoegaze / Noise Rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/b97898ff-5fd1-44cf-808a-edabb6366c8e/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/b97898ff-5fd1-44cf-808a-edabb6366c8e"
+    }
+   ]
+  },
+  {
+   "id": "a32587a8-3c76-4713-b15d-add500815d62",
+   "artist": "Haywire",
+   "title": "I Don't Wanna Say Goodbye",
+   "type": "album",
+   "date": "2026-10-02",
+   "genres": [
+    "Hardcore",
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/a32587a8-3c76-4713-b15d-add500815d62/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/a32587a8-3c76-4713-b15d-add500815d62"
+    }
+   ]
+  },
+  {
+   "id": "c1ec0002-cc0c-4b0a-bab0-645fa74a6bc7",
+   "artist": "Fugitive Wizard",
+   "title": "Terminus Magus Chapter I",
+   "type": "ep",
+   "date": "2026-10-02",
+   "genres": [
+    "Black Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/c1ec0002-cc0c-4b0a-bab0-645fa74a6bc7/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/c1ec0002-cc0c-4b0a-bab0-645fa74a6bc7"
+    }
+   ]
+  },
+  {
+   "id": "b93eb16f-92d3-45b7-ac29-813e9eb5a168",
+   "artist": "From First to Last",
+   "title": "We Were Bleeding Anyway",
+   "type": "ep",
+   "date": "2026-10-02",
+   "genres": [
+    "Post-Hardcore / Emo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/b93eb16f-92d3-45b7-ac29-813e9eb5a168/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/b93eb16f-92d3-45b7-ac29-813e9eb5a168"
+    }
+   ]
+  },
+  {
+   "id": "1d685d51-502a-4649-b7e2-2e8eb367a8c4",
+   "artist": "Flesh Born",
+   "title": "The Other Side",
+   "type": "album",
+   "date": "2026-10-02",
+   "genres": [
+    "Doom / Sludge / Post-Metal",
+    "Post-Hardcore / Emo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/1d685d51-502a-4649-b7e2-2e8eb367a8c4/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/1d685d51-502a-4649-b7e2-2e8eb367a8c4"
+    }
+   ]
+  },
+  {
+   "id": "67d9fff1-498d-4805-8215-afe32dd1d9f0",
+   "artist": "Deafheaven",
+   "title": "At Work in the Fields of the Bomb",
+   "type": "ep",
+   "date": "2026-10-02",
+   "genres": [
+    "Black Metal",
+    "Doom / Sludge / Post-Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/67d9fff1-498d-4805-8215-afe32dd1d9f0/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/67d9fff1-498d-4805-8215-afe32dd1d9f0"
+    }
+   ]
+  },
+  {
+   "id": "c2032935-74ed-4763-a1ef-2035ef976b3d",
+   "artist": "Crystal Throne",
+   "title": "Chantry Of Sacrifice",
+   "type": "album",
+   "date": "2026-10-02",
+   "genres": [
+    "Heavy Metal",
+    "Metal Progresivo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/c2032935-74ed-4763-a1ef-2035ef976b3d/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/c2032935-74ed-4763-a1ef-2035ef976b3d"
+    }
+   ]
+  },
+  {
+   "id": "6a1af2a7-7564-47ce-9a73-b69ca7b4a3c5",
+   "artist": "Circuit Circuit",
+   "title": "START LAUGHING",
+   "type": "album",
+   "date": "2026-10-02",
+   "genres": [
+    "Post-Hardcore / Emo",
+    "Shoegaze / Noise Rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/6a1af2a7-7564-47ce-9a73-b69ca7b4a3c5/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/6a1af2a7-7564-47ce-9a73-b69ca7b4a3c5"
+    }
+   ]
+  },
+  {
+   "id": "295b7013-5d63-4cbf-972e-f78952fad03f",
+   "artist": "Cardenales",
+   "title": "No Pagues Más de 500pts",
+   "type": "ep",
+   "date": "2026-10-02",
+   "genres": [
+    "Punk",
+    "Post-Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/295b7013-5d63-4cbf-972e-f78952fad03f/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/295b7013-5d63-4cbf-972e-f78952fad03f"
+    }
+   ]
+  },
+  {
+   "id": "74a8de15-54a8-42cb-a730-dc56cba2d20e",
+   "artist": "Brymir",
+   "title": "What We Leave Behind",
+   "type": "album",
+   "date": "2026-10-02",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/74a8de15-54a8-42cb-a730-dc56cba2d20e/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/74a8de15-54a8-42cb-a730-dc56cba2d20e"
+    }
+   ]
+  },
+  {
+   "id": "86da6d7a-725b-48a1-a649-cce3d280832a",
+   "artist": "Amon Amarth",
+   "title": "The Allfather Awakens",
+   "type": "album",
+   "date": "2026-10-02",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/86da6d7a-725b-48a1-a649-cce3d280832a/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/86da6d7a-725b-48a1-a649-cce3d280832a"
+    }
+   ]
+  },
+  {
+   "id": "3af9ffe9-8348-4857-85a6-8d321258fb20",
+   "artist": "A new day",
+   "title": "Held Under an Incandescent Sky",
+   "type": "ep",
+   "date": "2026-10-02",
+   "genres": [
+    "Black Metal",
+    "Metalcore / Deathcore",
+    "Post-Hardcore / Emo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/3af9ffe9-8348-4857-85a6-8d321258fb20/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/3af9ffe9-8348-4857-85a6-8d321258fb20"
+    }
+   ]
+  },
+  {
+   "id": "e1ead837-df12-4043-bee5-fa3e93195264",
+   "artist": "Temair",
+   "title": "The Patience of Decay",
+   "type": "album",
+   "date": "2026-10-01",
+   "genres": [
+    "Black Metal",
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/e1ead837-df12-4043-bee5-fa3e93195264/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/e1ead837-df12-4043-bee5-fa3e93195264"
+    }
+   ]
+  },
+  {
+   "id": "cc92ae41-4ff5-4ed8-8add-09862d0d3246",
+   "artist": "Partisan",
+   "title": "PARTISAN",
+   "type": "ep",
+   "date": "2026-10-01",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/cc92ae41-4ff5-4ed8-8add-09862d0d3246/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/cc92ae41-4ff5-4ed8-8add-09862d0d3246"
+    }
+   ]
+  },
+  {
+   "id": "3e5d35b6-c495-4b88-aa2c-2895e20be213",
+   "artist": "Myelin's Sheath",
+   "title": "Observations of a Shared Dream",
+   "type": "ep",
+   "date": "2026-10-01",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/3e5d35b6-c495-4b88-aa2c-2895e20be213/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/3e5d35b6-c495-4b88-aa2c-2895e20be213"
+    }
+   ]
+  },
+  {
+   "id": "1c43d0aa-93ea-4ba0-b767-e36fe8d97f89",
+   "artist": "Madman",
+   "title": "Sickened",
+   "type": "ep",
+   "date": "2026-10-01",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/1c43d0aa-93ea-4ba0-b767-e36fe8d97f89/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/1c43d0aa-93ea-4ba0-b767-e36fe8d97f89"
+    }
+   ]
+  },
+  {
+   "id": "3b4ddc46-533e-40f2-995c-5643336a495e",
+   "artist": "Japanese Heart Software",
+   "title": "Desiderium",
+   "type": "album",
+   "date": "2026-10-01",
+   "genres": [
+    "Shoegaze / Noise Rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/3b4ddc46-533e-40f2-995c-5643336a495e/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/3b4ddc46-533e-40f2-995c-5643336a495e"
+    }
+   ]
+  },
+  {
+   "id": "704054f7-336f-467d-8df5-7f81f6b77874",
+   "artist": "Ambretta",
+   "title": "Something Has to Change",
+   "type": "album",
+   "date": "2026-10-01",
+   "genres": [
+    "Post-Hardcore / Emo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/704054f7-336f-467d-8df5-7f81f6b77874/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/704054f7-336f-467d-8df5-7f81f6b77874"
+    }
+   ]
+  },
+  {
+   "id": "aa7a2c6b-fc5f-4770-b116-0203961673ed",
+   "artist": "Endspace",
+   "title": "First Contact",
+   "type": "album",
+   "date": "2026-09-30",
+   "genres": [
+    "Black Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/aa7a2c6b-fc5f-4770-b116-0203961673ed/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/aa7a2c6b-fc5f-4770-b116-0203961673ed"
+    }
+   ]
+  },
+  {
+   "id": "1bf7ecba-0f29-4ff8-83ef-ac3e5d24d99d",
+   "artist": "Chevalier",
+   "title": "conquérir leurs châteaux",
+   "type": "ep",
+   "date": "2026-09-30",
+   "genres": [
+    "Black Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/1bf7ecba-0f29-4ff8-83ef-ac3e5d24d99d/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/1bf7ecba-0f29-4ff8-83ef-ac3e5d24d99d"
+    }
+   ]
+  },
+  {
+   "id": "b1811f82-f580-4359-873a-876ddac06a34",
+   "artist": "The Big Hurt",
+   "title": "For The Love Of The Game",
+   "type": "ep",
+   "date": "2026-09-29",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/b1811f82-f580-4359-873a-876ddac06a34/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/b1811f82-f580-4359-873a-876ddac06a34"
+    }
+   ]
+  },
+  {
+   "id": "72a561e2-7c0b-4435-9d84-3363f00a9955",
+   "artist": "Nick Vasic",
+   "title": "Mystical Forest",
+   "type": "album",
+   "date": "2026-09-29",
+   "genres": [
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/72a561e2-7c0b-4435-9d84-3363f00a9955/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/72a561e2-7c0b-4435-9d84-3363f00a9955"
+    }
+   ]
+  },
+  {
+   "id": "cb78e77e-7cb7-46bc-b386-f7d836bf49ec",
+   "artist": "Troublemakers",
+   "title": "En runda till",
+   "type": "album",
+   "date": "2026-09-25",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/cb78e77e-7cb7-46bc-b386-f7d836bf49ec/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/cb78e77e-7cb7-46bc-b386-f7d836bf49ec"
+    }
+   ]
+  },
+  {
+   "id": "d8f7ff41-aaae-48d4-9c23-0c009245666c",
+   "artist": "Pain of Truth",
+   "title": "Pain of Truth",
+   "type": "album",
+   "date": "2026-09-25",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/d8f7ff41-aaae-48d4-9c23-0c009245666c/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/d8f7ff41-aaae-48d4-9c23-0c009245666c"
+    }
+   ]
+  },
+  {
+   "id": "705f6f87-2d4d-4537-837d-7ff2a634396f",
+   "artist": "Les Shirley",
+   "title": "Hail Mary",
+   "type": "album",
+   "date": "2026-09-25",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/705f6f87-2d4d-4537-837d-7ff2a634396f/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/705f6f87-2d4d-4537-837d-7ff2a634396f"
+    }
+   ]
+  },
+  {
+   "id": "a49761d0-cfc4-4a97-b769-9d22acba6fcd",
+   "artist": "Godflesh",
+   "title": "Decay",
+   "type": "album",
+   "date": "2026-09-25",
+   "genres": [
+    "Doom / Sludge / Post-Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/a49761d0-cfc4-4a97-b769-9d22acba6fcd/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/a49761d0-cfc4-4a97-b769-9d22acba6fcd"
+    }
+   ]
+  },
+  {
+   "id": "a41b03fb-491b-4058-8835-7f2e49270adf",
+   "artist": "Forest",
+   "title": "Swan Dive",
+   "type": "album",
+   "date": "2026-09-25",
+   "genres": [
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/a41b03fb-491b-4058-8835-7f2e49270adf/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/a41b03fb-491b-4058-8835-7f2e49270adf"
+    }
+   ]
+  },
+  {
+   "id": "5e75fadb-df6a-40af-9ac0-f187afbdde9f",
+   "artist": "Cold Showers",
+   "title": "World No More",
+   "type": "ep",
+   "date": "2026-09-25",
+   "genres": [
+    "Post-Punk",
+    "Shoegaze / Noise Rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/5e75fadb-df6a-40af-9ac0-f187afbdde9f/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/5e75fadb-df6a-40af-9ac0-f187afbdde9f"
+    }
+   ]
+  },
+  {
+   "id": "dccd7cb6-74b4-45b6-b7cd-76d17ebcac32",
+   "artist": "Betontod",
+   "title": "Wir fangen jetzt erst an",
+   "type": "album",
+   "date": "2026-09-25",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/dccd7cb6-74b4-45b6-b7cd-76d17ebcac32/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/dccd7cb6-74b4-45b6-b7cd-76d17ebcac32"
+    }
+   ]
+  },
+  {
+   "id": "3bfef466-7926-447b-b2d4-64ca10227dee",
+   "artist": "Sylvia",
+   "title": "Paint My Sorrows in a Darker Shade",
+   "type": "ep",
+   "date": "2026-09-24",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/3bfef466-7926-447b-b2d4-64ca10227dee/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/3bfef466-7926-447b-b2d4-64ca10227dee"
+    }
+   ]
+  },
+  {
+   "id": "42810c00-e7f1-4c1c-b045-1ad255580197",
+   "artist": "Voracious Contempt",
+   "title": "Chambers of Infinite Dissolution",
+   "type": "ep",
+   "date": "2026-09-23",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/42810c00-e7f1-4c1c-b045-1ad255580197/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/42810c00-e7f1-4c1c-b045-1ad255580197"
+    }
+   ]
+  },
+  {
+   "id": "4e4642ac-3ac2-4c6a-8541-5f813b7d92cc",
+   "artist": "Festival Guy",
+   "title": "See You Wednesday",
+   "type": "album",
+   "date": "2026-09-22",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/4e4642ac-3ac2-4c6a-8541-5f813b7d92cc/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/4e4642ac-3ac2-4c6a-8541-5f813b7d92cc"
+    }
+   ]
+  },
+  {
+   "id": "5cc0715f-ce7f-4f0a-b10a-4f84a315a254",
+   "artist": "Combust",
+   "title": "United Nations",
+   "type": "ep",
+   "date": "2026-09-22",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/5cc0715f-ce7f-4f0a-b10a-4f84a315a254/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/5cc0715f-ce7f-4f0a-b10a-4f84a315a254"
     }
    ]
   }
