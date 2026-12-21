@@ -1,7 +1,70 @@
 {
- "updated_at": "2026-12-20T15:45:57+00:00",
- "count": 86,
+ "updated_at": "2026-12-21T06:35:54+00:00",
+ "count": 104,
  "items": [
+  {
+   "id": "39a3e3e4-91b1-4a4f-a1b9-a52ba450e216",
+   "artist": "Snowraker",
+   "title": "Irrational Exuberance",
+   "type": "album",
+   "date": "2026-12-21",
+   "genres": [
+    "progressive rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/39a3e3e4-91b1-4a4f-a1b9-a52ba450e216/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/39a3e3e4-91b1-4a4f-a1b9-a52ba450e216"
+    }
+   ]
+  },
+  {
+   "id": "702f9748-2b52-4bb7-afb8-2889612b724f",
+   "artist": "Struck",
+   "title": "Born From the Things You Ignore",
+   "type": "ep",
+   "date": "2026-12-20",
+   "genres": [
+    "hardcore punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/702f9748-2b52-4bb7-afb8-2889612b724f/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/702f9748-2b52-4bb7-afb8-2889612b724f"
+    }
+   ]
+  },
+  {
+   "id": "ca071592-0210-4e14-ba29-1b10a40352ec",
+   "artist": "Goliath",
+   "title": "Simiarchy",
+   "type": "ep",
+   "date": "2026-12-18",
+   "genres": [
+    "heavy metal",
+    "progressive metal",
+    "thrash metal",
+    "metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/ca071592-0210-4e14-ba29-1b10a40352ec/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/ca071592-0210-4e14-ba29-1b10a40352ec"
+    }
+   ]
+  },
   {
    "id": "b1ff9e39-388a-4604-9544-6e907ffb7104",
    "artist": "Ayyuka",
@@ -265,6 +328,29 @@
    ]
   },
   {
+   "id": "b02fd815-30e9-42d7-b76b-fe79b4954997",
+   "artist": "Neighbor Shoots Neighbor",
+   "title": "The Giza God Complex",
+   "type": "ep",
+   "date": "2026-12-09",
+   "genres": [
+    "grindcore",
+    "mathcore",
+    "emoviolence",
+    "sasscore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/b02fd815-30e9-42d7-b76b-fe79b4954997/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/b02fd815-30e9-42d7-b76b-fe79b4954997"
+    }
+   ]
+  },
+  {
    "id": "72b29023-f0bc-4e2a-b9bb-550cc2ca4ee9",
    "artist": "MeeM",
    "title": "Le Miroir de l'Âme",
@@ -377,6 +463,31 @@
    ]
   },
   {
+   "id": "30f44195-0e15-4711-852d-1c139adde16c",
+   "artist": "Sanctuarium",
+   "title": "Impetuous Behest for Detestable Expulsion",
+   "type": "album",
+   "date": "2026-12-04",
+   "genres": [
+    "death metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/30f44195-0e15-4711-852d-1c139adde16c/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Heavy Music Guide"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/30f44195-0e15-4711-852d-1c139adde16c"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/releases/?rel=1823"
+    }
+   ]
+  },
+  {
    "id": "dd1d131e-0117-425b-823d-93618c27b11e",
    "artist": "SILVERWARE",
    "title": "ECHO CHAMBER",
@@ -436,6 +547,54 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/ccce195d-6f6b-4a3c-a3f5-38f8d7ec657d"
+    }
+   ]
+  },
+  {
+   "id": "3752fba9-5c2f-4174-8f09-37458ee92ea4",
+   "artist": "Mark Sheeky",
+   "title": "Nightfood",
+   "type": "album",
+   "date": "2026-12-04",
+   "genres": [
+    "rock",
+    "progressive rock",
+    "art rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/3752fba9-5c2f-4174-8f09-37458ee92ea4/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/3752fba9-5c2f-4174-8f09-37458ee92ea4"
+    }
+   ]
+  },
+  {
+   "id": "efc01bda-ce0c-4491-ac0d-ad14a7568c68",
+   "artist": "Haxprocess",
+   "title": "Endlessly Flowing Cascades of Grief",
+   "type": "album",
+   "date": "2026-12-04",
+   "genres": [
+    "progressive metal",
+    "death metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/efc01bda-ce0c-4491-ac0d-ad14a7568c68/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Heavy Music Guide"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/efc01bda-ce0c-4491-ac0d-ad14a7568c68"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/band/haxprocess"
     }
    ]
   },
@@ -565,6 +724,31 @@
    ]
   },
   {
+   "id": "365437a0-fc33-4ae3-8188-adc8ccc972bf",
+   "artist": "PeelingFlesh",
+   "title": "PeelingFlesh",
+   "type": "album",
+   "date": "2026-11-27",
+   "genres": [
+    "slam death metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/365437a0-fc33-4ae3-8188-adc8ccc972bf/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Heavy Music Guide"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/365437a0-fc33-4ae3-8188-adc8ccc972bf"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/releases/?rel=1771"
+    }
+   ]
+  },
+  {
    "id": "b4e40b14-a80c-4217-a79e-e35fae819f43",
    "artist": "Oakenthrone",
    "title": "Ad Silvam",
@@ -614,6 +798,26 @@
    ]
   },
   {
+   "id": "9af6550f-2935-41bd-975c-aaf1409e88b1",
+   "artist": "Neal Morse & The Resonance",
+   "title": "River of Light",
+   "type": "album",
+   "date": "2026-11-27",
+   "genres": [
+    "progressive rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/9af6550f-2935-41bd-975c-aaf1409e88b1/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/9af6550f-2935-41bd-975c-aaf1409e88b1"
+    }
+   ]
+  },
+  {
    "id": "2cad7c71-b56f-4023-b80e-13b9937f2a0a",
    "artist": "Monovoid",
    "title": "Dissolving the Brain",
@@ -637,6 +841,31 @@
     {
      "name": "Heavy Music Guide",
      "url": "https://heavyguide.no/releases/?rel=1758"
+    }
+   ]
+  },
+  {
+   "id": "3990c4b6-816f-4565-8637-3875e0e42cbb",
+   "artist": "Carnal Savagery",
+   "title": "Sickening Acts of Barbarity",
+   "type": "album",
+   "date": "2026-11-27",
+   "genres": [
+    "death metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/3990c4b6-816f-4565-8637-3875e0e42cbb/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Heavy Music Guide"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/3990c4b6-816f-4565-8637-3875e0e42cbb"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/releases/?rel=1738"
     }
    ]
   },
@@ -805,6 +1034,27 @@
    ]
   },
   {
+   "id": "4aab2a6d-7e64-466f-9750-72d355468f1b",
+   "artist": "Thy Catafalque",
+   "title": "XIII: Sárga erdő",
+   "type": "album",
+   "date": "2026-11-20",
+   "genres": [
+    "progressive metal",
+    "avant-garde metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/4aab2a6d-7e64-466f-9750-72d355468f1b/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/4aab2a6d-7e64-466f-9750-72d355468f1b"
+    }
+   ]
+  },
+  {
    "id": "0ac6f107-bf1a-4b4b-b3dc-354439a826ed",
    "artist": "The Almighty Greatsword",
    "title": "GREATSWORD",
@@ -845,6 +1095,26 @@
    ]
   },
   {
+   "id": "b364a9e3-8a35-438f-b7c1-bd303da8c7ce",
+   "artist": "Replicant",
+   "title": "Indomitable Hostility",
+   "type": "album",
+   "date": "2026-11-20",
+   "genres": [
+    "dissonant death metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/b364a9e3-8a35-438f-b7c1-bd303da8c7ce/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/b364a9e3-8a35-438f-b7c1-bd303da8c7ce"
+    }
+   ]
+  },
+  {
    "id": "8c77ab39-db4a-4195-a92d-1b8b23b6cfbb",
    "artist": "Night Rider",
    "title": "Fatebringer",
@@ -864,6 +1134,31 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/8c77ab39-db4a-4195-a92d-1b8b23b6cfbb"
+    }
+   ]
+  },
+  {
+   "id": "ef9741f9-3fa5-4d52-b070-738a9b61f69c",
+   "artist": "Grymheart",
+   "title": "Wake Not The Beast",
+   "type": "album",
+   "date": "2026-11-20",
+   "genres": [
+    "melodic death metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/ef9741f9-3fa5-4d52-b070-738a9b61f69c/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Heavy Music Guide"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/ef9741f9-3fa5-4d52-b070-738a9b61f69c"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/band/grymheart"
     }
    ]
   },
@@ -1203,6 +1498,52 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/c141600c-fece-47b9-b7a3-b5b452026ce5"
+    }
+   ]
+  },
+  {
+   "id": "2b929309-39b0-4854-9f96-e8fb461452d5",
+   "artist": "Parius",
+   "title": "Alchestronomy",
+   "type": "album",
+   "date": "2026-11-13",
+   "genres": [
+    "progressive metal",
+    "metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/2b929309-39b0-4854-9f96-e8fb461452d5/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Angry Metal Guy"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/2b929309-39b0-4854-9f96-e8fb461452d5"
+    },
+    {
+     "name": "Angry Metal Guy",
+     "url": "https://www.angrymetalguy.com/parius-alchestronomy-review/"
+    }
+   ]
+  },
+  {
+   "id": "3987e451-96e7-41ca-90c7-d3b1c0bf5b4f",
+   "artist": "Oreamnos",
+   "title": "In Ruins",
+   "type": "album",
+   "date": "2026-11-13",
+   "genres": [
+    "death metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/3987e451-96e7-41ca-90c7-d3b1c0bf5b4f/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/3987e451-96e7-41ca-90c7-d3b1c0bf5b4f"
     }
    ]
   },
@@ -1570,6 +1911,26 @@
    ]
   },
   {
+   "id": "9e868dc8-f6ee-4ef5-8797-32e7086e2cde",
+   "artist": "Steven Wilson",
+   "title": "Requiem for a Village",
+   "type": "album",
+   "date": "2026-11-06",
+   "genres": [
+    "progressive rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/9e868dc8-f6ee-4ef5-8797-32e7086e2cde/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/9e868dc8-f6ee-4ef5-8797-32e7086e2cde"
+    }
+   ]
+  },
+  {
    "id": "bee72d15-d0e8-4629-bf43-73726b6da0b9",
    "artist": "Spanish Love Songs",
    "title": "Future Nausea",
@@ -1627,6 +1988,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/904e79eb-cc35-49fc-9e02-7cc6168d4b58"
+    }
+   ]
+  },
+  {
+   "id": "f3ee2565-afb7-4888-b17e-2dd8609112d2",
+   "artist": "Nurser",
+   "title": "Inherent",
+   "type": "album",
+   "date": "2026-11-06",
+   "genres": [
+    "grindcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/f3ee2565-afb7-4888-b17e-2dd8609112d2/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/f3ee2565-afb7-4888-b17e-2dd8609112d2"
     }
    ]
   },
@@ -1691,6 +2072,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/4566c11b-0207-4fbf-8f33-47dcee740ad0"
+    }
+   ]
+  },
+  {
+   "id": "c8e79c06-8150-47ef-9af5-229b75658cdb",
+   "artist": "Hellriegel",
+   "title": "Where All Roads End",
+   "type": "ep",
+   "date": "2026-11-06",
+   "genres": [
+    "death metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/c8e79c06-8150-47ef-9af5-229b75658cdb/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/c8e79c06-8150-47ef-9af5-229b75658cdb"
     }
    ]
   },
