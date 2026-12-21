@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T13:35:01+00:00",
- "count": 234,
+ "updated_at": "2026-12-21T14:01:42+00:00",
+ "count": 249,
  "items": [
   {
    "id": "39a3e3e4-91b1-4a4f-a1b9-a52ba450e216",
@@ -2376,6 +2376,26 @@
    ]
   },
   {
+   "id": "fed2ee93-7c10-49cc-af91-25eeeb3b65bb",
+   "artist": "Human Obliteration",
+   "title": "Fatigue",
+   "type": "album",
+   "date": "2026-10-31",
+   "genres": [
+    "Grindcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/fed2ee93-7c10-49cc-af91-25eeeb3b65bb/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/fed2ee93-7c10-49cc-af91-25eeeb3b65bb"
+    }
+   ]
+  },
+  {
    "id": "94707220-4b19-437a-8be2-220a0bf7caa9",
    "artist": "Casket Breath",
    "title": "Comprehension Denied",
@@ -2392,6 +2412,46 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/94707220-4b19-437a-8be2-220a0bf7caa9"
+    }
+   ]
+  },
+  {
+   "id": "8c6812d5-bd08-4072-95bb-ec90b0c4bb9f",
+   "artist": "Sulfuric Cautery",
+   "title": "Sulfuric Cautery / Group Think",
+   "type": "ep",
+   "date": "2026-10-30",
+   "genres": [
+    "Grindcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/8c6812d5-bd08-4072-95bb-ec90b0c4bb9f/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/8c6812d5-bd08-4072-95bb-ec90b0c4bb9f"
+    }
+   ]
+  },
+  {
+   "id": "6c023ef4-ed3b-42e2-b121-e21e169d82a0",
+   "artist": "Rev3rent",
+   "title": "She Let The World Run Rampant",
+   "type": "album",
+   "date": "2026-10-30",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/6c023ef4-ed3b-42e2-b121-e21e169d82a0/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/6c023ef4-ed3b-42e2-b121-e21e169d82a0"
     }
    ]
   },
@@ -2850,6 +2910,26 @@
    ]
   },
   {
+   "id": "8ef77cf8-a4ae-49b3-bc2f-809917cc5794",
+   "artist": "Shunt",
+   "title": "Mesenteric Torsion",
+   "type": "album",
+   "date": "2026-10-23",
+   "genres": [
+    "Grindcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/8ef77cf8-a4ae-49b3-bc2f-809917cc5794/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/8ef77cf8-a4ae-49b3-bc2f-809917cc5794"
+    }
+   ]
+  },
+  {
    "id": "b2f88ace-3668-4011-ae4a-45b049be82b5",
    "artist": "Sasha Alex Sloan",
    "title": "And The Crowd Goes Mild",
@@ -2967,6 +3047,27 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/2f119dcf-b86d-4143-826d-7e5267560822"
+    }
+   ]
+  },
+  {
+   "id": "8f88bc6d-98e3-4ef0-b1ba-0461fccca266",
+   "artist": "Armory",
+   "title": "Echoes of the Astrolith",
+   "type": "album",
+   "date": "2026-10-23",
+   "genres": [
+    "Thrash Metal",
+    "Heavy Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/8f88bc6d-98e3-4ef0-b1ba-0461fccca266/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/8f88bc6d-98e3-4ef0-b1ba-0461fccca266"
     }
    ]
   },
@@ -3233,6 +3334,26 @@
    ]
   },
   {
+   "id": "03dc94be-4d23-40d1-a35a-d2edefa27580",
+   "artist": "Primitive Rage",
+   "title": "Holy Light",
+   "type": "ep",
+   "date": "2026-10-16",
+   "genres": [
+    "Grindcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/03dc94be-4d23-40d1-a35a-d2edefa27580/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/03dc94be-4d23-40d1-a35a-d2edefa27580"
+    }
+   ]
+  },
+  {
    "id": "0170b139-6f7f-42d8-b755-bd56bfed9271",
    "artist": "Penny Piggy",
    "title": "Princess Penelope",
@@ -3351,6 +3472,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/8897af6d-f344-4ad4-af70-83cb425d8397"
+    }
+   ]
+  },
+  {
+   "id": "ad483ea7-6a7e-44d1-bcbf-293d6aac3cf0",
+   "artist": "FEART",
+   "title": "bonnie mourn",
+   "type": "album",
+   "date": "2026-10-16",
+   "genres": [
+    "Post-Hardcore / Emo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/ad483ea7-6a7e-44d1-bcbf-293d6aac3cf0/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/ad483ea7-6a7e-44d1-bcbf-293d6aac3cf0"
     }
    ]
   },
@@ -3722,6 +3863,26 @@
    ]
   },
   {
+   "id": "129c3dcb-818c-4ed8-88fc-2ffca2db8cbd",
+   "artist": "Smoulder",
+   "title": "Witch Wife in an Alien World",
+   "type": "album",
+   "date": "2026-10-09",
+   "genres": [
+    "Doom / Sludge / Post-Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/129c3dcb-818c-4ed8-88fc-2ffca2db8cbd/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/129c3dcb-818c-4ed8-88fc-2ffca2db8cbd"
+    }
+   ]
+  },
+  {
    "id": "72ac53ac-4e8d-49dc-88df-4ff4ac630ed5",
    "artist": "Signum Regis",
    "title": "Beyond Spacetime",
@@ -3799,6 +3960,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/ea8623c5-fe3f-4779-834e-eeb3caf00d31"
+    }
+   ]
+  },
+  {
+   "id": "d1ccbdf6-080e-4129-a5ec-1d1a03341ad5",
+   "artist": "IVYRA",
+   "title": "Survive the Freeze",
+   "type": "ep",
+   "date": "2026-10-09",
+   "genres": [
+    "Post-Hardcore / Emo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/d1ccbdf6-080e-4129-a5ec-1d1a03341ad5/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/d1ccbdf6-080e-4129-a5ec-1d1a03341ad5"
     }
    ]
   },
@@ -4027,6 +4208,26 @@
    ]
   },
   {
+   "id": "fded8fed-f830-451c-8e15-fa8460acd087",
+   "artist": "To the Grave",
+   "title": "Liberation Front",
+   "type": "album",
+   "date": "2026-10-02",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/fded8fed-f830-451c-8e15-fa8460acd087/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/fded8fed-f830-451c-8e15-fa8460acd087"
+    }
+   ]
+  },
+  {
    "id": "4b822474-2d88-4821-a3aa-8f0f2dc78cfb",
    "artist": "Three Lices and A Molly",
    "title": "Life is a decaying butterfly",
@@ -4185,6 +4386,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/b97898ff-5fd1-44cf-808a-edabb6366c8e"
+    }
+   ]
+  },
+  {
+   "id": "3281d649-f172-4c96-8c44-7c71eb050f1d",
+   "artist": "Holidays in United States",
+   "title": "How to Count to Five",
+   "type": "album",
+   "date": "2026-10-02",
+   "genres": [
+    "Post-Hardcore / Emo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/3281d649-f172-4c96-8c44-7c71eb050f1d/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/3281d649-f172-4c96-8c44-7c71eb050f1d"
     }
    ]
   },
@@ -4518,6 +4739,26 @@
    ]
   },
   {
+   "id": "cf3574df-5c44-4983-8794-d7bdd13ff612",
+   "artist": "ICBM",
+   "title": "Suffer",
+   "type": "ep",
+   "date": "2026-10-01",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/cf3574df-5c44-4983-8794-d7bdd13ff612/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/cf3574df-5c44-4983-8794-d7bdd13ff612"
+    }
+   ]
+  },
+  {
    "id": "704054f7-336f-467d-8df5-7f81f6b77874",
    "artist": "Ambretta",
    "title": "Something Has to Change",
@@ -4618,6 +4859,26 @@
    ]
   },
   {
+   "id": "daaebb82-1569-4f02-91ff-23b5c6abcf8e",
+   "artist": "Cyadine",
+   "title": "Violence In Measure",
+   "type": "album",
+   "date": "2026-09-29",
+   "genres": [
+    "Thrash Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/daaebb82-1569-4f02-91ff-23b5c6abcf8e/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/daaebb82-1569-4f02-91ff-23b5c6abcf8e"
+    }
+   ]
+  },
+  {
    "id": "cb78e77e-7cb7-46bc-b386-f7d836bf49ec",
    "artist": "Troublemakers",
    "title": "En runda till",
@@ -4698,6 +4959,26 @@
    ]
   },
   {
+   "id": "5b40515d-4864-4466-ae40-f549d72d6eac",
+   "artist": "God Mother",
+   "title": "Köttvärld",
+   "type": "album",
+   "date": "2026-09-25",
+   "genres": [
+    "Grindcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/5b40515d-4864-4466-ae40-f549d72d6eac/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/5b40515d-4864-4466-ae40-f549d72d6eac"
+    }
+   ]
+  },
+  {
    "id": "a41b03fb-491b-4058-8835-7f2e49270adf",
    "artist": "Forest",
    "title": "Swan Dive",
@@ -4714,6 +4995,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/a41b03fb-491b-4058-8835-7f2e49270adf"
+    }
+   ]
+  },
+  {
+   "id": "c317fd1d-4fe8-47c7-9877-8c58056a1313",
+   "artist": "Dogmutt",
+   "title": "See You in the Nightosphere",
+   "type": "album",
+   "date": "2026-09-25",
+   "genres": [
+    "Post-Hardcore / Emo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/c317fd1d-4fe8-47c7-9877-8c58056a1313/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/c317fd1d-4fe8-47c7-9877-8c58056a1313"
     }
    ]
   },
