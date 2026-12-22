@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T07:27:26.235096+00:00",
-  "count": 266,
+  "updated_at": "2026-12-22T19:13:36.379083+00:00",
+  "count": 268,
   "sources_status": {
     "HeavyMusicGuide": "ok",
     "HeavyMusicGuide (próximos)": "ok",
@@ -12,6 +12,22 @@
     "No Ripcord": "ok"
   },
   "items": [
+    {
+      "title": "Suidakra — Dawnbringer",
+      "date": "2026-12-22T12:41:37+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/band/suidakra",
+      "image": "https://heavyguide.no/releases/img/suidakra_dawnbringer_0920ff77.webp",
+      "summary": "Out 2027-01-29 · Folk Metal · Massacre Records."
+    },
+    {
+      "title": "ALBUM REVIEW: Sometimes I Feel You, Sometimes I Don’t – Revnoir",
+      "date": "2026-12-22T09:30:07+00:00",
+      "source": "Distorted Sound",
+      "url": "https://distortedsoundmag.com/album-review-sometimes-i-feel-you-sometimes-i-dont-revnoir",
+      "image": null,
+      "summary": "Rising French metalcore outfit, REVNOIR, have put out their debut record Sometimes I Feel You, Sometimes I Don’t. Formed in The post ALBUM REVIEW: Sometimes I Feel You, Sometimes I Don’t – Revnoir appeared first on Distorted Sound Magazine ."
+    },
     {
       "title": "Emperors Lair — The hour Of All Final Moments",
       "date": "2026-12-21T17:45:04+00:00",
