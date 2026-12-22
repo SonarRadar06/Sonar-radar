@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T14:01:42+00:00",
- "count": 249,
+ "updated_at": "2026-12-22T06:24:22+00:00",
+ "count": 250,
  "items": [
   {
    "id": "39a3e3e4-91b1-4a4f-a1b9-a52ba450e216",
@@ -19,6 +19,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/39a3e3e4-91b1-4a4f-a1b9-a52ba450e216"
+    }
+   ]
+  },
+  {
+   "id": "a9528150-474f-4b7f-b715-d169063465db",
+   "artist": "Skagos",
+   "title": "Stricken",
+   "type": "album",
+   "date": "2026-12-21",
+   "genres": [
+    "Black Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/a9528150-474f-4b7f-b715-d169063465db/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/a9528150-474f-4b7f-b715-d169063465db"
     }
    ]
   },
@@ -2713,12 +2733,17 @@
    ],
    "cover": "https://coverartarchive.org/release-group/9803bc11-bc43-43bb-943c-241bd8f886aa/front-500",
    "sources": [
-    "MusicBrainz"
+    "MusicBrainz",
+    "Metalitalia"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/9803bc11-bc43-43bb-943c-241bd8f886aa"
+    },
+    {
+     "name": "Metalitalia",
+     "url": "https://metalitalia.com/album/demonstration-of-power-in-the-name-of/"
     }
    ]
   },
