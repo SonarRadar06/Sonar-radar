@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T06:24:22+00:00",
- "count": 250,
+ "updated_at": "2026-12-23T06:26:44+00:00",
+ "count": 254,
  "items": [
   {
    "id": "39a3e3e4-91b1-4a4f-a1b9-a52ba450e216",
@@ -33,12 +33,17 @@
    ],
    "cover": "https://coverartarchive.org/release-group/a9528150-474f-4b7f-b715-d169063465db/front-500",
    "sources": [
-    "MusicBrainz"
+    "MusicBrainz",
+    "Metal Injection"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/a9528150-474f-4b7f-b715-d169063465db"
+    },
+    {
+     "name": "Metal Injection",
+     "url": "https://metalinjection.net/new-music/atmospheric-black-metal-band-skagos-releases-album-for-winter-solstice-stricken"
     }
    ]
   },
@@ -81,6 +86,47 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/702f9748-2b52-4bb7-afb8-2889612b724f"
+    }
+   ]
+  },
+  {
+   "id": "bec383e3-30ce-4007-a091-cdc379f5fd2d",
+   "artist": "South Arcade",
+   "title": "Welcome 2 the Real World",
+   "type": "ep",
+   "date": "2026-12-18",
+   "genres": [
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/bec383e3-30ce-4007-a091-cdc379f5fd2d/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/bec383e3-30ce-4007-a091-cdc379f5fd2d"
+    }
+   ]
+  },
+  {
+   "id": "6a6a7609-434b-42f2-a920-83f078c047fa",
+   "artist": "STILL STAYER",
+   "title": "NO BRAKES",
+   "type": "ep",
+   "date": "2026-12-18",
+   "genres": [
+    "Metal Progresivo",
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/6a6a7609-434b-42f2-a920-83f078c047fa/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/6a6a7609-434b-42f2-a920-83f078c047fa"
     }
    ]
   },
@@ -238,6 +284,32 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/63a6549c-e403-4cea-bea3-a1c8bad514b3"
+    }
+   ]
+  },
+  {
+   "id": "e7d6697c-1c3e-4f2e-a95c-d42b615a7327",
+   "artist": "Book of Wyrms",
+   "title": "Megacelestial",
+   "type": "album",
+   "date": "2026-12-11",
+   "genres": [
+    "Heavy Metal",
+    "Doom / Sludge / Post-Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/e7d6697c-1c3e-4f2e-a95c-d42b615a7327/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Heavy Music Guide"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/e7d6697c-1c3e-4f2e-a95c-d42b615a7327"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/releases/?rel=1837"
     }
    ]
   },
@@ -436,17 +508,12 @@
    ],
    "cover": "https://coverartarchive.org/release-group/86504932-ef51-439d-81ce-4d790a971fff/front-500",
    "sources": [
-    "MusicBrainz",
-    "Metalitalia"
+    "MusicBrainz"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/86504932-ef51-439d-81ce-4d790a971fff"
-    },
-    {
-     "name": "Metalitalia",
-     "url": "https://metalitalia.com/live_report/oathbreaker-portrayal-of-guilt-healing-wound/"
     }
    ]
   },
@@ -532,6 +599,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/dd1d131e-0117-425b-823d-93618c27b11e"
+    }
+   ]
+  },
+  {
+   "id": "afb8ad76-e109-46ed-86c5-b444c23f6e1c",
+   "artist": "Nadja",
+   "title": "δρόνια",
+   "type": "album",
+   "date": "2026-12-04",
+   "genres": [
+    "Shoegaze / Noise Rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/afb8ad76-e109-46ed-86c5-b444c23f6e1c/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/afb8ad76-e109-46ed-86c5-b444c23f6e1c"
     }
    ]
   },
