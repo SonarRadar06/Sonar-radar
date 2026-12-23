@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T07:27:02.260300+00:00",
-  "count": 270,
+  "updated_at": "2026-12-23T19:13:19.995710+00:00",
+  "count": 275,
   "sources_status": {
     "HeavyMusicGuide": "ok",
     "HeavyMusicGuide (próximos)": "ok",
@@ -12,6 +12,54 @@
     "No Ripcord": "ok"
   },
   "items": [
+    {
+      "title": "Saint Carnage — Preserving The Fire",
+      "date": "2026-12-23T14:06:41+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/band/saint-carnage",
+      "image": "https://heavyguide.no/releases/img/saint_carnage_preserving_the_fire_94f328b8.webp",
+      "summary": "Out 2027-01-15 · Heavy Metal · Salt Lick Sounds."
+    },
+    {
+      "title": "Saccage — Récidive Re-Release",
+      "date": "2026-12-23T14:02:51+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/band/saccage",
+      "image": "https://heavyguide.no/releases/img/saccage_rcidive_re-release_ce9280fd.webp",
+      "summary": "Out 2027-01-15 · Death Metal · Crypt Of Dr. Gore."
+    },
+    {
+      "title": "Powercross — Echoes Of Elysium Part I",
+      "date": "2026-12-23T13:50:44+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/releases?rel=1937",
+      "image": "https://heavyguide.no/releases/img/powercross_echoes_of_elysium_part_i_86caabdb.webp",
+      "summary": "Out 2027-01-15 · Power Metal · Elevate Records."
+    },
+    {
+      "title": "Malenuit — Ne Getem EP",
+      "date": "2026-12-23T13:48:32+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/releases?rel=1936",
+      "image": "https://heavyguide.no/releases/img/malenuit_ne_getem_ep_34dbdd27.webp",
+      "summary": "Out 2027-01-15 · Black Metal · Antiq Records."
+    },
+    {
+      "title": "Overkill — Bloodletting Re-Release",
+      "date": "2026-12-23T13:42:14+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/band/overkill",
+      "image": "https://heavyguide.no/releases/img/overkill_bloodletting_re-release_e4e121dc.webp",
+      "summary": "Out 2027-01-15 · Thrash Metal · Dissonance Productions."
+    },
+    {
+      "title": "ALBUM REVIEW: II – Mario Batkovic",
+      "date": "2026-12-23T09:29:27+00:00",
+      "source": "Distorted Sound",
+      "url": "https://distortedsoundmag.com/album-review-ii-mario-batkovic",
+      "image": null,
+      "summary": "It’s always interesting to find solo projects of virtuosos, especially when they have a more unique take on their particular The post ALBUM REVIEW: II – Mario Batkovic appeared first on Distorted Sound Magazine ."
+    },
     {
       "title": "“Spice it up” — Sun Spoiler is Blinded by Prescient Mania in Sleazy Synth-Rock Single “Paul Atreides”",
       "date": "2026-12-23T01:24:23+00:00",
@@ -1939,14 +1987,6 @@
       "url": "https://heavyguide.no/releases?rel=1718",
       "image": "https://heavyguide.no/releases/img/saraksh_abiram_85eef072.webp",
       "summary": "Released 2026-11-20 · Sludge Metal · Independent."
-    },
-    {
-      "title": "Saccage — Chronophage",
-      "date": "2026-11-20T00:00:00+00:00",
-      "source": "HeavyMusicGuide",
-      "url": "https://heavyguide.no/releases?rel=1717",
-      "image": "https://heavyguide.no/releases/img/saccage_chronophage_1f0f7756.webp",
-      "summary": "Released 2026-11-20 · Death Metal · Caligari Records."
     },
     {
       "title": "Ravenswarm — Echoes Of Ruin",
