@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T06:26:44+00:00",
- "count": 254,
+ "updated_at": "2026-12-24T06:32:11+00:00",
+ "count": 256,
  "items": [
   {
    "id": "39a3e3e4-91b1-4a4f-a1b9-a52ba450e216",
@@ -1084,6 +1084,26 @@
    ]
   },
   {
+   "id": "098f8e43-8ec8-4fcb-82c7-b6e539524c38",
+   "artist": "Raised by Sheep",
+   "title": "Supernova",
+   "type": "album",
+   "date": "2026-11-21",
+   "genres": [
+    "Rock Progresivo / Experimental"
+   ],
+   "cover": "https://coverartarchive.org/release-group/098f8e43-8ec8-4fcb-82c7-b6e539524c38/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/098f8e43-8ec8-4fcb-82c7-b6e539524c38"
+    }
+   ]
+  },
+  {
    "id": "84ebcd68-1947-4cda-b9d3-8c2253bf8e0e",
    "artist": "Unveiling",
    "title": "In The Days Of Dust",
@@ -1523,6 +1543,26 @@
    ]
   },
   {
+   "id": "a2b3db0c-f53f-479e-a6f6-8ab773c3c605",
+   "artist": "Thee Headcoatees",
+   "title": "Ev'rybody's Gonna Be Happy",
+   "type": "album",
+   "date": "2026-11-13",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/a2b3db0c-f53f-479e-a6f6-8ab773c3c605/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/a2b3db0c-f53f-479e-a6f6-8ab773c3c605"
+    }
+   ]
+  },
+  {
    "id": "fb677f97-6759-4045-a56d-0d03329d90c2",
    "artist": "Science Man",
    "title": "The Exchange of Ideas and Information: Part 1",
@@ -1574,17 +1614,12 @@
    ],
    "cover": "https://coverartarchive.org/release-group/2b929309-39b0-4854-9f96-e8fb461452d5/front-500",
    "sources": [
-    "MusicBrainz",
-    "Angry Metal Guy"
+    "MusicBrainz"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/2b929309-39b0-4854-9f96-e8fb461452d5"
-    },
-    {
-     "name": "Angry Metal Guy",
-     "url": "https://www.angrymetalguy.com/parius-alchestronomy-review/"
     }
    ]
   },
