@@ -1,7 +1,27 @@
 {
- "updated_at": "2026-12-24T06:32:11+00:00",
- "count": 256,
+ "updated_at": "2026-12-25T06:35:12+00:00",
+ "count": 257,
  "items": [
+  {
+   "id": "15e99d81-0b1c-4559-81dc-fa010a78e993",
+   "artist": "Inner Shell",
+   "title": "IS",
+   "type": "ep",
+   "date": "2026-12-25",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/15e99d81-0b1c-4559-81dc-fa010a78e993/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/15e99d81-0b1c-4559-81dc-fa010a78e993"
+    }
+   ]
+  },
   {
    "id": "39a3e3e4-91b1-4a4f-a1b9-a52ba450e216",
    "artist": "Snowraker",
@@ -34,12 +54,17 @@
    "cover": "https://coverartarchive.org/release-group/a9528150-474f-4b7f-b715-d169063465db/front-500",
    "sources": [
     "MusicBrainz",
+    "Heavy Music Guide",
     "Metal Injection"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/a9528150-474f-4b7f-b715-d169063465db"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/releases/?rel=1896"
     },
     {
      "name": "Metal Injection",
@@ -396,7 +421,7 @@
   },
   {
    "id": "6f53ac0f-a126-4b34-b6a2-aab423c93249",
-   "artist": "38 Special",
+   "artist": ".38 Special",
    "title": "Split",
    "type": "ep",
    "date": "2026-12-10",
@@ -1676,12 +1701,17 @@
    ],
    "cover": "https://coverartarchive.org/release-group/40a7be37-43a5-4099-90d7-8a5959e97a0c/front-500",
    "sources": [
-    "MusicBrainz"
+    "MusicBrainz",
+    "Angry Metal Guy"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/40a7be37-43a5-4099-90d7-8a5959e97a0c"
+    },
+    {
+     "name": "Angry Metal Guy",
+     "url": "https://www.angrymetalguy.com/kalandra-the-other-side-things-you-might-have-missed-2026/"
     }
    ]
   },
@@ -2855,17 +2885,12 @@
    ],
    "cover": "https://coverartarchive.org/release-group/9803bc11-bc43-43bb-943c-241bd8f886aa/front-500",
    "sources": [
-    "MusicBrainz",
-    "Metalitalia"
+    "MusicBrainz"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/9803bc11-bc43-43bb-943c-241bd8f886aa"
-    },
-    {
-     "name": "Metalitalia",
-     "url": "https://metalitalia.com/album/demonstration-of-power-in-the-name-of/"
     }
    ]
   },
