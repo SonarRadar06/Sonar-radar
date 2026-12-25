@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T19:07:14.288432+00:00",
-  "count": 276,
+  "updated_at": "2026-12-25T07:27:07.888007+00:00",
+  "count": 272,
   "sources_status": {
     "HeavyMusicGuide": "ok",
     "HeavyMusicGuide (próximos)": "ok",
@@ -12,6 +12,38 @@
     "No Ripcord": "ok"
   },
   "items": [
+    {
+      "title": "Weerzin — Zwijnenbestijger",
+      "date": "2026-12-25T00:00:00+00:00",
+      "source": "HeavyMusicGuide",
+      "url": "https://heavyguide.no/releases?rel=1897",
+      "image": "https://heavyguide.no/releases/img/weerzin_zwijnenbestijger_adf40f73.webp",
+      "summary": "Released 2026-12-25 · Black Metal · Swarte Yssel Records."
+    },
+    {
+      "title": "Skagos — Stricken",
+      "date": "2026-12-25T00:00:00+00:00",
+      "source": "HeavyMusicGuide",
+      "url": "https://heavyguide.no/releases?rel=1896",
+      "image": "https://heavyguide.no/releases/img/skagos_stricken_64e3f4f0.webp",
+      "summary": "Released 2026-12-25 · Black Metal · Bindrune Recordings."
+    },
+    {
+      "title": "Sentient Ignition — Maps Of Ancient Light",
+      "date": "2026-12-25T00:00:00+00:00",
+      "source": "HeavyMusicGuide",
+      "url": "https://heavyguide.no/band/sentient-ignition",
+      "image": "https://heavyguide.no/releases/img/sentient_ignition_maps_of_ancient_light_8b1e1c6b.webp",
+      "summary": "Released 2026-12-25 · Progressive Metal · Independent."
+    },
+    {
+      "title": "Manntra — Wild Hunt",
+      "date": "2026-12-25T00:00:00+00:00",
+      "source": "HeavyMusicGuide",
+      "url": "https://heavyguide.no/band/manntra",
+      "image": "https://heavyguide.no/releases/img/manntra_wild_hunt_54ce4fb5.webp",
+      "summary": "Released 2026-12-25 · Folk Metal · Napalm Records."
+    },
     {
       "title": "Billboard Chart-Topping Producer Johnny Smoke Prepares FUTURE GHOST for 2027",
       "date": "2026-12-24T04:06:07+00:00",
@@ -973,22 +1005,6 @@
       "summary": "Out 2027-01-01 · Black Metal · Asmodev."
     },
     {
-      "title": "Weerzin — Zwijnenbestijger",
-      "date": "2026-12-08T14:19:56+00:00",
-      "source": "HeavyMusicGuide (próximos)",
-      "url": "https://heavyguide.no/releases?rel=1897",
-      "image": "https://heavyguide.no/releases/img/weerzin_zwijnenbestijger_adf40f73.webp",
-      "summary": "Out 2026-12-25 · Black Metal · Swarte Yssel Records."
-    },
-    {
-      "title": "Skagos — Stricken",
-      "date": "2026-12-08T14:16:48+00:00",
-      "source": "HeavyMusicGuide (próximos)",
-      "url": "https://heavyguide.no/releases?rel=1896",
-      "image": "https://heavyguide.no/releases/img/skagos_stricken_64e3f4f0.webp",
-      "summary": "Out 2026-12-25 · Black Metal · Bindrune Recordings."
-    },
-    {
       "title": "RedOctane Games Selects SHADOWSTRIKE’s “The Fiery Seas And Icy Winds” For New Guitar Hero-Inspired Game “Stage Tour”",
       "date": "2026-12-07T17:44:59+00:00",
       "source": "Press Noise (metal)",
@@ -1003,22 +1019,6 @@
       "url": "https://heavyguide.no/band/ulver",
       "image": "https://heavyguide.no/releases/img/ulver_neverland_ii_5638078b.webp",
       "summary": "Out 2027-01-01 · Avant-Garde Metal · House of Mythology."
-    },
-    {
-      "title": "Sentient Ignition — Maps Of Ancient Light",
-      "date": "2026-12-07T09:10:05+00:00",
-      "source": "HeavyMusicGuide (próximos)",
-      "url": "https://heavyguide.no/band/sentient-ignition",
-      "image": "https://heavyguide.no/releases/img/sentient_ignition_maps_of_ancient_light_8b1e1c6b.webp",
-      "summary": "Out 2026-12-25 · Progressive Metal · Independent."
-    },
-    {
-      "title": "Manntra — Wild Hunt",
-      "date": "2026-12-06T17:22:51+00:00",
-      "source": "HeavyMusicGuide (próximos)",
-      "url": "https://heavyguide.no/band/manntra",
-      "image": "https://heavyguide.no/releases/img/manntra_wild_hunt_54ce4fb5.webp",
-      "summary": "Out 2026-12-25 · Folk Metal · Napalm Records."
     },
     {
       "title": "Xeelee — Consilience",
@@ -2147,38 +2147,6 @@
       "url": "https://heavyguide.no/band/fimir",
       "image": "https://heavyguide.no/releases/img/fimir_cosmic_heavy_doom_c028bc3d.webp",
       "summary": "Released 2026-11-20 · Doom Metal · Argonauta Records."
-    },
-    {
-      "title": "OmegaShift — The Burden Of Storms",
-      "date": "2026-11-20T00:00:00+00:00",
-      "source": "HeavyMusicGuide",
-      "url": "https://heavyguide.no/band/omegashift",
-      "image": "https://heavyguide.no/releases/img/omegashift_the_burden_of_storms_398b3685.webp",
-      "summary": "Released 2026-11-20 · Doom Metal · Nordic Mission."
-    },
-    {
-      "title": "Eyes Of Agony — When They Return",
-      "date": "2026-11-20T00:00:00+00:00",
-      "source": "HeavyMusicGuide",
-      "url": "https://heavyguide.no/releases?rel=1693",
-      "image": "https://heavyguide.no/releases/img/eyes_of_agony_when_they_return_f57aedaf.webp",
-      "summary": "Released 2026-11-20 · Death Metal · Awakening Records."
-    },
-    {
-      "title": "Endless Chain — Nothingness",
-      "date": "2026-11-20T00:00:00+00:00",
-      "source": "HeavyMusicGuide",
-      "url": "https://heavyguide.no/band/endless-chain",
-      "image": "https://heavyguide.no/releases/img/endless_chain_nothingness_6ec07ce9.webp",
-      "summary": "Released 2026-11-20 · Gothic Metal · M-Theory Audio."
-    },
-    {
-      "title": "Embertears — Songs For The Rain God Pt. 2",
-      "date": "2026-11-20T00:00:00+00:00",
-      "source": "HeavyMusicGuide",
-      "url": "https://heavyguide.no/band/embertears",
-      "image": "https://heavyguide.no/releases/img/embertears_songs_for_the_rain_god_pt_2_b5ec69ba.webp",
-      "summary": "Released 2026-11-20 · Stoner Rock / Metal · Bitume."
     },
     {
       "title": "Wavves – Cherry Soda",
