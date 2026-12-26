@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25T06:35:12+00:00",
- "count": 257,
+ "updated_at": "2026-12-26T06:24:48+00:00",
+ "count": 258,
  "items": [
   {
    "id": "15e99d81-0b1c-4559-81dc-fa010a78e993",
@@ -1773,6 +1773,27 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/54685497-2eb3-4e9e-92d8-1e177555a501"
+    }
+   ]
+  },
+  {
+   "id": "b4574beb-b83b-458a-9f6a-31562d7850bf",
+   "artist": "Curse Words",
+   "title": "Hyperdrive Overkill",
+   "type": "album",
+   "date": "2026-11-13",
+   "genres": [
+    "Punk",
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/b4574beb-b83b-458a-9f6a-31562d7850bf/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/b4574beb-b83b-458a-9f6a-31562d7850bf"
     }
    ]
   },
