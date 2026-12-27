@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T06:24:48+00:00",
- "count": 258,
+ "updated_at": "2026-12-27T06:26:47+00:00",
+ "count": 261,
  "items": [
   {
    "id": "15e99d81-0b1c-4559-81dc-fa010a78e993",
@@ -19,6 +19,66 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/15e99d81-0b1c-4559-81dc-fa010a78e993"
+    }
+   ]
+  },
+  {
+   "id": "e0e0182e-ef93-4344-a9fe-27759d8799fa",
+   "artist": "Unflesh",
+   "title": "Unflesh",
+   "type": "album",
+   "date": "2026-12-23",
+   "genres": [
+    "Death Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/e0e0182e-ef93-4344-a9fe-27759d8799fa/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/e0e0182e-ef93-4344-a9fe-27759d8799fa"
+    }
+   ]
+  },
+  {
+   "id": "280340ce-d47c-4563-9362-54019b1538c3",
+   "artist": "From the Eden",
+   "title": "From Ashes to Light",
+   "type": "ep",
+   "date": "2026-12-23",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/280340ce-d47c-4563-9362-54019b1538c3/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/280340ce-d47c-4563-9362-54019b1538c3"
+    }
+   ]
+  },
+  {
+   "id": "83d946f4-014b-4bf4-96c2-a13d1070a9e3",
+   "artist": "Violet Von Rose",
+   "title": "Eternity Is a Pain for a Vampire",
+   "type": "album",
+   "date": "2026-12-21",
+   "genres": [
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/83d946f4-014b-4bf4-96c2-a13d1070a9e3/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/83d946f4-014b-4bf4-96c2-a13d1070a9e3"
     }
    ]
   },
