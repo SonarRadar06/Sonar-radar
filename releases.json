@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T19:00:17.550792+00:00",
-  "count": 274,
+  "updated_at": "2026-12-27T07:15:16.397231+00:00",
+  "count": 275,
   "sources_status": {
     "HeavyMusicGuide": "ok",
     "HeavyMusicGuide (próximos)": "ok",
@@ -12,6 +12,14 @@
     "No Ripcord": "ok"
   },
   "items": [
+    {
+      "title": "Featured: SYKEMEN The next Artist From Australia Taking Over Sydney",
+      "date": "2026-12-27T05:04:35+00:00",
+      "source": "Press Noise (metal)",
+      "url": "https://www.pressnoise.com/pressrelease/sykemen-the-next-artist-from-australia-taking-over-sydney",
+      "image": "https://www.pressnoise.com/wp-content/uploads/2026/12/Screenshot-2026-12-27-131112.png",
+      "summary": "There is something disarmingly honest about the lyrical world of You, the new release from Sydney-raised artist Sykemen. Rather than reaching for sweeping declarations or picture-perfect romance, the song finds its emotional pull in something..."
+    },
     {
       "title": "Have Yourself a Gothic Christmas — The Memory of Snow Reimagines Holiday Classics on “The Dark Christmas” EP",
       "date": "2026-12-25T20:50:32+00:00",
