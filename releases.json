@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T07:15:16.397231+00:00",
-  "count": 275,
+  "updated_at": "2026-12-27T19:00:40.467350+00:00",
+  "count": 277,
   "sources_status": {
     "HeavyMusicGuide": "ok",
     "HeavyMusicGuide (próximos)": "ok",
@@ -12,6 +12,22 @@
     "No Ripcord": "ok"
   },
   "items": [
+    {
+      "title": "Alreckque — Ok, Come On Let's Go",
+      "date": "2026-12-27T15:05:26+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/band/alreckque",
+      "image": "https://heavyguide.no/releases/img/alreckque_ok_come_on_lets_go_70a8f3bd.webp",
+      "summary": "Out 2027-01-22 · Hard Rock · Octopus Rising."
+    },
+    {
+      "title": "Alpha Du Centaure — Laughfall",
+      "date": "2026-12-27T14:03:24+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/band/alpha-du-centaure",
+      "image": "https://heavyguide.no/releases/img/alpha_du_centaure_laughfall_6773cbaa.webp",
+      "summary": "Out 2027-01-22 · Post-Metal · Subsound Records."
+    },
     {
       "title": "Featured: SYKEMEN The next Artist From Australia Taking Over Sydney",
       "date": "2026-12-27T05:04:35+00:00",
