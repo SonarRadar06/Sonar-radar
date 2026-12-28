@@ -1,7 +1,27 @@
 {
- "updated_at": "2026-12-27T06:26:47+00:00",
- "count": 261,
+ "updated_at": "2026-12-28T06:41:36+00:00",
+ "count": 264,
  "items": [
+  {
+   "id": "55179470-d568-461d-84a7-ebcd3086c593",
+   "artist": "The Trojan Horse",
+   "title": "Ladies and Gentlemen, Please Forget my Existence For the Next Twelve Minutes and Five Seconds",
+   "type": "album",
+   "date": "2026-12-25",
+   "genres": [
+    "Post-Hardcore / Emo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/55179470-d568-461d-84a7-ebcd3086c593/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/55179470-d568-461d-84a7-ebcd3086c593"
+    }
+   ]
+  },
   {
    "id": "15e99d81-0b1c-4559-81dc-fa010a78e993",
    "artist": "Inner Shell",
@@ -114,17 +134,12 @@
    "cover": "https://coverartarchive.org/release-group/a9528150-474f-4b7f-b715-d169063465db/front-500",
    "sources": [
     "MusicBrainz",
-    "Heavy Music Guide",
     "Metal Injection"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/a9528150-474f-4b7f-b715-d169063465db"
-    },
-    {
-     "name": "Heavy Music Guide",
-     "url": "https://heavyguide.no/releases/?rel=1896"
     },
     {
      "name": "Metal Injection",
@@ -291,17 +306,12 @@
    ],
    "cover": "https://coverartarchive.org/release-group/42ddc397-6be5-4f89-b688-9f8d4f5cf187/front-500",
    "sources": [
-    "MusicBrainz",
-    "Heavy Music Guide"
+    "MusicBrainz"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/42ddc397-6be5-4f89-b688-9f8d4f5cf187"
-    },
-    {
-     "name": "Heavy Music Guide",
-     "url": "https://heavyguide.no/band/void-sector-zero"
     }
    ]
   },
@@ -338,17 +348,12 @@
    ],
    "cover": "https://coverartarchive.org/release-group/b47c9625-9d0f-463c-b20d-62127c6d8b35/front-500",
    "sources": [
-    "MusicBrainz",
-    "Heavy Music Guide"
+    "MusicBrainz"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/b47c9625-9d0f-463c-b20d-62127c6d8b35"
-    },
-    {
-     "name": "Heavy Music Guide",
-     "url": "https://heavyguide.no/band/critical-fear"
     }
    ]
   },
@@ -708,6 +713,26 @@
    ]
   },
   {
+   "id": "ca028988-bac3-4c8a-8cea-542c14d1ac27",
+   "artist": "NOWAR",
+   "title": "Right Here Right Now",
+   "type": "album",
+   "date": "2026-12-04",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/ca028988-bac3-4c8a-8cea-542c14d1ac27/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/ca028988-bac3-4c8a-8cea-542c14d1ac27"
+    }
+   ]
+  },
+  {
    "id": "f923d9c0-dc20-4e45-abd6-6c8c43a8f9d1",
    "artist": "Mosh Or Die",
    "title": "1985",
@@ -779,17 +804,12 @@
    ],
    "cover": "https://coverartarchive.org/release-group/efc01bda-ce0c-4491-ac0d-ad14a7568c68/front-500",
    "sources": [
-    "MusicBrainz",
-    "Heavy Music Guide"
+    "MusicBrainz"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/efc01bda-ce0c-4491-ac0d-ad14a7568c68"
-    },
-    {
-     "name": "Heavy Music Guide",
-     "url": "https://heavyguide.no/band/haxprocess"
     }
    ]
   },
@@ -875,6 +895,26 @@
    ]
   },
   {
+   "id": "cf4e931c-fc5b-46be-a351-c304aafcaa5e",
+   "artist": "ZweiLaster",
+   "title": "Poesiealbum",
+   "type": "album",
+   "date": "2026-11-27",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/cf4e931c-fc5b-46be-a351-c304aafcaa5e/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/cf4e931c-fc5b-46be-a351-c304aafcaa5e"
+    }
+   ]
+  },
+  {
    "id": "2856db4d-530a-47c6-aaf4-90ff260205e8",
    "artist": "Spouse",
    "title": "Wishing on Numbers",
@@ -951,17 +991,12 @@
    ],
    "cover": "https://coverartarchive.org/release-group/b4e40b14-a80c-4217-a79e-e35fae819f43/front-500",
    "sources": [
-    "MusicBrainz",
-    "Heavy Music Guide"
+    "MusicBrainz"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/b4e40b14-a80c-4217-a79e-e35fae819f43"
-    },
-    {
-     "name": "Heavy Music Guide",
-     "url": "https://heavyguide.no/band/oakenthrone"
     }
    ]
   },
@@ -1018,17 +1053,12 @@
    ],
    "cover": "https://coverartarchive.org/release-group/2cad7c71-b56f-4023-b80e-13b9937f2a0a/front-500",
    "sources": [
-    "MusicBrainz",
-    "Heavy Music Guide"
+    "MusicBrainz"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/2cad7c71-b56f-4023-b80e-13b9937f2a0a"
-    },
-    {
-     "name": "Heavy Music Guide",
-     "url": "https://heavyguide.no/releases/?rel=1758"
     }
    ]
   },
@@ -1068,17 +1098,12 @@
    ],
    "cover": "https://coverartarchive.org/release-group/631f777c-d2a6-45b6-8435-b98d91c29aaa/front-500",
    "sources": [
-    "MusicBrainz",
-    "Heavy Music Guide"
+    "MusicBrainz"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/631f777c-d2a6-45b6-8435-b98d91c29aaa"
-    },
-    {
-     "name": "Heavy Music Guide",
-     "url": "https://heavyguide.no/releases/?rel=1736"
     }
    ]
   },
@@ -1093,17 +1118,12 @@
    ],
    "cover": "https://coverartarchive.org/release-group/f6b387d8-89a2-4eff-bfce-bcece2e447dc/front-500",
    "sources": [
-    "MusicBrainz",
-    "Heavy Music Guide"
+    "MusicBrainz"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/f6b387d8-89a2-4eff-bfce-bcece2e447dc"
-    },
-    {
-     "name": "Heavy Music Guide",
-     "url": "https://heavyguide.no/releases/?rel=1740"
     }
    ]
   },
@@ -1219,17 +1239,12 @@
    ],
    "cover": "https://coverartarchive.org/release-group/b1183c53-78c8-44dd-8344-6de01ad473c2/front-500",
    "sources": [
-    "MusicBrainz",
-    "Heavy Music Guide"
+    "MusicBrainz"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/b1183c53-78c8-44dd-8344-6de01ad473c2"
-    },
-    {
-     "name": "Heavy Music Guide",
-     "url": "https://heavyguide.no/band/trivium"
     }
    ]
   },
