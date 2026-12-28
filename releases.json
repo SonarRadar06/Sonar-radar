@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T07:45:29.264194+00:00",
-  "count": 277,
+  "updated_at": "2026-12-28T19:12:09.688039+00:00",
+  "count": 283,
   "sources_status": {
     "HeavyMusicGuide": "ok",
     "HeavyMusicGuide (próximos)": "ok",
@@ -12,6 +12,78 @@
     "No Ripcord": "ok"
   },
   "items": [
+    {
+      "title": "Thai Black Unveils Black Valentine: The Dark Side of Love and Obsession",
+      "date": "2026-12-28T18:42:50+00:00",
+      "source": "Press Noise (metal)",
+      "url": "https://www.pressnoise.com/pressrelease/thai-black-unveils-black-valentine-the-dark-side-of-love-and-obsession",
+      "image": "https://www.pressnoise.com/wp-content/uploads/2026/12/Black-Valentine-in-Gothic-style-1024x683.png",
+      "summary": "Love is not always beautiful. Sometimes it is obsessive, destructive, and downright terrifying. Thai Black launches her new full-length Black Lotus album, Black Valentine, a journey into the darker psychology of romantic attachment, blending Gothic..."
+    },
+    {
+      "title": "Burden To Atlas — Invndo",
+      "date": "2026-12-28T18:08:18+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/band/burden-to-atlas",
+      "image": "https://heavyguide.no/releases/img/burden_to_atlas_invndo_f571080b.webp",
+      "summary": "Out 2027-01-22 · Progressive Metal · Independent."
+    },
+    {
+      "title": "Blame Me! — To Weather",
+      "date": "2026-12-28T17:48:06+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/band/blame-me",
+      "image": "https://heavyguide.no/releases/img/blame_me_to_weather_8956768a.webp",
+      "summary": "Out 2027-01-22 · Alt./Nu-Metal · Out of Line Music."
+    },
+    {
+      "title": "Black Pilgrimage — Black Pilgrimage",
+      "date": "2026-12-28T17:39:16+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/releases?rel=1947",
+      "image": "https://heavyguide.no/releases/img/black_pilgrimage_black_pilgrimage_e4248419.webp",
+      "summary": "Out 2027-01-22 · Black Metal · Svart Records."
+    },
+    {
+      "title": "Band Of Spice — Fathers Of The Sky",
+      "date": "2026-12-28T17:02:25+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/band/band-of-spice",
+      "image": "https://heavyguide.no/releases/img/band_of_spice_fathers_of_the_sky_bab82bca.webp",
+      "summary": "Out 2027-01-22 · Heavy Metal · Ripple Music."
+    },
+    {
+      "title": "Darvaza Wave Explores the Duality of Light and Dark With Cover of The Chameleons’ “Pleasure and Pain”",
+      "date": "2026-12-28T14:57:48+00:00",
+      "source": "Post-Punk.com",
+      "url": "https://post-punk.com/darvaza-wave-explores-the-duality-of-light-and-dark-with-cover-of-the-chameleons-pleasure-and-pain",
+      "image": null,
+      "summary": "White as a cotton cloud Silence sea and sky Innocent as the child Always asking why The two guitars on The Chameleons’ 1983 debut, Script of the Bridge, often seem… The post Darvaza Wave Explores the Duality of Light and Dark With Cover of The Chameleons’ “Pleasure and Pain” appeared first on Post-Punk.com ."
+    },
+    {
+      "title": "Anberlin: The Next Chapter With Currency",
+      "date": "2026-12-28T13:29:30+00:00",
+      "source": "Distorted Sound",
+      "url": "https://distortedsoundmag.com/interview-anberlin-the-next-chapter-with-currency",
+      "image": null,
+      "summary": "After more than two decades together, ANBERLIN know that a band’s future doesn’t always follow a straight line. Nathan Young The post Anberlin: The Next Chapter With Currency appeared first on Distorted Sound Magazine ."
+    },
+    {
+      "title": "Artificial Heaven — Spiritual Danger",
+      "date": "2026-12-28T12:21:30+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/band/artificial-heaven",
+      "image": "https://heavyguide.no/releases/img/artificial_heaven_spiritual_danger_1770eb7e.webp",
+      "summary": "Out 2027-01-22 · Gothic Metal · My Kingdom Music."
+    },
+    {
+      "title": "blacktoothed release new song ‘DEAD ENDS MEET’",
+      "date": "2026-12-28T11:43:16+00:00",
+      "source": "Distorted Sound",
+      "url": "https://distortedsoundmag.com/blacktoothed-release-new-song-dead-ends-meet",
+      "image": null,
+      "summary": "German metalcore outfit BLACKTOOTHED have released a new single! The new single, DEAD ENDS MEET, is the final track to The post blacktoothed release new song ‘DEAD ENDS MEET’ appeared first on Distorted Sound Magazine ."
+    },
     {
       "title": "Alreckque — Ok, Come On Let's Go",
       "date": "2026-12-27T15:05:26+00:00",
@@ -157,14 +229,6 @@
       "summary": "Out 2027-01-15 · Thrash Metal · Dissonance Productions."
     },
     {
-      "title": "ALBUM REVIEW: II – Mario Batkovic",
-      "date": "2026-12-23T09:29:27+00:00",
-      "source": "Distorted Sound",
-      "url": "https://distortedsoundmag.com/album-review-ii-mario-batkovic",
-      "image": null,
-      "summary": "It’s always interesting to find solo projects of virtuosos, especially when they have a more unique take on their particular The post ALBUM REVIEW: II – Mario Batkovic appeared first on Distorted Sound Magazine ."
-    },
-    {
       "title": "“Spice it up” — Sun Spoiler is Blinded by Prescient Mania in Sleazy Synth-Rock Single “Paul Atreides”",
       "date": "2026-12-23T01:24:23+00:00",
       "source": "Post-Punk.com",
@@ -173,28 +237,12 @@
       "summary": "But now I got a super power Woahhhhh I love being bipolar its awesome The peculiar torment of Paul Atreides in Frank Herbert’s Dune is that the better he becomes… The post “Spice it up” — Sun Spoiler is Blinded by Prescient Mania in Sleazy Synth-Rock Single “Paul Atreides” appeared first on Post-Punk.com ."
     },
     {
-      "title": "INTRODUCING: Void Below",
-      "date": "2026-12-22T20:21:45+00:00",
-      "source": "Distorted Sound",
-      "url": "https://distortedsoundmag.com/introducing-void-below",
-      "image": null,
-      "summary": "Cumbria’s rock and metal scene has encountered many peaks and troughs over the years, very rarely hitting any levels of The post INTRODUCING: Void Below appeared first on Distorted Sound Magazine ."
-    },
-    {
       "title": "Suidakra — Dawnbringer",
       "date": "2026-12-22T12:41:37+00:00",
       "source": "HeavyMusicGuide (próximos)",
       "url": "https://heavyguide.no/band/suidakra",
       "image": "https://heavyguide.no/releases/img/suidakra_dawnbringer_0920ff77.webp",
       "summary": "Out 2027-01-29 · Folk Metal · Massacre Records."
-    },
-    {
-      "title": "ALBUM REVIEW: Sometimes I Feel You, Sometimes I Don’t – Revnoir",
-      "date": "2026-12-22T09:30:07+00:00",
-      "source": "Distorted Sound",
-      "url": "https://distortedsoundmag.com/album-review-sometimes-i-feel-you-sometimes-i-dont-revnoir",
-      "image": null,
-      "summary": "Rising French metalcore outfit, REVNOIR, have put out their debut record Sometimes I Feel You, Sometimes I Don’t. Formed in The post ALBUM REVIEW: Sometimes I Feel You, Sometimes I Don’t – Revnoir appeared first on Distorted Sound Magazine ."
     },
     {
       "title": "Emperors Lair — The hour Of All Final Moments",
