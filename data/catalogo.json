@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-28T06:41:36+00:00",
- "count": 264,
+ "updated_at": "2026-12-29T07:07:38+00:00",
+ "count": 270,
  "items": [
+  {
+   "id": "9af8e2e9-bb8d-4246-9336-1cce98dcf82d",
+   "artist": "xDestroy Babylonx",
+   "title": "Liberation Crusades",
+   "type": "album",
+   "date": "2026-12-28",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/9af8e2e9-bb8d-4246-9336-1cce98dcf82d/front-500",
+   "sources": [
+    "MusicBrainz",
+    "Metalitalia"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/9af8e2e9-bb8d-4246-9336-1cce98dcf82d"
+    },
+    {
+     "name": "Metalitalia",
+     "url": "https://metalitalia.com/album/xdestroy-babylonx-liberation-crusades/"
+    }
+   ]
+  },
+  {
+   "id": "9f0d2631-53bc-45a6-8ddb-bfb16370d6f5",
+   "artist": "Wocket Launcher",
+   "title": "The Beasts Beyond The Beds & Baths",
+   "type": "album",
+   "date": "2026-12-28",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/9f0d2631-53bc-45a6-8ddb-bfb16370d6f5/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/9f0d2631-53bc-45a6-8ddb-bfb16370d6f5"
+    }
+   ]
+  },
   {
    "id": "55179470-d568-461d-84a7-ebcd3086c593",
    "artist": "The Trojan Horse",
@@ -134,12 +179,17 @@
    "cover": "https://coverartarchive.org/release-group/a9528150-474f-4b7f-b715-d169063465db/front-500",
    "sources": [
     "MusicBrainz",
+    "Heavy Music Guide",
     "Metal Injection"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/a9528150-474f-4b7f-b715-d169063465db"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/releases/?rel=1896"
     },
     {
      "name": "Metal Injection",
@@ -186,6 +236,27 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/702f9748-2b52-4bb7-afb8-2889612b724f"
+    }
+   ]
+  },
+  {
+   "id": "1d227577-1b3a-492b-9425-c31f5b2dbe58",
+   "artist": "Anastasia",
+   "title": "Witnessed Tragedies",
+   "type": "album",
+   "date": "2026-12-19",
+   "genres": [
+    "Doom / Sludge / Post-Metal",
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/1d227577-1b3a-492b-9425-c31f5b2dbe58/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/1d227577-1b3a-492b-9425-c31f5b2dbe58"
     }
    ]
   },
@@ -306,12 +377,17 @@
    ],
    "cover": "https://coverartarchive.org/release-group/42ddc397-6be5-4f89-b688-9f8d4f5cf187/front-500",
    "sources": [
-    "MusicBrainz"
+    "MusicBrainz",
+    "Heavy Music Guide"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/42ddc397-6be5-4f89-b688-9f8d4f5cf187"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/band/void-sector-zero"
     }
    ]
   },
@@ -348,12 +424,17 @@
    ],
    "cover": "https://coverartarchive.org/release-group/b47c9625-9d0f-463c-b20d-62127c6d8b35/front-500",
    "sources": [
-    "MusicBrainz"
+    "MusicBrainz",
+    "Heavy Music Guide"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/b47c9625-9d0f-463c-b20d-62127c6d8b35"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/band/critical-fear"
     }
    ]
   },
@@ -793,6 +874,26 @@
    ]
   },
   {
+   "id": "f335c67e-e172-45d1-b8e1-e31957575344",
+   "artist": "Herrenmagazin",
+   "title": "Unter Vorbehalt",
+   "type": "album",
+   "date": "2026-12-04",
+   "genres": [
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/f335c67e-e172-45d1-b8e1-e31957575344/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/f335c67e-e172-45d1-b8e1-e31957575344"
+    }
+   ]
+  },
+  {
    "id": "efc01bda-ce0c-4491-ac0d-ad14a7568c68",
    "artist": "Haxprocess",
    "title": "Endlessly Flowing Cascades of Grief",
@@ -804,12 +905,17 @@
    ],
    "cover": "https://coverartarchive.org/release-group/efc01bda-ce0c-4491-ac0d-ad14a7568c68/front-500",
    "sources": [
-    "MusicBrainz"
+    "MusicBrainz",
+    "Heavy Music Guide"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/efc01bda-ce0c-4491-ac0d-ad14a7568c68"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/band/haxprocess"
     }
    ]
   },
@@ -991,12 +1097,17 @@
    ],
    "cover": "https://coverartarchive.org/release-group/b4e40b14-a80c-4217-a79e-e35fae819f43/front-500",
    "sources": [
-    "MusicBrainz"
+    "MusicBrainz",
+    "Heavy Music Guide"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/b4e40b14-a80c-4217-a79e-e35fae819f43"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/band/oakenthrone"
     }
    ]
   },
@@ -1053,12 +1164,17 @@
    ],
    "cover": "https://coverartarchive.org/release-group/2cad7c71-b56f-4023-b80e-13b9937f2a0a/front-500",
    "sources": [
-    "MusicBrainz"
+    "MusicBrainz",
+    "Heavy Music Guide"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/2cad7c71-b56f-4023-b80e-13b9937f2a0a"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/releases/?rel=1758"
     }
    ]
   },
@@ -1098,12 +1214,17 @@
    ],
    "cover": "https://coverartarchive.org/release-group/631f777c-d2a6-45b6-8435-b98d91c29aaa/front-500",
    "sources": [
-    "MusicBrainz"
+    "MusicBrainz",
+    "Heavy Music Guide"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/631f777c-d2a6-45b6-8435-b98d91c29aaa"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/releases/?rel=1736"
     }
    ]
   },
@@ -1118,12 +1239,17 @@
    ],
    "cover": "https://coverartarchive.org/release-group/f6b387d8-89a2-4eff-bfce-bcece2e447dc/front-500",
    "sources": [
-    "MusicBrainz"
+    "MusicBrainz",
+    "Heavy Music Guide"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/f6b387d8-89a2-4eff-bfce-bcece2e447dc"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/releases/?rel=1740"
     }
    ]
   },
@@ -1239,12 +1365,17 @@
    ],
    "cover": "https://coverartarchive.org/release-group/b1183c53-78c8-44dd-8344-6de01ad473c2/front-500",
    "sources": [
-    "MusicBrainz"
+    "MusicBrainz",
+    "Heavy Music Guide"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/b1183c53-78c8-44dd-8344-6de01ad473c2"
+    },
+    {
+     "name": "Heavy Music Guide",
+     "url": "https://heavyguide.no/band/trivium"
     }
    ]
   },
@@ -1347,6 +1478,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/8c77ab39-db4a-4195-a92d-1b8b23b6cfbb"
+    }
+   ]
+  },
+  {
+   "id": "a017c484-84ec-4c93-9023-6e7ce3657f31",
+   "artist": "Ludella Black",
+   "title": "No One Makes a Fool Out of Me",
+   "type": "album",
+   "date": "2026-11-20",
+   "genres": [
+    "Grunge / Rock Alternativo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/a017c484-84ec-4c93-9023-6e7ce3657f31/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/a017c484-84ec-4c93-9023-6e7ce3657f31"
     }
    ]
   },
@@ -3274,6 +3425,27 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/2edb7821-e348-40fa-b188-45d47238e613"
+    }
+   ]
+  },
+  {
+   "id": "4e605385-5db4-41e1-9db5-ec7d59de66ee",
+   "artist": "Dis Fig",
+   "title": "What to Make of These Mortal Hands",
+   "type": "album",
+   "date": "2026-10-23",
+   "genres": [
+    "Grunge / Rock Alternativo",
+    "Rock Progresivo / Experimental"
+   ],
+   "cover": "https://coverartarchive.org/release-group/4e605385-5db4-41e1-9db5-ec7d59de66ee/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/4e605385-5db4-41e1-9db5-ec7d59de66ee"
     }
    ]
   },
