@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-29T07:07:38+00:00",
- "count": 270,
+ "updated_at": "2026-12-30T06:37:00+00:00",
+ "count": 272,
  "items": [
+  {
+   "id": "8649b0bb-992d-49de-9372-3488d607bee0",
+   "artist": "Rakshasa",
+   "title": "REQUIEM TO ABSOLUTION",
+   "type": "album",
+   "date": "2026-12-30",
+   "genres": [
+    "Death Metal",
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/8649b0bb-992d-49de-9372-3488d607bee0/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/8649b0bb-992d-49de-9372-3488d607bee0"
+    }
+   ]
+  },
   {
    "id": "9af8e2e9-bb8d-4246-9336-1cce98dcf82d",
    "artist": "xDestroy Babylonx",
@@ -13,17 +34,12 @@
    ],
    "cover": "https://coverartarchive.org/release-group/9af8e2e9-bb8d-4246-9336-1cce98dcf82d/front-500",
    "sources": [
-    "MusicBrainz",
-    "Metalitalia"
+    "MusicBrainz"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/9af8e2e9-bb8d-4246-9336-1cce98dcf82d"
-    },
-    {
-     "name": "Metalitalia",
-     "url": "https://metalitalia.com/album/xdestroy-babylonx-liberation-crusades/"
     }
    ]
   },
@@ -3371,7 +3387,7 @@
   {
    "id": "3a52c2ee-6634-44f7-bf56-1462753e08f3",
    "artist": "Polyphia",
-   "title": "BE NOT AFRAID",
+   "title": "Be Not Afraid",
    "type": "album",
    "date": "2026-10-23",
    "genres": [
@@ -3446,6 +3462,28 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/4e605385-5db4-41e1-9db5-ec7d59de66ee"
+    }
+   ]
+  },
+  {
+   "id": "9b8ba3a6-59dc-44ce-aa19-63a0fae9b45f",
+   "artist": "Cry Blood",
+   "title": "SPLIT",
+   "type": "ep",
+   "date": "2026-10-23",
+   "genres": [
+    "Death Metal",
+    "Metalcore / Deathcore",
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/9b8ba3a6-59dc-44ce-aa19-63a0fae9b45f/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/9b8ba3a6-59dc-44ce-aa19-63a0fae9b45f"
     }
    ]
   },
