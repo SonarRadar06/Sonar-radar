@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T06:37:00+00:00",
- "count": 272,
+ "updated_at": "2026-12-31T06:44:23+00:00",
+ "count": 273,
  "items": [
   {
    "id": "8649b0bb-992d-49de-9372-3488d607bee0",
@@ -1826,6 +1826,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/a2b3db0c-f53f-479e-a6f6-8ab773c3c605"
+    }
+   ]
+  },
+  {
+   "id": "f53ce79f-e5ba-4c9a-8df4-c9ff43d27dbe",
+   "artist": "The Mosaic Window",
+   "title": "Answered Prayers",
+   "type": "album",
+   "date": "2026-11-13",
+   "genres": [
+    "Black Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/f53ce79f-e5ba-4c9a-8df4-c9ff43d27dbe/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/f53ce79f-e5ba-4c9a-8df4-c9ff43d27dbe"
     }
    ]
   },
