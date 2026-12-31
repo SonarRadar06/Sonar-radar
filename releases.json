@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T07:29:40.802486+00:00",
-  "count": 285,
+  "updated_at": "2026-12-31T19:03:46.037779+00:00",
+  "count": 286,
   "sources_status": {
     "HeavyMusicGuide": "ok",
     "HeavyMusicGuide (próximos)": "ok",
@@ -12,6 +12,30 @@
     "No Ripcord": "ok"
   },
   "items": [
+    {
+      "title": "Meridian Veil — Forgotten Sun",
+      "date": "2026-12-31T14:14:36+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/band/meridian-veil",
+      "image": "https://heavyguide.no/releases/img/meridian_veil_forgotten_sun_b5111b02.webp",
+      "summary": "Out 2027-01-22 · Death Metal · Season of Mist."
+    },
+    {
+      "title": "Saxon — Gods Of Thunder",
+      "date": "2026-12-31T14:12:06+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/band/saxon",
+      "image": "https://heavyguide.no/releases/img/saxon_gods_of_thunder_3dce1bf5.webp",
+      "summary": "Out 2027-01-22 · Heavy Metal · Silver Lining Music."
+    },
+    {
+      "title": "Cruzada — Leyendas",
+      "date": "2026-12-31T13:39:51+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/releases?rel=1953",
+      "image": "https://heavyguide.no/releases/img/cruzada_leyendas_e9408bfd.webp",
+      "summary": "Out 2027-01-22 · Power Metal · Art Gates."
+    },
     {
       "title": "Clutch — Wasted Lands",
       "date": "2026-12-30T21:03:17+00:00",
@@ -67,14 +91,6 @@
       "url": "https://distortedsoundmag.com/rock-for-people-announce-16-new-bands-for-2027",
       "image": null,
       "summary": "Rock For People has announced more bands for 2027! The latest additions to the Czechia festival lineup include IGGY POP, The post Rock for People announce 16 new bands for 2027 appeared first on Distorted Sound Magazine ."
-    },
-    {
-      "title": "INTRODUCING: Vordermann",
-      "date": "2026-12-29T10:12:16+00:00",
-      "source": "Distorted Sound",
-      "url": "https://distortedsoundmag.com/introducing-vordermann",
-      "image": null,
-      "summary": "VORDERMANN are a Stoke-on-Trent-based, post-rock band that aims to make their sludgy, doom-infused sound make you feel uplifted rather than The post INTRODUCING: Vordermann appeared first on Distorted Sound Magazine ."
     },
     {
       "title": "Thai Black Unveils Black Valentine: The Dark Side of Love and Obsession",
@@ -1515,14 +1531,6 @@
       "url": "https://www.pressnoise.com/pressrelease/vancouver-alternative-rock-duo-aemia-taps-new-york-producer-xanius-for-high-energy-remix-of-nowhere-to-hide",
       "image": "https://www.pressnoise.com/wp-content/uploads/2026/12/Aemia-1.png",
       "summary": "VANCOUVER, BC / NEW YORK, NY — December 2, 2026 — Vancouver-based alternative rock band Aemia has teamed up with New York electronic music producer, songwriter, and DJ Xanius (Max John) for a bold new..."
-    },
-    {
-      "title": "Lex & Hood Release “Lost Again” — A Driving, Minor-Key Highway Anthem About Running Hard and Finding a Way Home",
-      "date": "2026-12-01T15:42:10+00:00",
-      "source": "Press Noise (rock)",
-      "url": "https://www.pressnoise.com/pressrelease/lex-hood-release-lost-again-a-driving-minor-key-highway-anthem-about-running-hard-and-finding-a-way-home",
-      "image": "https://www.pressnoise.com/wp-content/uploads/2026/12/lost-again_cover_1000.jpg",
-      "summary": "A chantable confession — \"baby I'm lost, and I need a friend\" — with road-rock momentum and a pop-punk heart December 1, 2026 — Lex & Hood, the bicoastal songwriting team of Tom Hood (Tampa..."
     },
     {
       "title": "Mgła — Traitors to the Human Cause",
