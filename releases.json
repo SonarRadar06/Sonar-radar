@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T19:03:46.037779+00:00",
-  "count": 286,
+  "updated_at": "2027-01-01T07:30:07.296079+00:00",
+  "count": 282,
   "sources_status": {
     "HeavyMusicGuide": "ok",
     "HeavyMusicGuide (próximos)": "ok",
@@ -12,6 +12,22 @@
     "No Ripcord": "ok"
   },
   "items": [
+    {
+      "title": "Owls Woods Graves — Swampthrone",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "HeavyMusicGuide",
+      "url": "https://heavyguide.no/band/owls-woods-graves",
+      "image": "https://heavyguide.no/releases/img/owls_woods_graves_swampthrone_d0d375b8.webp",
+      "summary": "Released 2027-01-01 · Black Metal · Asmodev."
+    },
+    {
+      "title": "Ulver — Neverland II",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "HeavyMusicGuide",
+      "url": "https://heavyguide.no/band/ulver",
+      "image": "https://heavyguide.no/releases/img/ulver_neverland_ii_5638078b.webp",
+      "summary": "Released 2027-01-01 · Avant-Garde Metal · House of Mythology."
+    },
     {
       "title": "Meridian Veil — Forgotten Sun",
       "date": "2026-12-31T14:14:36+00:00",
@@ -245,14 +261,6 @@
       "summary": "New York-born recording artist, songwriter and Billboard chart-topping producer Johnny Smoke is preparing to release FUTURE GHOST in January 2027, bringing together a lifetime of hip-hop, alternative rock, songwriting and record production. Written, produced and..."
     },
     {
-      "title": "“Can we save ourselves?” — Los Angeles Darkwavers Never Knows Best Grapple With Existential Uncertainty on Self-Titled Debut",
-      "date": "2026-12-24T00:22:08+00:00",
-      "source": "Post-Punk.com",
-      "url": "https://post-punk.com/can-we-save-ourselves-los-angeles-darkwavers-never-knows-best-grapple-with-existential-uncertainty-on-self-titled-debut",
-      "image": null,
-      "summary": "Are we cold and honest Are we forgotten Or is there something more than carbon There is a peculiar pleasure in dancing to a song that questions the value of… The post “Can we save ourselves?” — Los Angeles Darkwavers Never Knows Best Grapple With Existential Uncertainty on Self-Titled Debut appeared first on Post-Punk.com ."
-    },
-    {
       "title": "Saint Carnage — Preserving The Fire",
       "date": "2026-12-23T14:06:41+00:00",
       "source": "HeavyMusicGuide (próximos)",
@@ -291,14 +299,6 @@
       "url": "https://heavyguide.no/band/overkill",
       "image": "https://heavyguide.no/releases/img/overkill_bloodletting_re-release_e4e121dc.webp",
       "summary": "Out 2027-01-15 · Thrash Metal · Dissonance Productions."
-    },
-    {
-      "title": "“Spice it up” — Sun Spoiler is Blinded by Prescient Mania in Sleazy Synth-Rock Single “Paul Atreides”",
-      "date": "2026-12-23T01:24:23+00:00",
-      "source": "Post-Punk.com",
-      "url": "https://post-punk.com/spice-it-up-sun-spoiler-is-blinded-by-prescient-mania-in-sleazy-synth-rock-single-paul-atreides",
-      "image": null,
-      "summary": "But now I got a super power Woahhhhh I love being bipolar its awesome The peculiar torment of Paul Atreides in Frank Herbert’s Dune is that the better he becomes… The post “Spice it up” — Sun Spoiler is Blinded by Prescient Mania in Sleazy Synth-Rock Single “Paul Atreides” appeared first on Post-Punk.com ."
     },
     {
       "title": "Suidakra — Dawnbringer",
@@ -1141,28 +1141,12 @@
       "summary": "AVRON, an independent metal band from Tehran, Iran, presents “BORN OF RUIN”, a release built around dark industrial electronics, atmospheric textures, and modern metalcore. “BORN OF RUIN” explores the collapse of an old identity, isolation,..."
     },
     {
-      "title": "Owls Woods Graves — Swampthrone",
-      "date": "2026-12-08T14:22:18+00:00",
-      "source": "HeavyMusicGuide (próximos)",
-      "url": "https://heavyguide.no/band/owls-woods-graves",
-      "image": "https://heavyguide.no/releases/img/owls_woods_graves_swampthrone_d0d375b8.webp",
-      "summary": "Out 2027-01-01 · Black Metal · Asmodev."
-    },
-    {
       "title": "RedOctane Games Selects SHADOWSTRIKE’s “The Fiery Seas And Icy Winds” For New Guitar Hero-Inspired Game “Stage Tour”",
       "date": "2026-12-07T17:44:59+00:00",
       "source": "Press Noise (metal)",
       "url": "https://www.pressnoise.com/pressrelease/redoctane-games-selects-shadowstrikes-the-fiery-seas-and-icy-winds-for-new-guitar-hero-inspired-game-stage-tour",
       "image": "https://www.pressnoise.com/wp-content/uploads/2026/12/IMG_20261014_155216-1024x683.jpg",
       "summary": "Long Island, NY, power metal band ShadowStrike is thrilled to announce that their fan-favorite anthem \"The Fiery Seas And Icy Winds\" has been selected as a playable track in Stage Tour, the upcoming rhythm game..."
-    },
-    {
-      "title": "Ulver — Neverland II",
-      "date": "2026-12-07T11:01:20+00:00",
-      "source": "HeavyMusicGuide (próximos)",
-      "url": "https://heavyguide.no/band/ulver",
-      "image": "https://heavyguide.no/releases/img/ulver_neverland_ii_5638078b.webp",
-      "summary": "Out 2027-01-01 · Avant-Garde Metal · House of Mythology."
     },
     {
       "title": "Xeelee — Consilience",
@@ -2243,22 +2227,6 @@
       "url": "https://heavyguide.no/releases?rel=1698",
       "image": "https://heavyguide.no/releases/img/gerogot_eidoloklas_0261c961.webp",
       "summary": "Released 2026-11-20 · Death Metal · Comatose Music."
-    },
-    {
-      "title": "The Foreshadowing — Ozymandias",
-      "date": "2026-11-20T00:00:00+00:00",
-      "source": "HeavyMusicGuide",
-      "url": "https://heavyguide.no/band/the-foreshadowing",
-      "image": "https://heavyguide.no/releases/img/the_foreshadowing_ozymandias_86c58c3e.webp",
-      "summary": "Released 2026-11-20 · Gothic Metal · Lifeforce Records."
-    },
-    {
-      "title": "Fimir — Cosmic Heavy Doom",
-      "date": "2026-11-20T00:00:00+00:00",
-      "source": "HeavyMusicGuide",
-      "url": "https://heavyguide.no/band/fimir",
-      "image": "https://heavyguide.no/releases/img/fimir_cosmic_heavy_doom_c028bc3d.webp",
-      "summary": "Released 2026-11-20 · Doom Metal · Argonauta Records."
     },
     {
       "title": "Wavves – Cherry Soda",
