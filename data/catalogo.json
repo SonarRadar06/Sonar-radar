@@ -1,7 +1,170 @@
 {
- "updated_at": "2026-12-31T06:44:23+00:00",
- "count": 273,
+ "updated_at": "2027-01-01T06:41:32+00:00",
+ "count": 284,
  "items": [
+  {
+   "id": "48f73b0a-f901-4f95-bdcf-453581549f1c",
+   "artist": "Velocity",
+   "title": "Velocity",
+   "type": "ep",
+   "date": "2027-01-01",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/48f73b0a-f901-4f95-bdcf-453581549f1c/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/48f73b0a-f901-4f95-bdcf-453581549f1c"
+    }
+   ]
+  },
+  {
+   "id": "b1cfdf08-c610-40bb-9f02-ea10e6f7d53f",
+   "artist": "Scrapin' By",
+   "title": "Streetwise Split EP",
+   "type": "ep",
+   "date": "2027-01-01",
+   "genres": [
+    "Metalcore / Deathcore",
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/b1cfdf08-c610-40bb-9f02-ea10e6f7d53f/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/b1cfdf08-c610-40bb-9f02-ea10e6f7d53f"
+    }
+   ]
+  },
+  {
+   "id": "80fdc03e-d45a-44c9-9f80-9e498f4c3cff",
+   "artist": "No Leaders, Please!",
+   "title": "No Leaders, Please!",
+   "type": "album",
+   "date": "2027-01-01",
+   "genres": [
+    "Post-Hardcore / Emo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/80fdc03e-d45a-44c9-9f80-9e498f4c3cff/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/80fdc03e-d45a-44c9-9f80-9e498f4c3cff"
+    }
+   ]
+  },
+  {
+   "id": "5b7ea870-d9b1-4893-82c9-6530d90f75ef",
+   "artist": "No Laughing Matter",
+   "title": "Can't Sit Still",
+   "type": "ep",
+   "date": "2027-01-01",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/5b7ea870-d9b1-4893-82c9-6530d90f75ef/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/5b7ea870-d9b1-4893-82c9-6530d90f75ef"
+    }
+   ]
+  },
+  {
+   "id": "a8e571d3-428d-4760-92c8-aff7c43f20a3",
+   "artist": "Khasm",
+   "title": "Southwest Alliance",
+   "type": "ep",
+   "date": "2027-01-01",
+   "genres": [
+    "Doom / Sludge / Post-Metal",
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/a8e571d3-428d-4760-92c8-aff7c43f20a3/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/a8e571d3-428d-4760-92c8-aff7c43f20a3"
+    }
+   ]
+  },
+  {
+   "id": "073c0339-f30c-47b9-b142-ae314724f018",
+   "artist": "Fleeting Forms",
+   "title": "Fleeting Forms",
+   "type": "ep",
+   "date": "2027-01-01",
+   "genres": [
+    "Shoegaze / Noise Rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/073c0339-f30c-47b9-b142-ae314724f018/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/073c0339-f30c-47b9-b142-ae314724f018"
+    }
+   ]
+  },
+  {
+   "id": "7c9cf03b-82a0-4605-a7fd-2267e7766a1e",
+   "artist": "veinslikescripture",
+   "title": "Restless Dreams",
+   "type": "ep",
+   "date": "2026-12-31",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/7c9cf03b-82a0-4605-a7fd-2267e7766a1e/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/7c9cf03b-82a0-4605-a7fd-2267e7766a1e"
+    }
+   ]
+  },
+  {
+   "id": "8c3e51b2-47cf-4f2b-ace2-eb22e2592870",
+   "artist": "shiloh7",
+   "title": "headless",
+   "type": "ep",
+   "date": "2026-12-31",
+   "genres": [
+    "Post-Hardcore / Emo",
+    "Shoegaze / Noise Rock"
+   ],
+   "cover": "https://coverartarchive.org/release-group/8c3e51b2-47cf-4f2b-ace2-eb22e2592870/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/8c3e51b2-47cf-4f2b-ace2-eb22e2592870"
+    }
+   ]
+  },
   {
    "id": "8649b0bb-992d-49de-9372-3488d607bee0",
    "artist": "Rakshasa",
@@ -124,6 +287,26 @@
    ]
   },
   {
+   "id": "fdd080bb-7a6f-4ba8-9dc6-90b39a0ec8c3",
+   "artist": "Mindbreath",
+   "title": "Dissolution Mantra",
+   "type": "ep",
+   "date": "2026-12-23",
+   "genres": [
+    "Black Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/fdd080bb-7a6f-4ba8-9dc6-90b39a0ec8c3/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/fdd080bb-7a6f-4ba8-9dc6-90b39a0ec8c3"
+    }
+   ]
+  },
+  {
    "id": "280340ce-d47c-4563-9362-54019b1538c3",
    "artist": "From the Eden",
    "title": "From Ashes to Light",
@@ -195,8 +378,7 @@
    "cover": "https://coverartarchive.org/release-group/a9528150-474f-4b7f-b715-d169063465db/front-500",
    "sources": [
     "MusicBrainz",
-    "Heavy Music Guide",
-    "Metal Injection"
+    "Heavy Music Guide"
    ],
    "links": [
     {
@@ -206,10 +388,6 @@
     {
      "name": "Heavy Music Guide",
      "url": "https://heavyguide.no/releases/?rel=1896"
-    },
-    {
-     "name": "Metal Injection",
-     "url": "https://metalinjection.net/new-music/atmospheric-black-metal-band-skagos-releases-album-for-winter-solstice-stricken"
     }
    ]
   },
@@ -680,6 +858,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/7c315021-b6b8-4ceb-a4ff-40ac15c18520"
+    }
+   ]
+  },
+  {
+   "id": "9cf6af78-f5bf-4cf9-90ac-7cffb46de016",
+   "artist": "Emergency Nothing",
+   "title": "Cobweb Sessions",
+   "type": "ep",
+   "date": "2026-12-06",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/9cf6af78-f5bf-4cf9-90ac-7cffb46de016/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/9cf6af78-f5bf-4cf9-90ac-7cffb46de016"
     }
    ]
   },
@@ -3194,6 +3392,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/1e4236ca-8ba4-4caf-948e-427d5cf47b96"
+    }
+   ]
+  },
+  {
+   "id": "185dfb3f-6fbd-49fd-8c43-feb92ded9b0e",
+   "artist": "Hellir",
+   "title": "Hollow Moon: Aphelion",
+   "type": "ep",
+   "date": "2026-10-26",
+   "genres": [
+    "Black Metal"
+   ],
+   "cover": "https://coverartarchive.org/release-group/185dfb3f-6fbd-49fd-8c43-feb92ded9b0e/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/185dfb3f-6fbd-49fd-8c43-feb92ded9b0e"
     }
    ]
   },
