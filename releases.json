@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T07:30:07.296079+00:00",
-  "count": 282,
+  "updated_at": "2027-01-01T19:07:21.639315+00:00",
+  "count": 281,
   "sources_status": {
     "HeavyMusicGuide": "ok",
     "HeavyMusicGuide (próximos)": "ok",
@@ -12,6 +12,22 @@
     "No Ripcord": "ok"
   },
   "items": [
+    {
+      "title": "Scarlet Anger — Echoes Of The Past",
+      "date": "2027-01-01T09:21:44+00:00",
+      "source": "HeavyMusicGuide (próximos)",
+      "url": "https://heavyguide.no/band/scarlet-anger",
+      "image": "https://heavyguide.no/releases/img/scarlet_anger_echoes_of_the_past_503fb6f9.webp",
+      "summary": "Out 2027-01-22 · Thrash Metal · Metalville."
+    },
+    {
+      "title": "Eyeject: A Journey Through Eastern Music, Metal and Conceptual Sound",
+      "date": "2027-01-01T07:35:26+00:00",
+      "source": "Press Noise (metal)",
+      "url": "https://www.pressnoise.com/pressrelease/eyeject-a-journey-through-eastern-music-metal-and-conceptual-sound",
+      "image": "https://www.pressnoise.com/wp-content/uploads/2027/01/IMAGE-2026-11-11-110824-768x1024.jpg",
+      "summary": "Exploring an Iranian music project that transforms sound into a medium for storytelling and self-discovery. In today’s musical landscape, the boundaries between genres are constantly evolving. Many artists are moving beyond conventional structures in search..."
+    },
     {
       "title": "Owls Woods Graves — Swampthrone",
       "date": "2027-01-01T00:00:00+00:00",
@@ -99,14 +115,6 @@
       "url": "https://idioteq.com/from-dirt-to-grip-worcesters-between-34",
       "image": null,
       "summary": "With a Bass VI, a drum kit and a bank of loops, Between 3&4 go from the twinkly end of math rock to the weight of a doom band. Brian Davitt and Pete Thoman, from Worcester, Massachusetts, have been working out what the two of them can do with those instruments for years. They recorded their new EP “II” live at Wachusett Recording Studio and have made two performance videos to show how the songs get played. Brian has…"
-    },
-    {
-      "title": "Rock for People announce 16 new bands for 2027",
-      "date": "2026-12-29T10:55:14+00:00",
-      "source": "Distorted Sound",
-      "url": "https://distortedsoundmag.com/rock-for-people-announce-16-new-bands-for-2027",
-      "image": null,
-      "summary": "Rock For People has announced more bands for 2027! The latest additions to the Czechia festival lineup include IGGY POP, The post Rock for People announce 16 new bands for 2027 appeared first on Distorted Sound Magazine ."
     },
     {
       "title": "Thai Black Unveils Black Valentine: The Dark Side of Love and Obsession",
@@ -1499,22 +1507,6 @@
       "url": "https://www.pressnoise.com/pressrelease/the-reticent-announces-new-album-dont-go-coming-february-2027-via-generation-prog-records",
       "image": "https://www.pressnoise.com/wp-content/uploads/2026/12/Full-Band-2027-THE-RETICENT-1-1024x512.png",
       "summary": "The Reticent, widely hailed as \"prog's most emotionally gut-wrenching\" band, will release their highly anticipated new and sixth album, \"don't go,\" on February 4, 2027, via Generation Prog Records. Known for their deeply autobiographical concept..."
-    },
-    {
-      "title": "Canadian Modern Rockers DEAD ROMANTIC Unveil Explosive New Video For “MaDmAn”",
-      "date": "2026-12-02T19:06:33+00:00",
-      "source": "Press Noise (metal)",
-      "url": "https://www.pressnoise.com/pressrelease/canadian-modern-rockers-dead-romantic-unveil-explosive-new-video-for-madman",
-      "image": "https://www.pressnoise.com/wp-content/uploads/2026/12/6b05cfb9923d42744577615e.jpg",
-      "summary": "Canadian modern rock force Dead Romantic delivers another explosive blend of soaring hooks, crushing riffs, and emotional intensity with the release of their newest single and music video, \"MaDmAn.\" Showcasing the band's signature fusion of..."
-    },
-    {
-      "title": "Vancouver Alternative Rock Duo Aemia Taps New York Producer Xanius for High-Energy Remix of “Nowhere to Hide”",
-      "date": "2026-12-02T18:23:19+00:00",
-      "source": "Press Noise (rock)",
-      "url": "https://www.pressnoise.com/pressrelease/vancouver-alternative-rock-duo-aemia-taps-new-york-producer-xanius-for-high-energy-remix-of-nowhere-to-hide",
-      "image": "https://www.pressnoise.com/wp-content/uploads/2026/12/Aemia-1.png",
-      "summary": "VANCOUVER, BC / NEW YORK, NY — December 2, 2026 — Vancouver-based alternative rock band Aemia has teamed up with New York electronic music producer, songwriter, and DJ Xanius (Max John) for a bold new..."
     },
     {
       "title": "Mgła — Traitors to the Human Cause",
