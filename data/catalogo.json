@@ -1,7 +1,27 @@
 {
- "updated_at": "2027-01-01T06:41:32+00:00",
- "count": 284,
+ "updated_at": "2027-01-02T06:24:04+00:00",
+ "count": 290,
  "items": [
+  {
+   "id": "5c8958b8-fc89-4ce6-a5ca-f2ac8b04bde0",
+   "artist": "Walk Alone",
+   "title": "Direct Action",
+   "type": "ep",
+   "date": "2027-01-01",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/5c8958b8-fc89-4ce6-a5ca-f2ac8b04bde0/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/5c8958b8-fc89-4ce6-a5ca-f2ac8b04bde0"
+    }
+   ]
+  },
   {
    "id": "48f73b0a-f901-4f95-bdcf-453581549f1c",
    "artist": "Velocity",
@@ -23,6 +43,26 @@
    ]
   },
   {
+   "id": "8d4dc74e-a2fc-47d5-bb58-9991060e2a5d",
+   "artist": "Tower of Pines",
+   "title": "So This Is What It’s Like to Be the Corner of a Wall",
+   "type": "album",
+   "date": "2027-01-01",
+   "genres": [
+    "Metalcore / Deathcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/8d4dc74e-a2fc-47d5-bb58-9991060e2a5d/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/8d4dc74e-a2fc-47d5-bb58-9991060e2a5d"
+    }
+   ]
+  },
+  {
    "id": "b1cfdf08-c610-40bb-9f02-ea10e6f7d53f",
    "artist": "Scrapin' By",
    "title": "Streetwise Split EP",
@@ -40,6 +80,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/b1cfdf08-c610-40bb-9f02-ea10e6f7d53f"
+    }
+   ]
+  },
+  {
+   "id": "7d446707-b7c9-4be9-88e0-c6ab8f9f596d",
+   "artist": "Pacmanthemovie",
+   "title": "Pacmanthemovie 3:Discussing The Discussed & Disgusted",
+   "type": "album",
+   "date": "2027-01-01",
+   "genres": [
+    "Post-Hardcore / Emo"
+   ],
+   "cover": "https://coverartarchive.org/release-group/7d446707-b7c9-4be9-88e0-c6ab8f9f596d/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/7d446707-b7c9-4be9-88e0-c6ab8f9f596d"
     }
    ]
   },
@@ -121,6 +181,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/073c0339-f30c-47b9-b142-ae314724f018"
+    }
+   ]
+  },
+  {
+   "id": "184d8bdf-f3f2-4af9-ab05-12d570638929",
+   "artist": "Cause of Pain",
+   "title": "Who Will Be The One",
+   "type": "album",
+   "date": "2027-01-01",
+   "genres": [
+    "Hardcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/184d8bdf-f3f2-4af9-ab05-12d570638929/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/184d8bdf-f3f2-4af9-ab05-12d570638929"
     }
    ]
   },
@@ -1968,6 +2048,27 @@
    ]
   },
   {
+   "id": "4f169295-45ef-4816-8fd8-a0c97ef6fff8",
+   "artist": "Медведка",
+   "title": "Свалочный голем (Landfill Golem)",
+   "type": "album",
+   "date": "2026-11-14",
+   "genres": [
+    "Death Metal",
+    "Grindcore"
+   ],
+   "cover": "https://coverartarchive.org/release-group/4f169295-45ef-4816-8fd8-a0c97ef6fff8/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/4f169295-45ef-4816-8fd8-a0c97ef6fff8"
+    }
+   ]
+  },
+  {
    "id": "3e4a3f62-1990-45a5-afd7-a01afdc5262e",
    "artist": "Wylk",
    "title": "Urtrieb",
@@ -2161,17 +2262,12 @@
    ],
    "cover": "https://coverartarchive.org/release-group/40a7be37-43a5-4099-90d7-8a5959e97a0c/front-500",
    "sources": [
-    "MusicBrainz",
-    "Angry Metal Guy"
+    "MusicBrainz"
    ],
    "links": [
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/40a7be37-43a5-4099-90d7-8a5959e97a0c"
-    },
-    {
-     "name": "Angry Metal Guy",
-     "url": "https://www.angrymetalguy.com/kalandra-the-other-side-things-you-might-have-missed-2026/"
     }
    ]
   },
@@ -3825,6 +3921,26 @@
     {
      "name": "MusicBrainz",
      "url": "https://musicbrainz.org/release-group/120154c2-4843-4487-beb7-b4e67f759182"
+    }
+   ]
+  },
+  {
+   "id": "cbdd73ec-88fc-4d0b-95c4-8da82bbffab7",
+   "artist": "Cancerslug",
+   "title": "Three Circles of Nine",
+   "type": "album",
+   "date": "2026-10-21",
+   "genres": [
+    "Punk"
+   ],
+   "cover": "https://coverartarchive.org/release-group/cbdd73ec-88fc-4d0b-95c4-8da82bbffab7/front-500",
+   "sources": [
+    "MusicBrainz"
+   ],
+   "links": [
+    {
+     "name": "MusicBrainz",
+     "url": "https://musicbrainz.org/release-group/cbdd73ec-88fc-4d0b-95c4-8da82bbffab7"
     }
    ]
   },
